@@ -1,11 +1,12 @@
 # Hello Mira — Cape Town
 
-> Coliving in Cape Town, South Africa. Last updated November 26, 2026.
+> Coliving in Cape Town, South Africa. Last updated December 15, 2026.
 
 - **Location:** Cape Town, South Africa
 - **Type:** Permanent coliving
 - **Price:** from €70/night
 - **Price note:** from €70 per person per day for a stay of 14 to 180 days you choose; the daily rate covers a coliving room, coworking and round-trip flights, with a supplement based on where you fly from. A Mira Pass (€300 a year) is required to book, and rates vary by season.
+- **Rating:** <a href="https://maps.google.com/?cid=6295218887690648393&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (1 reviews)</a> <small>· Google</small>
 - **Room types:** private, shared
 - **Dorm available:** No
 - **Minimum stay:** 14 nights
@@ -15,6 +16,7 @@
 - **Not included:** Meals, Local taxes, International flight supplement (priced by distance from departure city), Annual Mira Pass membership (required to book, priced separately)
 - **Nearest airports:** Cape Town International Airport (CPT) ~18 km
 - **Website:** https://book.hello-mira.com/en/offers/ofr_84a76e77a66549a38fc0c480c501601a
+- **Rating:** 5.0 from 1 Google reviews
 
 ## Rates
 

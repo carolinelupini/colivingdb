@@ -1,6 +1,6 @@
 # Cummari Coliving
 
-> Coliving in Riposto, Sicily, Italy. Last updated November 26, 2026.
+> Coliving in Riposto, Sicily, Italy. Last updated December 15, 2026.
 
 - **Location:** Riposto, Sicily, Italy
 - **Type:** Permanent coliving

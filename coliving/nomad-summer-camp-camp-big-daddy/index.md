@@ -1,6 +1,6 @@
 # Nomad Summer Camp — Camp Big Daddy
 
-> Coliving in Cape Town, South Africa. Last updated November 26, 2026.
+> Coliving in Cape Town, South Africa. Last updated December 15, 2026.
 
 - **Location:** Cape Town, South Africa
 - **Type:** Pop-up / dated edition

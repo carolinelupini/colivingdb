@@ -1,12 +1,12 @@
 # Outsite Ericeira - Centro
 
-> Coliving in Ericeira, Portugal. Last updated November 26, 2026.
+> Coliving in Ericeira, Portugal. Last updated December 15, 2026.
 
 - **Location:** Ericeira, Portugal
 - **Type:** Permanent coliving
 - **Price:** from €800/mo
 - **Price note:** from EUR800/month winter; members-only
-- **Rating:** <a href="https://maps.google.com/?cid=16125967481152168657&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.7 (34 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=16125967481152168657&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.7 (35 reviews)</a> <small>· Google</small>
 - **Room types:** private
 - **Dorm available:** No
 - **Wi-Fi (on-site):** 94 Mbps down <small>· operator-reported</small>
@@ -17,7 +17,7 @@
 - **Tags:** beach, surf, coworking, community, wellness
 - **Nearest airports:** Cascais Airport (CAT) ~27 km; Lisbon Humberto Delgado Airport (LIS) ~32 km
 - **Website:** https://www.outsite.co/locations/ericeira
-- **Rating:** 4.7 from 34 Google reviews
+- **Rating:** 4.7 from 35 Google reviews
 
 ## Rates
 

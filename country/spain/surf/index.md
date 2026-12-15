@@ -1,6 +1,6 @@
 # Surf coliving in Spain
 
-> 14 of the 99 colivings in Spain are near a surf break, cheapest first. Last updated November 26, 2026.
+> 14 of the 104 colivings in Spain are near a surf break, cheapest first. Last updated December 15, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

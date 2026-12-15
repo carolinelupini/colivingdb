@@ -1,6 +1,6 @@
 # Coliving in Laconi (Sardinia), Italy
 
-> 1 coliving in Laconi (Sardinia), Italy – last updated November 26, 2026.
+> 1 coliving in Laconi (Sardinia), Italy – last updated December 15, 2026.
 
 ## All colivings
 

@@ -1,12 +1,12 @@
 # Coliving in Ko Lanta, Thailand
 
-> 1 coliving in Ko Lanta, Thailand, prices from €1,290 to €1,290 per month – last updated November 26, 2026.
+> 1 coliving in Ko Lanta, Thailand, prices from €1,290 to €1,290 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| KoHub | Ko Lanta | from THB 49,500/mo | 4.8 (174) | private | 30 nights | Permanent |
+| KoHub | Ko Lanta | from THB 49,500/mo | 4.8 (176) | private | 30 nights | Permanent |
 
 ## Price distribution
 

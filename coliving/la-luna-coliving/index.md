@@ -1,6 +1,6 @@
 # La Luna Coliving
 
-> Coliving in Santa Cruz de Tenerife, Spain. Last updated November 26, 2026.
+> Coliving in Santa Cruz de Tenerife, Spain. Last updated December 15, 2026.
 
 - **Location:** Santa Cruz de Tenerife, Spain
 - **Type:** Permanent coliving
@@ -9,6 +9,7 @@
 - **Rating:** <a href="https://maps.google.com/?cid=11928412938559340621&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.5 (22 reviews)</a> <small>· Google</small>
 - **Room types:** private
 - **Dorm available:** No
+- **Wi-Fi (on-site):** 114 Mbps down <small>· operator-reported</small><br><small>Measured by the operator with Movistar&#x27;s speed test on a smartphone in November 2026: 113.7 Mbps down, 127.56 Mbps up, 3.46 ms latency.</small>
 - **Vibe:** 'A 9-room building with an amazing rooftop in the heart of Santa Cruz de Tenerife,' centered on a shared social gathering space.
 - **Minimum stay:** —
 - **Region:** Europe

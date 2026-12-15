@@ -1,6 +1,6 @@
 # Rooms.Taipei
 
-> Coliving in Taipei, Taiwan. Last updated November 26, 2026.
+> Coliving in Taipei, Taiwan. Last updated December 15, 2026.
 
 - **Location:** Taipei, Taiwan
 - **Type:** Permanent coliving

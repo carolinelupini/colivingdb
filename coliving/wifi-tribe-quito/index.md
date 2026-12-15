@@ -1,12 +1,12 @@
 # WiFi Tribe — Quito
 
-> Coliving in Quito, Ecuador. Last updated November 26, 2026.
+> Coliving in Quito, Ecuador. Last updated December 15, 2026.
 
 - **Location:** Quito, Ecuador
 - **Type:** Pop-up / dated edition
 - **Dates:** May 28 - Jun 25, 2027
-- **Price:** from $1,480/mo
-- **Price note:** from $1,480 per chapter (about four weeks) for a shared room at the entry Member tier; returning members pay less and private rooms cost more ($2,470 for a private room) Dates provisional — WiFi Tribe's calendar still lists Quito as coming soon.
+- **Price:** from $1,690/mo
+- **Price note:** from $1,690 per chapter (about four weeks) for a shared room at the entry Member tier; private rooms $2,990; returning members pay less. The chapter page shows $100 off the first six spots. Open to current WiFi Tribe members only.
 - **Room types:** private, shared
 - **Dorm available:** No
 - **Minimum stay:** 28 nights
@@ -20,7 +20,7 @@
 
 | Stay length | From |
 |---|---|
-| Per month | $1,480 |
+| Per month | $1,690 |
 
 WiFi Tribe — Quito does not publish a nightly or weekly rate.
 

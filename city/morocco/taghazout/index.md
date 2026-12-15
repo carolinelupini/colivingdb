@@ -1,14 +1,14 @@
 # Coliving in Taghazout, Morocco
 
-> 4 colivings in Taghazout, Morocco, prices from €420 to €1,300 per month – last updated November 26, 2026.
+> 4 colivings in Taghazout, Morocco, prices from €420 to €1,300 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Adventurekeys | Taghazout | from €420/mo | 4.5 (404) | private, dorm | 2 nights | Permanent |
-| Nomadico Coliving Taghazout | Taghazout | from €715/mo | 4.9 (84) | private, shared | — | Permanent |
-| SunDesk Coliving | Taghazout | from €885/mo | 4.9 (176) | private, shared | 10 nights | Permanent |
+| Adventurekeys | Taghazout | from €420/mo | 4.5 (430) | private, dorm | 2 nights | Permanent |
+| Nomadico Coliving Taghazout | Taghazout | from €715/mo | 4.9 (90) | private, shared | — | Permanent |
+| SunDesk Coliving | Taghazout | from €885/mo | 4.9 (183) | private, shared | 10 nights | Permanent |
 | The Tasga Oudrar II | Taghazout | from $1,429/mo | — | private, dorm | 30 nights | Permanent |
 
 ## Price distribution

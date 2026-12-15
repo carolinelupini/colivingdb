@@ -1,6 +1,6 @@
 # WiFi Tribe — Istanbul
 
-> Coliving in Istanbul, Turkey. Last updated November 26, 2026.
+> Coliving in Istanbul, Turkey. Last updated December 15, 2026.
 
 - **Location:** Istanbul, Turkey
 - **Type:** Pop-up / dated edition

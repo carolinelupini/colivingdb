@@ -1,12 +1,12 @@
 # Coliving in Buenos Aires (Palermo), Argentina
 
-> 1 coliving in Buenos Aires (Palermo), Argentina, prices from €661 to €661 per month – last updated November 26, 2026.
+> 1 coliving in Buenos Aires (Palermo), Argentina, prices from €661 to €661 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Nomadico Coliving Buenos Aires | Buenos Aires (Palermo) | from $740/mo | — | private | 7 nights | Permanent |
+| Nomadico Coliving Buenos Aires | Buenos Aires (Palermo) | from $740/mo | 4.0 (3) | private | 7 nights | Permanent |
 
 ## Price distribution
 

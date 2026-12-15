@@ -1,12 +1,12 @@
 # Surfescape Zanzibar
 
-> Coliving in Kiwengwa, Tanzania. Last updated November 26, 2026.
+> Coliving in Kiwengwa, Tanzania. Last updated December 15, 2026.
 
 - **Location:** Kiwengwa, Tanzania
 - **Type:** Permanent coliving
 - **Price:** from €900/mo
 - **Price note:** from €900/month
-- **Rating:** <a href="https://maps.google.com/?cid=16966152235554415037&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 3.9 (137 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=16966152235554415037&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 3.9 (140 reviews)</a> <small>· Google</small>
 - **Room types:** —
 - **Dorm available:** No
 - **Wi-Fi (on-site):** 20 Mbps down <small>· operator-reported</small><br><small>Operator-reported, 2026-08-05.</small>
@@ -18,7 +18,7 @@
 - **Area:** Kiwengwa, on the northeast coast of Unguja, known for its reef-sheltered beach and steady trade winds.
 - **Nearest airports:** Abeid Amani Karume International Airport (ZNZ) ~31 km; Julius Nyerere International Airport (DAR) ~100 km; Tanga Airport (TGT) ~106 km
 - **Website:** https://www.surfescape.com/destinations/zanzibar
-- **Rating:** 3.9 from 137 Google reviews
+- **Rating:** 3.9 from 140 Google reviews
 
 ## Rates
 

@@ -1,6 +1,6 @@
 # Coliving in India with private rooms
 
-> 7 of the 9 colivings in India offer a private room, cheapest first. Last updated November 26, 2026.
+> 8 of the 10 colivings in India offer a private room, cheapest first. Last updated December 15, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|
@@ -11,5 +11,6 @@
 | [NomadGao](/coliving/nomadgao/index.md) | Goa | from INR 35,000/mo | private | 7 nights | Permanent |
 | [Mazal Waddo Residence](/coliving/mazal-waddo-residence/index.md) | Anjuna, Goa | from $577/mo | private | 30 nights | Permanent |
 | [aColmeia](/coliving/acolmeia/index.md) | Candolim (Saipem), Goa | from €540/mo | private | 8 nights | Permanent |
+| [Nomads in Wonderlands — India Jungle (Jan 2027)](/coliving/nomads-in-wonderlands-india-jungle-jan-2027/index.md) | Dandeli, Karnataka | from €1,250/event | private, shared | 28 nights | Pop-up |
 
 Source: https://colivingdb.com/country/india/private-rooms/

@@ -1,6 +1,6 @@
 # Coliving in Adeje, Spain
 
-> 1 coliving in Adeje, Spain, prices from €620 to €620 per month – last updated November 26, 2026.
+> 1 coliving in Adeje, Spain, prices from €620 to €620 per month – last updated December 15, 2026.
 
 ## All colivings
 

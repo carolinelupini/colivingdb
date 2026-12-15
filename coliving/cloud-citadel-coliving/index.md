@@ -1,6 +1,6 @@
 # Cloud Citadel Coliving
 
-> Coliving in Briançon, France. Last updated November 26, 2026.
+> Coliving in Briançon, France. Last updated December 15, 2026.
 
 - **Location:** Briançon, France
 - **Type:** Permanent coliving

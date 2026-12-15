@@ -1,6 +1,6 @@
 # The Plakias (Plakias Residence)
 
-> Coliving in Plakias, Greece. Last updated November 26, 2026.
+> Coliving in Plakias, Greece. Last updated December 15, 2026.
 
 - **Location:** Plakias, Greece
 - **Type:** Permanent coliving

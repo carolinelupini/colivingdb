@@ -1,11 +1,11 @@
 # Coliving in Esmoriz, Portugal
 
-> 1 coliving in Esmoriz, Portugal – last updated November 26, 2026.
+> 1 coliving in Esmoriz, Portugal – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Behappy Lodge | Esmoriz | On request | 4.9 (365) | private, shared, dorm | — | Permanent |
+| Behappy Lodge | Esmoriz | On request | 4.9 (366) | private, shared, dorm | — | Permanent |
 
 Source: https://colivingdb.com/city/portugal/esmoriz/

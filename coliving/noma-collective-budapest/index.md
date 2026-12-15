@@ -1,6 +1,6 @@
 # Noma Collective — Budapest
 
-> Coliving in Budapest, Hungary. Last updated November 26, 2026.
+> Coliving in Budapest, Hungary. Last updated December 15, 2026.
 
 - **Location:** Budapest, Hungary
 - **Type:** Pop-up / dated edition

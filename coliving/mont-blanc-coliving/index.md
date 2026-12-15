@@ -1,6 +1,6 @@
 # Mont Blanc Coliving
 
-> Coliving in Finhaut, Switzerland. Last updated November 26, 2026.
+> Coliving in Finhaut, Switzerland. Last updated December 15, 2026.
 
 - **Location:** Finhaut, Switzerland
 - **Type:** Permanent coliving

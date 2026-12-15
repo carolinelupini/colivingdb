@@ -1,6 +1,6 @@
 # Zen Den Coliving
 
-> Coliving in Arona (Tenerife), Spain. Last updated November 26, 2026.
+> Coliving in Arona (Tenerife), Spain. Last updated December 15, 2026.
 
 - **Location:** Arona (Tenerife), Spain
 - **Type:** Permanent coliving

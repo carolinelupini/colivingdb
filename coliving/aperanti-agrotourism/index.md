@@ -1,6 +1,6 @@
 # Aperanti Agrotourism
 
-> Coliving in Pera Orinis, Cyprus. Last updated November 26, 2026.
+> Coliving in Pera Orinis, Cyprus. Last updated December 15, 2026.
 
 - **Location:** Pera Orinis, Cyprus
 - **Type:** Pop-up / dated edition
@@ -17,7 +17,7 @@
 - **Timezone:** GMT+2 winter / GMT+3 summer <small>· US East: your evenings · Central Europe: full workday overlap</small>
 - **Tags:** rural, eco, community
 - **Nearest airports:** Ercan International Airport (ECN) ~27 km; Larnaca International Airport (LCA) ~38 km; Lefkoniko Airport / Geçitkale Air Base (GEC) ~48 km
-- **Website:** https://www.mapmelon.com/colivings/aperanti-agrotourism?ref=colivingdb
+- **Website:** https://www.aperantiagrotourism.com/stay-with-us
 
 ## Rates
 

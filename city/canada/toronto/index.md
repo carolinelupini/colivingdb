@@ -1,6 +1,6 @@
 # Coliving in Toronto, Canada
 
-> 1 coliving in Toronto, Canada, prices from €889 to €889 per month – last updated November 26, 2026.
+> 1 coliving in Toronto, Canada, prices from €889 to €889 per month – last updated December 15, 2026.
 
 ## All colivings
 

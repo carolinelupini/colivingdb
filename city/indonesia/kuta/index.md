@@ -1,13 +1,13 @@
 # Coliving in Kuta, Indonesia
 
-> 2 colivings in Kuta, Indonesia, prices from €519 to €532 per month – last updated November 26, 2026.
+> 2 colivings in Kuta, Indonesia, prices from €519 to €532 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| The Sunset III | Kuta | from $573/mo | 4.7 (119) | private | 30 nights | Permanent |
-| The Sunset II | Kuta | from $588/mo | 4.7 (119) | private | 30 nights | Permanent |
+| The Sunset III | Kuta | from $573/mo | 4.7 (120) | private | 30 nights | Permanent |
+| The Sunset II | Kuta | from $588/mo | 4.7 (120) | private | 30 nights | Permanent |
 
 ## Price distribution
 

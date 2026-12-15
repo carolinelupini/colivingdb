@@ -1,12 +1,12 @@
 # Coliving in Guatemala
 
-> 5 colivings in Guatemala, prices from €819 to €1,293 per month – last updated November 26, 2026.
+> 5 colivings in Guatemala, prices from €819 to €1,293 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Nomadico Antigua | Antigua Guatemala | from $890/mo | 5.0 (10) | private, shared | — | Permanent |
+| Nomadico Antigua | Antigua Guatemala | from $890/mo | 5.0 (11) | private, shared | — | Permanent |
 | WiFi Tribe — Antigua | Antigua | from $1,490/mo | — | private, shared | 28 nights | Pop-up |
 | Noma Tribe — Antigua Guatemala (Apr 2027) | Antigua Guatemala | from $1,800/event | — | private, shared | — | Pop-up |
 | Noma Tribe — Antigua Guatemala (Oct 2027) | Antigua Guatemala | from $1,800/event | — | private, shared | — | Pop-up |

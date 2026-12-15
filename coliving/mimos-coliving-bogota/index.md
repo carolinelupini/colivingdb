@@ -1,12 +1,12 @@
 # Mimos Coliving - Bogota
 
-> Coliving in Bogotá, Colombia. Last updated November 26, 2026.
+> Coliving in Bogotá, Colombia. Last updated December 15, 2026.
 
 - **Location:** Bogotá, Colombia
 - **Type:** Permanent coliving
 - **Price:** from €480/mo
 - **Price note:** €480/mo (discounted from €525); ~€17.50/night equivalent
-- **Rating:** <a href="https://maps.google.com/?cid=16418972322161261675&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (7 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=16418972322161261675&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (6 reviews)</a> <small>· Google</small>
 - **Room types:** private
 - **Dorm available:** No
 - **Vibe:** Part of the Mimos Coliving family brand — community-first, inclusive shared homes for people in transition (newcomers, digital nomads, professionals between homes) with flexible one-to-six-month stays, light shared chores, and thoughtful applicant screening for community fit.
@@ -17,7 +17,7 @@
 - **Tags:** city, community
 - **Nearest airports:** El Dorado International Airport (BOG) ~11 km; Vanguardia Airport (VVC) ~73 km; Perales Airport (IBE) ~122 km
 - **Website:** https://mimoscoliving.com/
-- **Rating:** 5.0 from 7 Google reviews
+- **Rating:** 5.0 from 6 Google reviews
 
 ## Rates
 

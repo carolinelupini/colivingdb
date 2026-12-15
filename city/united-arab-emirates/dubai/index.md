@@ -1,13 +1,13 @@
 # Coliving in Dubai, United Arab Emirates
 
-> 2 colivings in Dubai, United Arab Emirates, prices from €238 to €238 per month – last updated November 26, 2026.
+> 2 colivings in Dubai, United Arab Emirates, prices from €238 to €238 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Dot Coliv | Dubai | from AED 1,000/mo | 4.5 (65) | shared, private | — | Permanent |
-| HIVE | Dubai | On request | 4.2 (57) | private | — | Permanent |
+| Dot Coliv | Dubai | from AED 1,000/mo | 4.5 (64) | shared, private | — | Permanent |
+| HIVE | Dubai | On request | 4.3 (58) | private | — | Permanent |
 
 ## Price distribution
 

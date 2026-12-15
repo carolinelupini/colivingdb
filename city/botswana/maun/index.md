@@ -1,6 +1,6 @@
 # Coliving in Maun, Botswana
 
-> 1 coliving in Maun, Botswana – last updated November 26, 2026.
+> 1 coliving in Maun, Botswana – last updated December 15, 2026.
 
 ## All colivings
 

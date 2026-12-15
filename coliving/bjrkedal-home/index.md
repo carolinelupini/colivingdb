@@ -1,6 +1,6 @@
 # Bjørkedal Home
 
-> Coliving in Volda, Norway. Last updated November 26, 2026.
+> Coliving in Volda, Norway. Last updated December 15, 2026.
 
 - **Location:** Volda, Norway
 - **Type:** Permanent coliving

@@ -1,13 +1,13 @@
 # Coliving in Canggu, Indonesia
 
-> 3 colivings in Canggu, Indonesia, prices from €363 to €831 per month – last updated November 26, 2026.
+> 3 colivings in Canggu, Indonesia, prices from €363 to €831 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
 | Matra Bali | Canggu | from IDR 7,500,000/mo | 4.3 (124) | private | — | Permanent |
-| Tropical Nomad Coliving | Canggu | from $950/mo | 4.5 (402) | private | — | Permanent |
+| Tropical Nomad Coliving | Canggu | from $950/mo | 4.5 (409) | private | — | Permanent |
 | Coworksurf Berawa (Canggu) | Canggu | On request | 4.3 (20) | private | — | Permanent |
 
 ## Price distribution

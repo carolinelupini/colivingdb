@@ -1,12 +1,13 @@
 # Coliving in Tanzania
 
-> 4 colivings in Tanzania, prices from €900 to €900 per month – last updated November 26, 2026.
+> 5 colivings in Tanzania, prices from €650 to €900 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Surfescape Zanzibar | Kiwengwa | from €900/mo | 3.9 (137) | — | — | Permanent |
+| Beeloha Zanzibar | Paje | from €650/mo | — | private | 30 nights | Permanent |
+| Surfescape Zanzibar | Kiwengwa | from €900/mo | 3.9 (140) | — | — | Permanent |
 | AfricaNomads — Zanzibar (Jambiani, Mar 2027) | Jambiani, Zanzibar | from $440/wk | — | private | — | Pop-up |
 | AfricaNomads — Kilimanjaro (Moshi) | Kilimanjaro (Moshi) | from $440/wk | — | private | — | Pop-up |
 | AfricaNomads — Lamu to Zanzibar Expedition (Mar 2027) | Lamu → Zanzibar | from $440/wk | — | private | — | Pop-up |
@@ -15,6 +16,7 @@
 
 | Band (EUR/mo) | Colivings |
 |---|---|
+| 500–800 | 1 |
 | 800–1200 | 1 |
 
 ## Upcoming pop-ups

@@ -1,6 +1,6 @@
 # The Journey of a Dream · Enchanted Coliving
 
-> Coliving in Charente-Maritime, France. Last updated November 26, 2026.
+> Coliving in Charente-Maritime, France. Last updated December 15, 2026.
 
 - **Location:** Charente-Maritime, France
 - **Type:** Permanent coliving

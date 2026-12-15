@@ -1,6 +1,6 @@
 # Coliving in Bansko, Bulgaria
 
-> 7 colivings, 1 nomad festival and 1 community chapter in Bansko, Bulgaria, prices from €280 to €850 per month – last updated November 26, 2026.
+> 8 colivings, 1 nomad festival and 1 community chapter in Bansko, Bulgaria, prices from €280 to €850 per month – last updated December 15, 2026.
 
 ## All colivings
 
@@ -12,9 +12,10 @@
 | Nomadico Coliving Bansko | Bansko | from €638/mo | 4.9 (18) | private, shared | 7 nights | Permanent |
 | The Pirin | Bansko | from $832/mo | — | private | 30 nights | Permanent |
 | Coliving Valentina Bansko | Bansko | from €850/mo | 4.6 (107) | private | — | Permanent |
-| Coliving Bansko by "Coworking Bansko" and Networking Premium | Bansko | On request | 4.3 (117) | private | — | Permanent |
+| Coliving Bansko by "Coworking Bansko" and Networking Premium | Bansko | On request | 4.3 (118) | private | — | Permanent |
 | Pangea — Bansko | Bansko | from $299/ticket | — | — | — | Pop-up |
 | Bansko Nomad Fest 2027 | Bansko | from €225/ticket | — | — | — | Festival |
+| Mate Coliving — Bansko (Jun 2027) | Bansko | from €625/event | — | private | 15 nights | Pop-up |
 
 ## Price distribution
 
@@ -28,5 +29,6 @@
 
 - Pangea — Bansko — Jun 27 - Jul 23, 2027
 - Bansko Nomad Fest 2027 — Jun 20 - 27, 2027
+- Mate Coliving — Bansko (Jun 2027) — Jun 19 - Jul 19, 2027
 
 Source: https://colivingdb.com/city/bulgaria/bansko/

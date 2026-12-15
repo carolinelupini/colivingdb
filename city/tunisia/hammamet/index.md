@@ -1,0 +1,17 @@
+# Coliving in Hammamet, Tunisia
+
+> 1 coliving in Hammamet, Tunisia, prices from €600 to €600 per month – last updated December 15, 2026.
+
+## All colivings
+
+| Coliving | City | Price from | Rating | Rooms | Min stay | Type |
+|---|---|---|---|---|---|---|
+| Dar Fenina | Hammamet | from €600/mo | — | private | 7 nights | Permanent |
+
+## Price distribution
+
+| Band (EUR/mo) | Colivings |
+|---|---|
+| 500–800 | 1 |
+
+Source: https://colivingdb.com/city/tunisia/hammamet/

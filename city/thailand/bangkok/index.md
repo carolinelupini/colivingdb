@@ -1,12 +1,12 @@
 # Coliving in Bangkok, Thailand
 
-> 1 coliving in Bangkok, Thailand, prices from €262 to €262 per month – last updated November 26, 2026.
+> 1 coliving in Bangkok, Thailand, prices from €262 to €262 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| The Yard Hostel | Bangkok | from $300/mo | 4.7 (843) | private, dorm | — | Permanent |
+| The Yard Hostel | Bangkok | from $300/mo | 4.7 (868) | private, dorm | — | Permanent |
 
 ## Price distribution
 

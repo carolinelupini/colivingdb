@@ -1,6 +1,6 @@
 # The Tasga Oudrar II
 
-> Coliving in Taghazout, Morocco. Last updated November 26, 2026.
+> Coliving in Taghazout, Morocco. Last updated December 15, 2026.
 
 - **Location:** Taghazout, Morocco
 - **Type:** Permanent coliving

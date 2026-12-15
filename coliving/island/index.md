@@ -1,6 +1,6 @@
 # Island colivings
 
-> 80 colivings on islands in 14 countries. Updated November 26, 2026.
+> 82 colivings on islands in 14 countries. Updated December 15, 2026.
 
 | Coliving | City | Country | Price from | Min stay | Type |
 |---|---|---|---|---|---|
@@ -84,5 +84,7 @@
 | [BOND Coliving](/coliving/bond-coliving/index.md) | Funchal, Madeira | Portugal | On request | 30 nights | Permanent |
 | [Outsite Azores - Ribeira Grande](/coliving/outsite-azores-ribeira-grande/index.md) | Ribeira Grande, São Miguel, Azores | Portugal | On request | — | Permanent |
 | [Outsite Azores - Fenais](/coliving/outsite-azores-fenais/index.md) | Fenais da Luz, São Miguel, Azores | Portugal | On request | — | Permanent |
+| [Unsettled — Ubud (Dec 2026)](/coliving/unsettled-ubud-dec-2026/index.md) | Ubud, Bali | Indonesia | from €2,024/event | 14 nights | Pop-up |
+| [The Unbound Collective — Bali (May 2027)](/coliving/the-unbound-collective-bali-may-2027/index.md) | Bali | Indonesia | from R18,500/event | 10 nights | Pop-up |
 
 Source: https://colivingdb.com/coliving/island/

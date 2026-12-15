@@ -1,12 +1,12 @@
 # Nomadico Coliving Ericeira
 
-> Coliving in Ericeira, Portugal. Last updated November 26, 2026.
+> Coliving in Ericeira, Portugal. Last updated December 15, 2026.
 
 - **Location:** Ericeira, Portugal
 - **Type:** Permanent coliving
 - **Price:** from €542/mo
 - **Price note:** from €542 per 4 weeks for a shared room; private rooms from €833
-- **Rating:** <a href="https://maps.google.com/?cid=6542100931878043795&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.9 (28 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=6542100931878043795&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.9 (30 reviews)</a> <small>· Google</small>
 - **Room types:** private, shared
 - **Dorm available:** No
 - **Vibe:** Laid back vibes with active outdoor surf and beach culture
@@ -17,7 +17,7 @@
 - **Tags:** beach, surf, coworking, community, wellness
 - **Nearest airports:** Cascais Airport (CAT) ~27 km; Lisbon Humberto Delgado Airport (LIS) ~32 km
 - **Website:** https://www.nomadico.io/ericeira-coliving
-- **Rating:** 4.9 from 28 Google reviews
+- **Rating:** 4.9 from 30 Google reviews
 
 ## Rates
 

@@ -1,12 +1,12 @@
 # Coliving in Nuño Gómez, Toledo, Spain
 
-> 1 coliving in Nuño Gómez, Toledo, Spain, prices from €540 to €540 per month – last updated November 26, 2026.
+> 1 coliving in Nuño Gómez, Toledo, Spain, prices from €540 to €540 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Hamlet's Friends | Nuño Gómez, Toledo | from €540/mo | 5.0 (211) | private | 28 nights | Permanent |
+| Hamlet's Friends | Nuño Gómez, Toledo | from €540/mo | 5.0 (220) | private | 28 nights | Permanent |
 
 ## Price distribution
 

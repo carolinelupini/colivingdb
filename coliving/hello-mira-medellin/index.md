@@ -1,11 +1,12 @@
 # Hello Mira — Medellín
 
-> Coliving in Medellín, Colombia. Last updated November 26, 2026.
+> Coliving in Medellín, Colombia. Last updated December 15, 2026.
 
 - **Location:** Medellín, Colombia
 - **Type:** Permanent coliving
 - **Price:** from €65/night
 - **Price note:** from €65 per person per day for a stay of 14 to 180 days you choose; the daily rate covers a coliving room, coworking and round-trip flights, with a supplement based on where you fly from. A Mira Pass (€300 a year) is required to book, and rates vary by season.
+- **Rating:** <a href="https://maps.google.com/?cid=17474565300758887214&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.9 (15 reviews)</a> <small>· Google</small>
 - **Room types:** private, shared
 - **Dorm available:** No
 - **Minimum stay:** 14 nights
@@ -16,6 +17,7 @@
 - **Not included:** Meals, Local taxes, International flight supplement (priced by distance from departure city), Annual Mira Pass membership (required to book, priced separately)
 - **Nearest airports:** Enrique Olaya Herrera Airport (EOH) ~3 km; Jose Maria Córdova International Airport (MDE) ~19 km; El Caraño Airport (UIB) ~132 km
 - **Website:** https://book.hello-mira.com/en/offers/ofr_8620955590ed486aa32720beede9fa3e
+- **Rating:** 4.9 from 15 Google reviews
 
 ## Rates
 

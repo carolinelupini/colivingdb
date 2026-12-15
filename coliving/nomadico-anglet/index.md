@@ -1,12 +1,12 @@
 # Nomadico Anglet
 
-> Coliving in Anglet, France. Last updated November 26, 2026.
+> Coliving in Anglet, France. Last updated December 15, 2026.
 
 - **Location:** Anglet, France
 - **Type:** Permanent coliving
 - **Price:** from €370/mo
 - **Price note:** from €370 per 4 weeks for a shared room (Mar–Apr, Oct 16 – Dec 15), private from €790; May–June 15 and Sep 15 – Oct 15 run €460 / €990
-- **Rating:** <a href="https://maps.google.com/?cid=3540204949891444371&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (6 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=3540204949891444371&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (9 reviews)</a> <small>· Google</small>
 - **Room types:** private, shared
 - **Dorm available:** No
 - **Vibe:** 'Live Globally, Connect Locally' — community managers organize events and adventures at every Nomadico location.
@@ -17,7 +17,7 @@
 - **Tags:** beach, surf, coworking, community
 - **Nearest airports:** Biarritz Pays Basque airport (BIQ) ~1 km; Bordeaux–Mérignac Airport (BOD) ~163 km; San Sebastián Airport (EAS) ~26 km
 - **Website:** https://www.nomadico.io/anglet-coliving
-- **Rating:** 5.0 from 6 Google reviews
+- **Rating:** 5.0 from 9 Google reviews
 
 ## Rates
 

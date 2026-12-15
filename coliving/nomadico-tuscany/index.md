@@ -1,6 +1,6 @@
 # Nomadico Tuscany
 
-> Coliving in Tuscany, Italy. Last updated November 26, 2026.
+> Coliving in Tuscany, Italy. Last updated December 15, 2026.
 
 - **Location:** Tuscany, Italy
 - **Type:** Permanent coliving

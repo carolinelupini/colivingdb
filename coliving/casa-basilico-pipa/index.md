@@ -1,12 +1,12 @@
 # Casa Basilico — Pipa
 
-> Coliving in Pipa (Tibau do Sul), Brazil. Last updated November 26, 2026.
+> Coliving in Pipa (Tibau do Sul), Brazil. Last updated December 15, 2026.
 
 - **Location:** Pipa (Tibau do Sul), Brazil
 - **Type:** Pop-up / dated edition
 - **Dates:** Jan 15 - Mar 15, 2027
 - **Price:** from €2,447/mo
-- **Price note:** from €2,447/month (February, Comfort Chalet with its own kitchen). January from €2,697, with one room left. The 1-Bedroom Chalet is waitlist-only in both months; in February the Premium Chalet with jacuzzi is €2,597 and the 2-Bedroom Chalet €2,847.
+- **Price note:** from €2,447/month (February, Comfort Chalet with its own kitchen; one left). January is sold out in every chalet. In February the Premium Chalet with jacuzzi is €2,597 (three left) and the 2-Bedroom Chalet €2,847 (two left); the 1-Bedroom Chalet is waitlist-only. Availability as read on the operator's page on December 15, 2026.
 - **Room types:** private
 - **Dorm available:** No
 - **Wi-Fi (on-site):** 100 Mbps down <small>· operator-reported</small>

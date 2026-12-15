@@ -1,6 +1,6 @@
 # Boundless Life — Syros
 
-> Coliving in Syros, Greece. Last updated November 26, 2026.
+> Coliving in Syros, Greece. Last updated December 15, 2026.
 
 - **Location:** Syros, Greece
 - **Type:** Pop-up / dated edition

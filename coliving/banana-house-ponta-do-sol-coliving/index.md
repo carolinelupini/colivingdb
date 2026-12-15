@@ -1,12 +1,12 @@
 # Banana House (Ponta do Sol Coliving)
 
-> Coliving in Ponta do Sol, Madeira, Portugal. Last updated November 26, 2026.
+> Coliving in Ponta do Sol, Madeira, Portugal. Last updated December 15, 2026.
 
 - **Location:** Ponta do Sol, Madeira, Portugal
 - **Type:** Permanent coliving
 - **Price:** from €997/mo
 - **Price note:** from €997/month; February 2027 from €1,087 a month or €625 for a half month. Fully booked in December 2026 and January 2027.
-- **Rating:** <a href="https://maps.google.com/?cid=8226354413972776474&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.5 (19 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=8226354413972776474&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.6 (20 reviews)</a> <small>· Google</small>
 - **Room types:** private
 - **Dorm available:** No
 - **Vibe:** 'We let you actually focus during the day, so your manager doesn't kick you out of your job. When the laptops close, pasta, wine, and sunsets take over.'
@@ -17,7 +17,7 @@
 - **Tags:** island, coworking, community
 - **Nearest airports:** Cristiano Ronaldo International Airport (FNC) ~31 km; Porto Santo Airport (PXO) ~83 km
 - **Website:** https://pontadosolcoliving.com/
-- **Rating:** 4.5 from 19 Google reviews
+- **Rating:** 4.6 from 20 Google reviews
 
 ## Rates
 

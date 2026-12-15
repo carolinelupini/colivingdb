@@ -1,12 +1,12 @@
 # WiFi Tribe — Palma de Mallorca
 
-> Coliving in Palma de Mallorca, Spain. Last updated November 26, 2026.
+> Coliving in Palma de Mallorca, Spain. Last updated December 15, 2026.
 
 - **Location:** Palma de Mallorca, Spain
 - **Type:** Pop-up / dated edition
 - **Dates:** Apr 23 - May 21, 2027
 - **Price:** from $1,890/mo
-- **Price note:** FULLY BOOKED (per WiFi Tribe, September 11, 2026) — from $1,890 per chapter (about four weeks) for a shared room at the entry Member tier; returning members pay less and private rooms cost more ($3,390 for a private room)
+- **Price note:** FULLY BOOKED (per WiFi Tribe, December 15, 2026) — from $1,890 per chapter (about four weeks) for a shared room at the entry Member tier; returning members pay less and private rooms cost more ($3,390 for a private room)
 - **Room types:** private, shared
 - **Dorm available:** No
 - **Minimum stay:** 28 nights

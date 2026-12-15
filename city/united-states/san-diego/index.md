@@ -1,12 +1,12 @@
 # Coliving in San Diego, United States
 
-> 1 coliving in San Diego, United States, prices from €4,063 to €4,063 per month – last updated November 26, 2026.
+> 1 coliving in San Diego, United States, prices from €4,063 to €4,063 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Outsite San Diego - Golden Hill | San Diego | from $4,634/mo | 3.7 (11) | private | — | Permanent |
+| Outsite San Diego - Golden Hill | San Diego | from $4,634/mo | 3.8 (12) | private | — | Permanent |
 
 ## Price distribution
 

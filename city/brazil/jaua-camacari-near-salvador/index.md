@@ -1,12 +1,12 @@
 # Coliving in Jauá (Camaçari), near Salvador, Brazil
 
-> 1 coliving in Jauá (Camaçari), near Salvador, Brazil, prices from €652 to €652 per month – last updated November 26, 2026.
+> 1 coliving in Jauá (Camaçari), near Salvador, Brazil, prices from €652 to €652 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| INFINI Coliving | Jauá (Camaçari), near Salvador | from BRL 3,813/mo | 4.6 (27) | private | 1 night | Permanent |
+| INFINI Coliving | Jauá (Camaçari), near Salvador | from BRL 3,813/mo | 4.7 (32) | private | 1 night | Permanent |
 
 ## Price distribution
 

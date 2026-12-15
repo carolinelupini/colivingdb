@@ -1,12 +1,12 @@
 # Nomadico Coliving Tarifa
 
-> Coliving in Tarifa, Spain. Last updated November 26, 2026.
+> Coliving in Tarifa, Spain. Last updated December 15, 2026.
 
 - **Location:** Tarifa, Spain
 - **Type:** Permanent coliving
 - **Price:** from €688/mo
 - **Price note:** from €688 per 4 weeks for a double with shared bathroom (Dec–Mar); €764 in October and November; larger doubles up to €1,128
-- **Rating:** <a href="https://maps.google.com/?cid=2523500891096816028&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (21 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=2523500891096816028&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (26 reviews)</a> <small>· Google</small>
 - **Room types:** private, shared
 - **Dorm available:** No
 - **Vibe:** 'Community is our secret sauce' — community managers organize events and adventures, with partnerships with local hosts.
@@ -17,7 +17,7 @@
 - **Tags:** beach, surf, coworking, community
 - **Nearest airports:** Gibraltar Airport (GIB) ~28 km; Tangier Ibn Battuta Airport (TNG) ~42 km; Sania Ramel Airport (TTU) ~53 km
 - **Website:** https://www.nomadico.io/tarifa-coliving
-- **Rating:** 5.0 from 21 Google reviews
+- **Rating:** 5.0 from 26 Google reviews
 
 ## Rates
 

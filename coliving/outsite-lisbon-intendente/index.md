@@ -1,6 +1,6 @@
 # Outsite Lisbon - Intendente
 
-> Coliving in Lisbon, Portugal. Last updated November 26, 2026.
+> Coliving in Lisbon, Portugal. Last updated December 15, 2026.
 
 - **Location:** Lisbon, Portugal
 - **Type:** Permanent coliving

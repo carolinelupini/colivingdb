@@ -1,12 +1,12 @@
 # Coliving in S'Arenal (Mallorca), Spain
 
-> 1 coliving in S'Arenal (Mallorca), Spain, prices from €950 to €950 per month – last updated November 26, 2026.
+> 1 coliving in S'Arenal (Mallorca), Spain, prices from €950 to €950 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Bedndesk | S'Arenal (Mallorca) | from €750/mo | 4.7 (71) | private | 30 nights | Permanent |
+| Bedndesk | S'Arenal (Mallorca) | from €750/mo | 4.7 (72) | private | 30 nights | Permanent |
 
 ## Price distribution
 

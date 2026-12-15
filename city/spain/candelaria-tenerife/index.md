@@ -1,12 +1,12 @@
 # Coliving in Candelaria, Tenerife, Spain
 
-> 1 coliving in Candelaria, Tenerife, Spain, prices from €940 to €940 per month – last updated November 26, 2026.
+> 1 coliving in Candelaria, Tenerife, Spain, prices from €940 to €940 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Maraya Coliving & Coworking | Candelaria, Tenerife | from €940/mo | 4.9 (100) | private, shared, dorm | 14 nights | Permanent |
+| Maraya Coliving & Coworking | Candelaria, Tenerife | from €940/mo | 4.9 (99) | private, shared, dorm | 14 nights | Permanent |
 
 ## Price distribution
 

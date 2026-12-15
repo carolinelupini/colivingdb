@@ -1,11 +1,11 @@
 # Coliving in Cádiz, Spain
 
-> 1 coliving in Cádiz, Spain – last updated November 26, 2026.
+> 1 coliving in Cádiz, Spain – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Coliving Cadiz | Cádiz | On request | 5.0 (28) | private | — | Permanent |
+| Coliving Cadiz | Cádiz | On request | 5.0 (29) | private | — | Permanent |
 
 Source: https://colivingdb.com/city/spain/cadiz/

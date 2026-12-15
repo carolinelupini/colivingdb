@@ -1,6 +1,6 @@
 # Hello Mira — Barcelona
 
-> Coliving in Barcelona, Spain. Last updated November 26, 2026.
+> Coliving in Barcelona, Spain. Last updated December 15, 2026.
 
 - **Location:** Barcelona, Spain
 - **Type:** Permanent coliving

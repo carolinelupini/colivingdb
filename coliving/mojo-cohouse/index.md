@@ -1,6 +1,6 @@
 # Mojo Cohouse
 
-> Coliving in Palermo, Italy. Last updated November 26, 2026.
+> Coliving in Palermo, Italy. Last updated December 15, 2026.
 
 - **Location:** Palermo, Italy
 - **Type:** Permanent coliving

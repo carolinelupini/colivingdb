@@ -1,6 +1,6 @@
 # Swiss Escape
 
-> Coliving in Grimentz, Switzerland. Last updated November 26, 2026.
+> Coliving in Grimentz, Switzerland. Last updated December 15, 2026.
 
 - **Location:** Grimentz, Switzerland
 - **Type:** Permanent coliving

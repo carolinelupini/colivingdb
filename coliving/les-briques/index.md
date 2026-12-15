@@ -1,6 +1,6 @@
 # Les Briques
 
-> Coliving in Lion-sur-Mer, France. Last updated November 26, 2026.
+> Coliving in Lion-sur-Mer, France. Last updated December 15, 2026.
 
 - **Location:** Lion-sur-Mer, France
 - **Type:** Permanent coliving

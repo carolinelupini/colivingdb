@@ -1,12 +1,12 @@
 # Rosales Residence
 
-> Coliving in Medellin, Colombia. Last updated November 26, 2026.
+> Coliving in Medellin, Colombia. Last updated December 15, 2026.
 
 - **Location:** Medellin, Colombia
 - **Type:** Permanent coliving
 - **Price:** from $992/mo
 - **Price note:** from BGN 1,702/mo studio ≈ €870
-- **Rating:** <a href="https://maps.google.com/?cid=3139458639642477681&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.6 (248 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=3139458639642477681&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.6 (247 reviews)</a> <small>· Google</small>
 - **Room types:** private
 - **Dorm available:** No
 - **Wi-Fi (on-site):** 197 Mbps down <small>· operator-reported</small>
@@ -23,7 +23,7 @@
 - **Nearest airports:** Enrique Olaya Herrera Airport (EOH) ~2 km; El Dorado International Airport (BOG) ~234 km; Jose Maria Córdova International Airport (MDE) ~20 km
 - **Getting there:** José María Córdova International (MDE), ~45 min; Olaya Herrera domestic airport (EOH), under 15 min. Airport pickup available on booking.
 - **Website:** https://coliving.com/spaces/syb1zbe8
-- **Rating:** 4.6 from 248 Google reviews
+- **Rating:** 4.6 from 247 Google reviews
 
 ## Rates
 

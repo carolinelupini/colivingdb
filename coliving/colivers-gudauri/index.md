@@ -1,6 +1,6 @@
 # CoLivers — Gudauri
 
-> Coliving in Gudauri, Georgia. Last updated November 26, 2026.
+> Coliving in Gudauri, Georgia. Last updated December 15, 2026.
 
 - **Location:** Gudauri, Georgia
 - **Type:** Pop-up / dated edition
@@ -21,6 +21,6 @@
 
 ## About
 
-Winter coliving for 20 in a wooden chalet at the foot of Georgia's biggest ski area, with a large basement floor for working, eating and relaxing. Arrivals and departures are on Sundays.
+Winter coliving for 20 in a wooden chalet at the foot of Georgia's biggest ski area, with a large basement floor for working, eating and relaxing. Arrivals and departures are on Sundays. CoLivers currently sells this experience only to Italian speakers (the operator confirmed this on November 23, 2026), so expect an Italian-language group and booking.
 
 Source: https://colivingdb.com/coliving/colivers-gudauri/

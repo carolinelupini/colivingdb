@@ -1,6 +1,6 @@
 # Coliving in Green Island, Taiwan
 
-> 1 nomad festival in Green Island, Taiwan – last updated November 26, 2026.
+> 1 nomad festival in Green Island, Taiwan – last updated December 15, 2026.
 
 ## All colivings
 

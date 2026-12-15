@@ -1,6 +1,6 @@
 # Mimos Coliving - Toronto Annex
 
-> Coliving in Toronto, Canada. Last updated November 26, 2026.
+> Coliving in Toronto, Canada. Last updated December 15, 2026.
 
 - **Location:** Toronto, Canada
 - **Type:** Permanent coliving

@@ -1,6 +1,6 @@
 # Coliving in Charente-Maritime, France
 
-> 1 coliving in Charente-Maritime, France – last updated November 26, 2026.
+> 1 coliving in Charente-Maritime, France – last updated December 15, 2026.
 
 ## All colivings
 

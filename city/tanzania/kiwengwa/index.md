@@ -1,12 +1,12 @@
 # Coliving in Kiwengwa, Tanzania
 
-> 1 coliving in Kiwengwa, Tanzania, prices from €900 to €900 per month – last updated November 26, 2026.
+> 1 coliving in Kiwengwa, Tanzania, prices from €900 to €900 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Surfescape Zanzibar | Kiwengwa | from €900/mo | 3.9 (137) | — | — | Permanent |
+| Surfescape Zanzibar | Kiwengwa | from €900/mo | 3.9 (140) | — | — | Permanent |
 
 ## Price distribution
 

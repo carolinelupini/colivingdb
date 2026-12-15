@@ -1,12 +1,12 @@
 # Neighbourgood Napier
 
-> Coliving in Cape Town, South Africa. Last updated November 26, 2026.
+> Coliving in Cape Town, South Africa. Last updated December 15, 2026.
 
 - **Location:** Cape Town, South Africa
 - **Type:** Permanent coliving
 - **Price:** from R13,000/mo
 - **Price note:** brand-wide from ~€749/mo
-- **Rating:** <a href="https://maps.google.com/?cid=6265721506464942528&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (2 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=6265721506464942528&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (1 reviews)</a> <small>· Google</small>
 - **Room types:** private, shared
 - **Dorm available:** No
 - **Vibe:** 'Connected spaces where good people belong and thrive' for the modern traveller.
@@ -16,7 +16,7 @@
 - **Tags:** city, coworking, community
 - **Nearest airports:** Cape Town International Airport (CPT) ~19 km
 - **Website:** https://www.neighbourgood.co
-- **Rating:** 5.0 from 2 Google reviews
+- **Rating:** 5.0 from 1 Google reviews
 
 ## Rates
 

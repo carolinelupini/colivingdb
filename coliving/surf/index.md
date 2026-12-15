@@ -1,6 +1,6 @@
 # Surf colivings
 
-> 102 colivings near a surf break in 19 countries. Updated November 26, 2026.
+> 107 colivings near a surf break in 19 countries. Updated December 15, 2026.
 
 | Coliving | City | Country | Price from | Min stay | Type |
 |---|---|---|---|---|---|
@@ -11,6 +11,7 @@
 | [Nomadico Coliving Florianópolis](/coliving/nomadico-coliving-florianopolis/index.md) | Florianópolis | Brazil | from $380/mo | 7 nights | Permanent |
 | [Matra Bali](/coliving/matra-bali/index.md) | Canggu | Indonesia | from IDR 7,500,000/mo | — | Permanent |
 | [Nomadico Anglet](/coliving/nomadico-anglet/index.md) | Anglet | France | from €370/mo | — | Permanent |
+| [Casa Boitatá](/coliving/casa-boitata/index.md) | Barra Grande (Maraú), Bahia | Brazil | from BRL 2,500/mo | 7 nights | Permanent |
 | [Manoel Pedro da Silveira Home](/coliving/manoel-pedro-da-silveira-home/index.md) | Florianópolis | Brazil | from $465/mo | 30 nights | Permanent |
 | [Adventurekeys](/coliving/adventurekeys/index.md) | Taghazout | Morocco | from €420/mo | 2 nights | Permanent |
 | [La Isla Bonita](/coliving/la-isla-bonita/index.md) | Weligama | Sri Lanka | from $500/mo | — | Permanent |
@@ -106,5 +107,9 @@
 | [Outsite San Diego - Encinitas Grandview](/coliving/outsite-san-diego-encinitas-grandview/index.md) | Encinitas | United States | On request | 2 nights | Permanent |
 | [Life in Byron](/coliving/life-in-byron/index.md) | Byron Bay | Australia | from A$200/wk | — | Permanent |
 | [Outsite Azores - Ribeira Grande](/coliving/outsite-azores-ribeira-grande/index.md) | Ribeira Grande, São Miguel, Azores | Portugal | On request | — | Permanent |
+| [Ohana Hiriketiya Surf Coliving](/coliving/ohana-hiriketiya-surf-coliving/index.md) | Hiriketiya (Dikwella) | Sri Lanka | from LKR 12,000/night | — | Permanent |
+| [Vixi Camp — Hikkaduwa (Dec 2026)](/coliving/vixi-camp-hikkaduwa-dec-2026/index.md) | Hikkaduwa | Sri Lanka | from $1,390/event | 14 nights | Pop-up |
+| [Vixi Camp — Hikkaduwa (Feb 2027)](/coliving/vixi-camp-hikkaduwa-feb-2027/index.md) | Hikkaduwa | Sri Lanka | from $1,090/event | 14 nights | Pop-up |
+| [Mate Coliving — Weligama (Feb 2027)](/coliving/mate-coliving-weligama-feb-2027/index.md) | Weligama | Sri Lanka | from €865/event | 13 nights | Pop-up |
 
 Source: https://colivingdb.com/coliving/surf/

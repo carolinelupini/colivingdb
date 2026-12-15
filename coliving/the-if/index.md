@@ -1,6 +1,6 @@
 # THE-IF
 
-> Coliving in Kyoto, Japan. Last updated November 26, 2026.
+> Coliving in Kyoto, Japan. Last updated December 15, 2026.
 
 - **Location:** Kyoto, Japan
 - **Type:** Permanent coliving

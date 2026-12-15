@@ -1,12 +1,12 @@
 # Coliving in Santa Fe, Siargao, Philippines
 
-> 1 coliving in Santa Fe, Siargao, Philippines, prices from €525 to €525 per month – last updated November 26, 2026.
+> 1 coliving in Santa Fe, Siargao, Philippines, prices from €525 to €525 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Communal Coliving | Santa Fe, Siargao | from PHP 35,000/mo | 5.0 (37) | dorm, shared, private | 6 nights | Permanent |
+| Communal Coliving | Santa Fe, Siargao | from PHP 35,000/mo | 5.0 (40) | dorm, shared, private | 6 nights | Permanent |
 
 ## Price distribution
 

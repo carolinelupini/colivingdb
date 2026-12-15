@@ -1,12 +1,12 @@
 # Cape Coliving
 
-> Coliving in Cape Town, South Africa. Last updated November 26, 2026.
+> Coliving in Cape Town, South Africa. Last updated December 15, 2026.
 
 - **Location:** Cape Town, South Africa
 - **Type:** Permanent coliving
 - **Price:** from €2,069/mo
 - **Price note:** from €2,069/month for a Queen Suite on a 3-month summer booking; rates tier by season and length of stay
-- **Rating:** <a href="https://maps.google.com/?cid=11459430011803667920&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (74 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=11459430011803667920&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (78 reviews)</a> <small>· Google</small>
 - **Room types:** private
 - **Dorm available:** No
 - **Vibe:** Community-driven co-living in a favourite Cape Town villa
@@ -16,7 +16,7 @@
 - **Tags:** city, coworking, community, wellness
 - **Nearest airports:** Cape Town International Airport (CPT) ~20 km
 - **Website:** https://capecoliving.com/
-- **Rating:** 5.0 from 74 Google reviews
+- **Rating:** 5.0 from 78 Google reviews
 
 ## Rates
 

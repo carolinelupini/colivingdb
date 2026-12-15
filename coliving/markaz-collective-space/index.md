@@ -1,6 +1,6 @@
 # Markaz Collective Space
 
-> Coliving in Bandung, Indonesia. Last updated November 26, 2026.
+> Coliving in Bandung, Indonesia. Last updated December 15, 2026.
 
 - **Location:** Bandung, Indonesia
 - **Type:** Permanent coliving

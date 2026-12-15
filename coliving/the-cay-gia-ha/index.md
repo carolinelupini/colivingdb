@@ -1,6 +1,6 @@
 # The Cây Giá Hạ
 
-> Coliving in Hoi An, Vietnam. Last updated November 26, 2026.
+> Coliving in Hoi An, Vietnam. Last updated December 15, 2026.
 
 - **Location:** Hoi An, Vietnam
 - **Type:** Permanent coliving

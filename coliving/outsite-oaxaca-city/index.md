@@ -1,12 +1,12 @@
 # Outsite Oaxaca City
 
-> Coliving in Oaxaca, Mexico. Last updated November 26, 2026.
+> Coliving in Oaxaca, Mexico. Last updated December 15, 2026.
 
 - **Location:** Oaxaca, Mexico
 - **Type:** Permanent coliving
 - **Price:** On request
 - **Price note:** monthly rate via dates
-- **Rating:** <a href="https://maps.google.com/?cid=11111089401603546847&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.8 (76 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=11111089401603546847&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.8 (77 reviews)</a> <small>· Google</small>
 - **Room types:** private
 - **Dorm available:** No
 - **Wi-Fi (on-site):** 25 Mbps down <small>· operator-reported</small>
@@ -18,7 +18,7 @@
 - **Tags:** city, coworking, community
 - **Nearest airports:** Xoxocotlán International Airport (OAX) ~8 km; Puerto Escondido International Airport (PXM) ~138 km
 - **Website:** https://www.outsite.co/locations/oaxaca
-- **Rating:** 4.8 from 76 Google reviews
+- **Rating:** 4.8 from 77 Google reviews
 
 ## About
 

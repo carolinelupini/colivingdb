@@ -1,6 +1,6 @@
 # Beach coliving in France
 
-> 5 of the 17 colivings in France are by the beach, cheapest first. Last updated November 26, 2026.
+> 5 of the 18 colivings in France are by the beach, cheapest first. Last updated December 15, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

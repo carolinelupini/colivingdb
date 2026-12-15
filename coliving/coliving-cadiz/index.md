@@ -1,12 +1,12 @@
 # Coliving Cadiz
 
-> Coliving in Cádiz, Spain. Last updated November 26, 2026.
+> Coliving in Cádiz, Spain. Last updated December 15, 2026.
 
 - **Location:** Cádiz, Spain
 - **Type:** Permanent coliving
 - **Price:** On request
 - **Price note:** not published; est. mid hundreds EUR/month
-- **Rating:** <a href="https://maps.google.com/?cid=4853316178249708528&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (28 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=4853316178249708528&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (29 reviews)</a> <small>· Google</small>
 - **Room types:** private
 - **Dorm available:** No
 - **Vibe:** A nature-focused retreat coliving where beaches and mountains meet — an adventurous escape from traditional office life for remote workers.
@@ -16,7 +16,7 @@
 - **Tags:** beach, rural, coworking, community
 - **Nearest airports:** Jerez Airport (XRY) ~31 km; Seville Airport (SVQ) ~105 km; Gibraltar Airport (GIB) ~94 km
 - **Website:** https://coliving.com/company/coliving-cadiz
-- **Rating:** 5.0 from 28 Google reviews
+- **Rating:** 5.0 from 29 Google reviews
 
 ## About
 

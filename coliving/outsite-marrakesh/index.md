@@ -1,6 +1,6 @@
 # Outsite Marrakesh
 
-> Coliving in Marrakesh, Morocco. Last updated November 26, 2026.
+> Coliving in Marrakesh, Morocco. Last updated December 15, 2026.
 
 - **Location:** Marrakesh, Morocco
 - **Type:** Permanent coliving

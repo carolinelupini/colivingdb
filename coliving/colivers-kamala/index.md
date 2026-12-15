@@ -1,6 +1,6 @@
 # CoLivers — Kamala
 
-> Coliving in Kamala, Thailand. Last updated November 26, 2026.
+> Coliving in Kamala, Thailand. Last updated December 15, 2026.
 
 - **Location:** Kamala, Thailand
 - **Type:** Pop-up / dated edition
@@ -20,6 +20,6 @@
 
 ## About
 
-Private pool complex of several buildings in Kamala on Phuket's west coast, five minutes from the beach, timed for Songkran. Arrivals and departures are on Sundays.
+Private pool complex of several buildings in Kamala on Phuket's west coast, five minutes from the beach, timed for Songkran. Arrivals and departures are on Sundays. CoLivers currently sells this experience only to Italian speakers (the operator confirmed this on November 23, 2026), so expect an Italian-language group and booking.
 
 Source: https://colivingdb.com/coliving/colivers-kamala/

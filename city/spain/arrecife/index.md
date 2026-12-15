@@ -1,12 +1,12 @@
 # Coliving in Arrecife, Spain
 
-> 1 coliving in Arrecife, Spain, prices from €1,050 to €1,050 per month – last updated November 26, 2026.
+> 1 coliving in Arrecife, Spain, prices from €1,050 to €1,050 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Pitaya coliving | Arrecife | from €1,050/mo | 5.0 (67) | private | 10 nights | Permanent |
+| Pitaya coliving | Arrecife | from €1,050/mo | 5.0 (68) | private | 10 nights | Permanent |
 
 ## Price distribution
 

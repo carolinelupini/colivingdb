@@ -1,12 +1,12 @@
 # Casa Basilico — Buenos Aires
 
-> Coliving in Buenos Aires, Argentina. Last updated November 26, 2026.
+> Coliving in Buenos Aires, Argentina. Last updated December 15, 2026.
 
 - **Location:** Buenos Aires, Argentina
 - **Type:** Pop-up / dated edition
 - **Dates:** Mar 21 - Apr 21, 2027
 - **Price:** from €1,047/mo
-- **Price note:** from €1,047 for a bed in the shared, female-only Garden Loft; a private double ensuite is €2,547 for one or two people, and the two suites are €3,047 and €3,547 for up to three. The chapter is one month, March 21 to April 21, 2027; €500 deposit.
+- **Price note:** from €1,047 for a bed in the shared, female-only Garden Loft; a private ensuite room is €1,997 for one or two people (one price per room), and the two suites are €3,047 and €3,547 for up to three. The chapter is one month, March 21 to April 21, 2027; €500 deposit.
 - **Room types:** private, shared
 - **Dorm available:** No
 - **Minimum stay:** 31 nights

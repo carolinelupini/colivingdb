@@ -1,6 +1,6 @@
 # Ananke Home
 
-> Coliving in Nicosia, Cyprus. Last updated November 26, 2026.
+> Coliving in Nicosia, Cyprus. Last updated December 15, 2026.
 
 - **Location:** Nicosia, Cyprus
 - **Type:** Permanent coliving

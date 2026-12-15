@@ -1,6 +1,6 @@
 # Unity Coliving
 
-> Coliving in San José, Costa Rica. Last updated November 26, 2026.
+> Coliving in San José, Costa Rica. Last updated December 15, 2026.
 
 - **Location:** San José, Costa Rica
 - **Type:** Permanent coliving

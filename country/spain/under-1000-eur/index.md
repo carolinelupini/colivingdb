@@ -1,6 +1,6 @@
 # Coliving in Spain under €1,000 a month
 
-> 52 of the 99 colivings in Spain list a monthly rate under €1,000 for their cheapest room (converted to euros where the operator prices in another currency), cheapest first. Last updated November 26, 2026.
+> 53 of the 104 colivings in Spain list a monthly rate under €1,000 for their cheapest room (converted to euros where the operator prices in another currency), cheapest first. Last updated December 15, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|
@@ -13,6 +13,7 @@
 | [Ruralco Coliving](/coliving/ruralco-coliving/index.md) | Culla, Castellón | from €550/mo | private, shared | — | Permanent |
 | [Cactus Coliving Adeje](/coliving/cactus-coliving-adeje/index.md) | Adeje | from €620/mo | private | 2 months | Permanent |
 | [La Loba - The Space](/coliving/la-loba-the-space/index.md) | Entrerríos | from €630/mo | private | 7 nights | Permanent |
+| [U32 Sport Coliving Las Palmas](/coliving/u32-sport-coliving-las-palmas/index.md) | Las Palmas de Gran Canaria (La Isleta) | from €633/mo | private | — | Permanent |
 | [Casa Pardal Coliving](/coliving/casa-pardal-coliving/index.md) | La Fortesa (Calaf), Catalonia | from €700/mo | private | 14 nights | Permanent |
 | [Growth Coliving](/coliving/growth-coliving/index.md) | Pousa, Galicia | from €475/mo | private | 16 nights | Permanent |
 | [REC.ON Project Spain](/coliving/rec-on-project-spain/index.md) | Bolaimi (Sierra Maria-Los Velez, Almeria) | from €660/mo | private | 12 nights | Permanent |

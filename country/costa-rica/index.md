@@ -1,6 +1,6 @@
 # Coliving in Costa Rica
 
-> 11 colivings in Costa Rica, prices from €289 to €4,001 per month – last updated November 26, 2026.
+> 12 colivings in Costa Rica, prices from €289 to €4,001 per month – last updated December 15, 2026.
 
 ## All colivings
 
@@ -16,7 +16,8 @@
 | WiFi Tribe — Santa Teresa | Santa Teresa | from $1,790/mo | — | private, shared | 28 nights | Pop-up |
 | Puntarenas Residence | Monteverde (Santa Elena) | from $4,574/mo | — | private | 30 nights | Permanent |
 | Outsite Playa Grande | Playa Grande | On request | 4.8 (51) | private | 1 night | Permanent |
-| Protopia Community | San José | On request | 4.9 (19) | private, dorm | 14 nights | Permanent |
+| Protopia Community | San José | On request | 5.0 (26) | private, dorm | 14 nights | Permanent |
+| Innate Movement Residency — Nosara (Feb 2027) | Nosara | from €2,700/event | — | private, shared | 28 nights | Pop-up |
 
 ## Price distribution
 
@@ -30,5 +31,6 @@
 ## Upcoming pop-ups
 
 - WiFi Tribe — Santa Teresa — Oct 23 - Nov 20, 2026
+- Innate Movement Residency — Nosara (Feb 2027) — Feb 2 - Mar 1, 2027
 
 Source: https://colivingdb.com/country/costa-rica/

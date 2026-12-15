@@ -1,6 +1,6 @@
 # WiFi Tribe — Swakopmund
 
-> Coliving in Swakopmund, Namibia. Last updated November 26, 2026.
+> Coliving in Swakopmund, Namibia. Last updated December 15, 2026.
 
 - **Location:** Swakopmund, Namibia
 - **Type:** Pop-up / dated edition

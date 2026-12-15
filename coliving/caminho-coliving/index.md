@@ -1,12 +1,12 @@
 # Caminho Coliving
 
-> Coliving in Moreira, Maia (Porto area), Portugal. Last updated November 26, 2026.
+> Coliving in Moreira, Maia (Porto area), Portugal. Last updated December 15, 2026.
 
 - **Location:** Moreira, Maia (Porto area), Portugal
 - **Type:** Permanent coliving
 - **Price:** from €700/mo
 - **Price note:** From €700/month for a one-month Community Stay (Essence, Harmony or Balance); Creation €750, Compassion €780, and the en-suite Renewal suite €980. A second person in the room is +€200/month. Minimum stay one month, with progressive discounts the longer you stay. Includes bed linen, weekly common-area cleaning, laundry, fibre, coworking and the creative atelier; groceries, transport, in-room cleaning and externally-run paid workshops are extra.
-- **Rating:** <a href="https://maps.google.com/?cid=4467505648201827228&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.9 (9 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=4467505648201827228&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.9 (10 reviews)</a> <small>· Google</small>
 - **Room types:** private
 - **Dorm available:** No
 - **Wi-Fi (on-site):** 367 Mbps down <small>· operator-reported</small><br><small>Operator speedtest 2026-07: 367 Mbps down / 206 up, 21 ms.</small>
@@ -18,7 +18,7 @@
 - **Tags:** city, coworking, community
 - **Nearest airports:** Francisco de Sá Carneiro Airport (OPO) ~2 km; Lisbon Humberto Delgado Airport (LIS) ~276 km; Vila Real Airport (VRL) ~79 km
 - **Website:** https://caminhocoliving.pt/booking/
-- **Rating:** 4.9 from 9 Google reviews
+- **Rating:** 4.9 from 10 Google reviews
 
 ## Rates
 

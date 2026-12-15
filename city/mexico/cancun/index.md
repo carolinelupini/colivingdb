@@ -1,12 +1,12 @@
 # Coliving in Cancún, Mexico
 
-> 1 coliving in Cancún, Mexico, prices from €763 to €763 per month – last updated November 26, 2026.
+> 1 coliving in Cancún, Mexico, prices from €763 to €763 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Humant Coliving - Cancún, México | Cancún | from MXN 15,250/mo | 4.9 (188) | private, shared | 30 nights | Permanent |
+| Humant Coliving - Cancún, México | Cancún | from MXN 15,250/mo | 4.9 (193) | private, shared | 30 nights | Permanent |
 
 ## Price distribution
 

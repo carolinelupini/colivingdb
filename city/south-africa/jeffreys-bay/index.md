@@ -1,11 +1,11 @@
 # Coliving in Jeffreys Bay, South Africa
 
-> 1 coliving in Jeffreys Bay, South Africa – last updated November 26, 2026.
+> 1 coliving in Jeffreys Bay, South Africa – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Green Room JBay Coliving | Jeffreys Bay | from R545/night | 5.0 (145) | private | 14 nights | Permanent |
+| Green Room JBay Coliving | Jeffreys Bay | from R545/night | 5.0 (148) | private | 14 nights | Permanent |
 
 Source: https://colivingdb.com/city/south-africa/jeffreys-bay/

@@ -1,6 +1,6 @@
 # Noma Collective — Placencia (May 2027)
 
-> Coliving in Placencia, Belize. Last updated November 26, 2026.
+> Coliving in Placencia, Belize. Last updated December 15, 2026.
 
 - **Location:** Placencia, Belize
 - **Type:** Pop-up / dated edition

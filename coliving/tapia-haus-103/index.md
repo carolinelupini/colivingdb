@@ -1,12 +1,12 @@
 # Tapia Haus 103
 
-> Coliving in San Juan, Puerto Rico. Last updated November 26, 2026.
+> Coliving in San Juan, Puerto Rico. Last updated December 15, 2026.
 
 - **Location:** San Juan, Puerto Rico
 - **Type:** Permanent coliving
 - **Price:** from $2,500/mo
 - **Price note:** from BGN 4,289/mo studio, breakfast included
-- **Rating:** <a href="https://maps.google.com/?cid=627223019568055555&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.3 (76 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=627223019568055555&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 4.3 (77 reviews)</a> <small>· Google</small>
 - **Room types:** private
 - **Dorm available:** No
 - **Vibe:** Cozy, modern, and perfectly located in authentic San Juan
@@ -16,7 +16,7 @@
 - **Tags:** city, coworking, community
 - **Nearest airports:** Fernando Luis Ribas Dominicci Airport (SIG) ~5 km; Luis Munoz Marin International Airport (SJU) ~5 km; José Aponte de la Torre Airport (NRR) ~49 km
 - **Website:** https://coliving.com/spaces/taja3hel
-- **Rating:** 4.3 from 76 Google reviews
+- **Rating:** 4.3 from 77 Google reviews
 
 ## Rates
 

@@ -1,12 +1,12 @@
 # Horizonte Coliving - Mangabeiras
 
-> Coliving in Belo Horizonte, Brazil. Last updated November 26, 2026.
+> Coliving in Belo Horizonte, Brazil. Last updated December 15, 2026.
 
 - **Location:** Belo Horizonte, Brazil
 - **Type:** Permanent coliving
 - **Price:** from BRL 2,390/mo
 - **Price note:** from R$2,390/month on a 1-month stay; longer contracts average R$2,000/mo (3 months) and R$1,870/mo (6 months); rooms range R$1,200-3,000 by size and stay length
-- **Rating:** <a href="https://maps.google.com/?cid=16757248674255325013&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (47 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=16757248674255325013&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (49 reviews)</a> <small>· Google</small>
 - **Room types:** private
 - **Dorm available:** No
 - **Wi-Fi (on-site):** 200 Mbps down <small>· operator-reported</small><br><small>Operator-reported 200-400 Mbps over Wi-Fi; two fibre lines (1 GB + 800 MB) with automatic failover and multiple routers.</small>
@@ -20,7 +20,7 @@
 - **Tags:** community, coworking, rural, wellness
 - **Nearest airports:** Tancredo Neves International Airport (CNF) ~35 km
 - **Website:** https://www.horizontecoliving.com/
-- **Rating:** 5.0 from 47 Google reviews
+- **Rating:** 5.0 from 49 Google reviews
 
 ## Rates
 

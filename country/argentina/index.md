@@ -1,6 +1,6 @@
 # Coliving in Argentina
 
-> 12 colivings in Argentina, prices from €506 to €1,466 per month – last updated November 26, 2026.
+> 13 colivings in Argentina, prices from €506 to €1,665 per month – last updated December 15, 2026.
 
 ## All colivings
 
@@ -8,10 +8,11 @@
 |---|---|---|---|---|---|---|
 | The Independencia | Buenos Aires | from $550/mo | — | private | 30 nights | Permanent |
 | The Chile | Buenos Aires | from $680/mo | — | private | 30 nights | Permanent |
-| Nomadico Coliving Buenos Aires | Buenos Aires (Palermo) | from $740/mo | — | private | 7 nights | Permanent |
+| Nomadico Coliving Buenos Aires | Buenos Aires (Palermo) | from $740/mo | 4.0 (3) | private | 7 nights | Permanent |
 | Casa Basilico — Buenos Aires | Buenos Aires | from €1,047/mo | — | private, shared | 31 nights | Pop-up |
 | WiFi Tribe — Bariloche | Bariloche | from $1,690/mo | — | private, shared | 28 nights | Pop-up |
 | WiFi Tribe — Buenos Aires | Buenos Aires | from $1,690/mo | — | private, shared | 28 nights | Pop-up |
+| WiFi Tribe — Bariloche (Mar 2027) | Bariloche | from $1,790/mo | — | private, shared | 28 nights | Pop-up |
 | Coliving Vibrant Buenos Aires | Buenos Aires | On request | 4.6 (47) | private | 7 nights | Permanent |
 | Draper Startup House Buenos Aires | Buenos Aires | On request | — | private, shared, dorm | — | Permanent |
 | Noma Collective — Buenos Aires (Mar 2027) | Buenos Aires | from $2,890/event | — | — | — | Pop-up |
@@ -25,7 +26,7 @@
 |---|---|
 | 500–800 | 3 |
 | 800–1200 | 1 |
-| 1200–2000 | 2 |
+| 1200–2000 | 3 |
 
 ## Upcoming pop-ups
 
@@ -36,5 +37,6 @@
 - Noma Collective — Buenos Aires (Sep 2027) — Sep 26 - Oct 24, 2027
 - Noma Collective — Buenos Aires (Oct 2027) — Oct 24 - Nov 21, 2027
 - Noma Tribe — Buenos Aires — Mar 28 - Apr 11, 2027
+- WiFi Tribe — Bariloche (Mar 2027) — Mar 19 - Apr 16, 2027
 
 Source: https://colivingdb.com/country/argentina/

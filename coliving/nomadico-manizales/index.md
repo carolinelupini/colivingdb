@@ -1,6 +1,6 @@
 # Nomadico Manizales
 
-> Coliving in Manizales, Colombia. Last updated November 26, 2026.
+> Coliving in Manizales, Colombia. Last updated December 15, 2026.
 
 - **Location:** Manizales, Colombia
 - **Type:** Permanent coliving

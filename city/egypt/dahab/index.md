@@ -1,6 +1,6 @@
 # Coliving in Dahab, Egypt
 
-> 1 coliving in Dahab, Egypt – last updated November 26, 2026.
+> 1 coliving in Dahab, Egypt – last updated December 15, 2026.
 
 ## All colivings
 

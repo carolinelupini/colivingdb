@@ -1,11 +1,12 @@
 # Beach coliving in Spain
 
-> 35 of the 99 colivings in Spain are by the beach, cheapest first. Last updated November 26, 2026.
+> 37 of the 104 colivings in Spain are by the beach, cheapest first. Last updated December 15, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|
 | [Banama Surfhouse - Coliving Coworking & Yoga](/coliving/banama-surfhouse-coliving-coworking-and-yoga/index.md) | Corralejo, Fuerteventura | from €499/mo | private, shared | — | Permanent |
 | [Ecoisleta Coliving](/coliving/ecoisleta-coliving/index.md) | Las Palmas de Gran Canaria (La Isleta) | from €585/mo | private | — | Permanent |
+| [U32 Sport Coliving Las Palmas](/coliving/u32-sport-coliving-las-palmas/index.md) | Las Palmas de Gran Canaria (La Isleta) | from €633/mo | private | — | Permanent |
 | [Nomadico Coliving Tarifa](/coliving/nomadico-coliving-tarifa/index.md) | Tarifa | from €688/mo | private, shared | — | Permanent |
 | [Sun and Co.](/coliving/sun-and-co/index.md) | Jávea | from €690/mo | private, shared | — | Permanent |
 | [The Fernando Salazar Gonzalez](/coliving/the-fernando-salazar-gonzalez/index.md) | Las Galletas | from $856/mo | private, shared | 30 nights | Permanent |
@@ -39,5 +40,6 @@
 | [The Mozart](/coliving/the-mozart/index.md) | Las Palmas | On request | private | 30 nights | Permanent |
 | [The Wave Temple | Surfhouse, Coliving](/coliving/the-wave-temple-surfhouse-coliving/index.md) | Las Palmas de Gran Canaria | On request | — | — | Permanent |
 | [CO-CO Coliving & Coworking](/coliving/co-co-coliving-and-coworking/index.md) | Dénia | from €80/night | private | 11 nights | Permanent |
+| [Casa Alsatia](/coliving/casa-alsatia/index.md) | Las Palmas de Gran Canaria | On request | private | — | Permanent |
 
 Source: https://colivingdb.com/country/spain/beach/

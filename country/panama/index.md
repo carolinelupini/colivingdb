@@ -1,13 +1,13 @@
 # Coliving in Panama
 
-> 2 colivings in Panama, prices from €595 to €1,447 per month – last updated November 26, 2026.
+> 2 colivings in Panama, prices from €595 to €1,447 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
 | Bocas Del Toro Province Collective (WE) | Isla Bastimentos | from $735/mo | — | shared, private, dorm | 30 nights | Permanent |
-| CocoVivo | Bocas del Toro | from $1,650/mo | 4.8 (98) | private | — | Permanent |
+| CocoVivo | Bocas del Toro | from $1,650/mo | 4.8 (99) | private | — | Permanent |
 
 ## Price distribution
 

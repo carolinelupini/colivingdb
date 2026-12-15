@@ -1,6 +1,6 @@
 # Cobana
 
-> Coliving in Zărnești, Romania. Last updated November 26, 2026.
+> Coliving in Zărnești, Romania. Last updated December 15, 2026.
 
 - **Location:** Zărnești, Romania
 - **Type:** Permanent coliving

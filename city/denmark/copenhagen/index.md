@@ -1,11 +1,11 @@
 # Coliving in Copenhagen, Denmark
 
-> 1 coliving in Copenhagen, Denmark – last updated November 26, 2026.
+> 1 coliving in Copenhagen, Denmark – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Outsite Copenhagen (Zoku) | Copenhagen | On request | 4.7 (1593) | private | — | Permanent |
+| Outsite Copenhagen (Zoku) | Copenhagen | On request | 4.7 (1618) | private | — | Permanent |
 
 Source: https://colivingdb.com/city/denmark/copenhagen/

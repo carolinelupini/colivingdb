@@ -1,6 +1,6 @@
 # Beach colivings
 
-> 173 colivings by the beach in 37 countries. Updated November 26, 2026.
+> 187 colivings by the beach in 37 countries. Updated December 15, 2026.
 
 | Coliving | City | Country | Price from | Min stay | Type |
 |---|---|---|---|---|---|
@@ -15,6 +15,7 @@
 | [Nomadico Anglet](/coliving/nomadico-anglet/index.md) | Anglet | France | from €370/mo | — | Permanent |
 | [NomadGao](/coliving/nomadgao/index.md) | Goa | India | from INR 35,000/mo | 7 nights | Permanent |
 | [Kiệt Residence](/coliving/kiet-residence/index.md) | Hoi An | Vietnam | from $449/mo | 30 nights | Permanent |
+| [Casa Boitatá](/coliving/casa-boitata/index.md) | Barra Grande (Maraú), Bahia | Brazil | from BRL 2,500/mo | 7 nights | Permanent |
 | [Manoel Pedro da Silveira Home](/coliving/manoel-pedro-da-silveira-home/index.md) | Florianópolis | Brazil | from $465/mo | 30 nights | Permanent |
 | [Hub Hoi An](/coliving/hub-hoi-an/index.md) | Hoi An | Vietnam | from $449/mo | 7 nights | Permanent |
 | [Adventurekeys](/coliving/adventurekeys/index.md) | Taghazout | Morocco | from €420/mo | 2 nights | Permanent |
@@ -42,10 +43,13 @@
 | [Kraljice Residence (Boho House)](/coliving/kraljice-residence-boho-house/index.md) | Pakoštane | Croatia | from $683/mo | 30 nights | Permanent |
 | [Hiriketiya Home](/coliving/hiriketiya-home/index.md) | Hiriketiya (Dickwella), Matara | Sri Lanka | from $685/mo | 30 nights | Permanent |
 | [Playworking Coliving](/coliving/playworking-coliving/index.md) | Đuraševići, Luštica Peninsula | Montenegro | from €600/mo | 5 nights | Permanent |
+| [Dar Fenina](/coliving/dar-fenina/index.md) | Hammamet | Tunisia | from €600/mo | 7 nights | Permanent |
 | [Coliving Hurghada (Villa Residence)](/coliving/coliving-hurghada-villa-residence/index.md) | Hurghada | Egypt | from $720/mo | 30 nights | Permanent |
+| [U32 Sport Coliving Las Palmas](/coliving/u32-sport-coliving-las-palmas/index.md) | Las Palmas de Gran Canaria (La Isleta) | Spain | from €633/mo | — | Permanent |
 | [The Mẹ Thứ](/coliving/the-me-thu/index.md) | Hoi An | Vietnam | from $742/mo | 30 nights | Permanent |
 | [The Tamraght](/coliving/the-tamraght/index.md) | Agadir | Morocco | from $740/mo | 30 nights | Permanent |
 | [Ante Starčevića Home](/coliving/ante-starcevica-home/index.md) | Pakoštane | Croatia | from $743/mo | 30 nights | Permanent |
+| [Beeloha Zanzibar](/coliving/beeloha-zanzibar/index.md) | Paje | Tanzania | from €650/mo | 30 nights | Permanent |
 | [INFINI Coliving](/coliving/infini-coliving/index.md) | Jauá (Camaçari), near Salvador | Brazil | from BRL 3,813/mo | 1 night | Permanent |
 | [Nomad's Ville (Mirante de Pipa)](/coliving/nomad-s-ville-mirante-de-pipa/index.md) | Praia da Pipa | Brazil | from BRL 3,900/mo | — | Permanent |
 | [Nomadico Coliving Tarifa](/coliving/nomadico-coliving-tarifa/index.md) | Tarifa | Spain | from €688/mo | — | Permanent |
@@ -177,5 +181,15 @@
 | [CoBodrum](/coliving/cobodrum/index.md) | Bodrum | Turkey | On request | — | Permanent |
 | [CO-CO Coliving & Coworking](/coliving/co-co-coliving-and-coworking/index.md) | Dénia | Spain | from €80/night | 11 nights | Permanent |
 | [Outsite Azores - Ribeira Grande](/coliving/outsite-azores-ribeira-grande/index.md) | Ribeira Grande, São Miguel, Azores | Portugal | On request | — | Permanent |
+| [Casa Alsatia](/coliving/casa-alsatia/index.md) | Las Palmas de Gran Canaria | Spain | On request | — | Permanent |
+| [Ohana Hiriketiya Surf Coliving](/coliving/ohana-hiriketiya-surf-coliving/index.md) | Hiriketiya (Dikwella) | Sri Lanka | from LKR 12,000/night | — | Permanent |
+| [Vixi Camp — Hikkaduwa (Dec 2026)](/coliving/vixi-camp-hikkaduwa-dec-2026/index.md) | Hikkaduwa | Sri Lanka | from $1,390/event | 14 nights | Pop-up |
+| [Vixi Camp — Hikkaduwa (Feb 2027)](/coliving/vixi-camp-hikkaduwa-feb-2027/index.md) | Hikkaduwa | Sri Lanka | from $1,090/event | 14 nights | Pop-up |
+| [Vixi Camp — Cape Town (Feb 2027)](/coliving/vixi-camp-cape-town-feb-2027/index.md) | Cape Town (Table View) | South Africa | from $1,590/event | 14 nights | Pop-up |
+| [Mate Coliving — Weligama (Feb 2027)](/coliving/mate-coliving-weligama-feb-2027/index.md) | Weligama | Sri Lanka | from €865/event | 13 nights | Pop-up |
+| [Swallow Base — Izu (Atagawa Prince Hotel)](/coliving/swallow-base-izu-atagawa-prince-hotel/index.md) | Atagawa Onsen (Higashiizu), Shizuoka | Japan | from ¥8,000/night | 7 nights | Permanent |
+| [Mate Coliving — Amantea (Mar-May 2027)](/coliving/mate-coliving-amantea-mar-may-2027/index.md) | Amantea, Calabria | Italy | from €399/event | 14 nights | Pop-up |
+| [The Unbound Collective — Cape Town (Feb 2027)](/coliving/the-unbound-collective-cape-town-feb-2027/index.md) | Cape Town | South Africa | from R19,500/event | 10 nights | Pop-up |
+| [The Unbound Collective — Garden Route (Mar 2027)](/coliving/the-unbound-collective-garden-route-mar-2027/index.md) | Knysna (Garden Route) | South Africa | from R18,500/event | 10 nights | Pop-up |
 
 Source: https://colivingdb.com/coliving/beach/

@@ -1,12 +1,12 @@
 # Coliving in Punta del Este, Uruguay
 
-> 1 coliving in Punta del Este, Uruguay, prices from €569 to €569 per month – last updated November 26, 2026.
+> 1 coliving in Punta del Este, Uruguay, prices from €569 to €569 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| ZAG Coliving | Punta del Este | from $650/mo | 4.2 (138) | private | — | Permanent |
+| ZAG Coliving | Punta del Este | from $650/mo | 4.2 (140) | private | — | Permanent |
 
 ## Price distribution
 

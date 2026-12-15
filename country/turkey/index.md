@@ -1,16 +1,16 @@
 # Coliving in Turkey
 
-> 6 colivings in Turkey, prices from €435 to €1,727 per month – last updated November 26, 2026.
+> 6 colivings in Turkey, prices from €435 to €1,727 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Nest Digital Nomad House | Istanbul | from €435/mo | 4.3 (167) | private | — | Permanent |
+| Nest Digital Nomad House | Istanbul | from €435/mo | 4.3 (166) | private | — | Permanent |
 | WiFi Tribe — Istanbul | Istanbul | from $1,990/mo | — | private, shared | 28 nights | Pop-up |
 | CoBodrum | Bodrum | On request | 4.7 (14) | private | — | Permanent |
 | INHIVE Co-Living | Istanbul | On request | 4.4 (9) | private, shared | — | Permanent |
-| Social House Istanbul | Istanbul | On request | 4.2 (92) | private, shared | — | Permanent |
+| Social House Istanbul | Istanbul | On request | 4.2 (93) | private, shared | — | Permanent |
 | Hello Mira — Istanbul | Istanbul | from €65/night | — | private, shared | 14 nights | Permanent |
 
 ## Price distribution

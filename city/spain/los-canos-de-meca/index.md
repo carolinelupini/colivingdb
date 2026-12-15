@@ -1,6 +1,6 @@
 # Coliving in Los Caños de Meca, Spain
 
-> 1 coliving in Los Caños de Meca, Spain – last updated November 26, 2026.
+> 1 coliving in Los Caños de Meca, Spain – last updated December 15, 2026.
 
 ## All colivings
 

@@ -1,11 +1,11 @@
 # Coliving in Dénia, Spain
 
-> 1 coliving in Dénia, Spain – last updated November 26, 2026.
+> 1 coliving in Dénia, Spain – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| CO-CO Coliving & Coworking | Dénia | from €80/night | 5.0 (45) | private | 11 nights | Permanent |
+| CO-CO Coliving & Coworking | Dénia | from €80/night | 4.9 (47) | private | 11 nights | Permanent |
 
 Source: https://colivingdb.com/city/spain/denia/

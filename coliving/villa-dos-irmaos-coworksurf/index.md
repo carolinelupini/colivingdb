@@ -1,6 +1,6 @@
 # Villa dos Irmaos (Coworksurf)
 
-> Coliving in Ericeira, Portugal. Last updated November 26, 2026.
+> Coliving in Ericeira, Portugal. Last updated December 15, 2026.
 
 - **Location:** Ericeira, Portugal
 - **Type:** Permanent coliving

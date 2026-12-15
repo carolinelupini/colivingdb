@@ -1,12 +1,12 @@
 # Coliving in Rogé, Vale de Cambra, Portugal
 
-> 1 coliving in Rogé, Vale de Cambra, Portugal, prices from €510 to €510 per month – last updated November 26, 2026.
+> 1 coliving in Rogé, Vale de Cambra, Portugal, prices from €510 to €510 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Coliving The VALLEY with Coworking Space | Rogé, Vale de Cambra | from €510/mo | 5.0 (35) | private | 5 nights | Permanent |
+| Coliving The VALLEY with Coworking Space | Rogé, Vale de Cambra | from €510/mo | 5.0 (36) | private | 5 nights | Permanent |
 
 ## Price distribution
 

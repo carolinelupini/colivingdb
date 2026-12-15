@@ -1,6 +1,6 @@
 # Gođevačka Collective
 
-> Coliving in Divcibare, Serbia. Last updated November 26, 2026.
+> Coliving in Divcibare, Serbia. Last updated December 15, 2026.
 
 - **Location:** Divcibare, Serbia
 - **Type:** Permanent coliving

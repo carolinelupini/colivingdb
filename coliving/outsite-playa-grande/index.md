@@ -1,6 +1,6 @@
 # Outsite Playa Grande
 
-> Coliving in Playa Grande, Costa Rica. Last updated November 26, 2026.
+> Coliving in Playa Grande, Costa Rica. Last updated December 15, 2026.
 
 - **Location:** Playa Grande, Costa Rica
 - **Type:** Permanent coliving

@@ -1,6 +1,6 @@
 # Coliving in Japan
 
-> 11 colivings and 1 community chapter in Japan, prices from €378 to €2,600 per month – last updated November 26, 2026.
+> 14 colivings and 1 community chapter in Japan, prices from €378 to €2,600 per month – last updated December 15, 2026.
 
 ## All colivings
 
@@ -10,14 +10,17 @@
 | The Pier | Goto Nagasaki | Goto (Fukue), Nagasaki | from $520/mo | 5.0 (13) | private | 30 nights | Permanent |
 | The Miyanosawa (Miyanosawa Home) | Sapporo | from $573/mo | 5.0 (1) | private | 30 nights | Permanent |
 | Tokyo Chapter | Tokyo | from ¥100,000/mo | 4.4 (25) | private | 30 nights | Permanent |
+| Niseko Nomads | Kutchan (Niseko), Hokkaido | from ¥245,000/mo | — | private | 28 nights | Permanent |
 | WiFi Tribe — Kyoto | Kyoto | from $2,090/mo | — | private, shared | 28 nights | Pop-up |
 | Boundless Life Kamakura | Kamakura | from €2,600/mo | — | private | — | Permanent |
-| COGO TENNOJI | Osaka | On request | 4.6 (599) | private, shared | — | Permanent |
-| Kotori Coworking & Hostel Kotohira | Kotohira | On request | 4.9 (111) | private, dorm | 5 nights | Permanent |
+| COGO TENNOJI | Osaka | On request | 4.6 (613) | private, shared | — | Permanent |
+| Kotori Coworking & Hostel Kotohira | Kotohira | On request | 4.9 (120) | private, dorm | 5 nights | Permanent |
 | Noma Collective — Osaka | Osaka | from $3,490/event | — | — | — | Pop-up |
 | THE-IF | Kyoto | from €32/night | 5.0 (7) | private | 31 nights | Permanent |
 | Taikoukyo Coliving | Kyoto | On request | — | private, apartment | 30 nights | Permanent |
 | TADAIMA 2026 — Shimoda | Shimoda | from $299/ticket | — | — | — | Pop-up |
+| Swallow Base — Ureshino (Wataya Besso) | Ureshino, Saga | from ¥9,000/night | — | private | 7 nights | Permanent |
+| Swallow Base — Izu (Atagawa Prince Hotel) | Atagawa Onsen (Higashiizu), Shizuoka | from ¥8,000/night | — | private | 7 nights | Permanent |
 
 ## Price distribution
 
@@ -25,7 +28,7 @@
 |---|---|
 | 0–500 | 2 |
 | 500–800 | 2 |
-| 1200–2000 | 1 |
+| 1200–2000 | 2 |
 | 2000–∞ | 1 |
 
 ## Upcoming pop-ups

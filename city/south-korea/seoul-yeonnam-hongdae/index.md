@@ -1,12 +1,12 @@
 # Coliving in Seoul (Yeonnam/Hongdae), South Korea
 
-> 1 coliving in Seoul (Yeonnam/Hongdae), South Korea, prices from €525 to €525 per month – last updated November 26, 2026.
+> 1 coliving in Seoul (Yeonnam/Hongdae), South Korea, prices from €525 to €525 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Hoppin House | Seoul (Yeonnam/Hongdae) | from KRW 900,000/mo | 4.9 (81) | private, shared | 7 nights | Permanent |
+| Hoppin House | Seoul (Yeonnam/Hongdae) | from KRW 900,000/mo | 4.9 (80) | private, shared | 7 nights | Permanent |
 
 ## Price distribution
 

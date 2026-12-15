@@ -1,6 +1,6 @@
 # The Better Neighbours — Sinaia
 
-> Coliving in Sinaia, Romania. Last updated November 26, 2026.
+> Coliving in Sinaia, Romania. Last updated December 15, 2026.
 
 - **Location:** Sinaia, Romania
 - **Type:** Pop-up / dated edition

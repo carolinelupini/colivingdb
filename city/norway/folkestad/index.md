@@ -1,12 +1,12 @@
 # Coliving in Folkestad, Norway
 
-> 1 coliving in Folkestad, Norway, prices from €700 to €700 per month – last updated November 26, 2026.
+> 1 coliving in Folkestad, Norway, prices from €700 to €700 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Moritsgarden (Digital Nomad Norway) | Folkestad | from €700/mo | 4.8 (18) | private | — | Permanent |
+| Moritsgarden (Digital Nomad Norway) | Folkestad | from €700/mo | 4.8 (19) | private | — | Permanent |
 
 ## Price distribution
 

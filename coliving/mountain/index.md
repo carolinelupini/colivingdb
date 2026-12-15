@@ -1,6 +1,6 @@
 # Mountain colivings
 
-> 73 colivings in the mountains in 19 countries. Updated November 26, 2026.
+> 75 colivings in the mountains in 20 countries. Updated December 15, 2026.
 
 | Coliving | City | Country | Price from | Min stay | Type |
 |---|---|---|---|---|---|
@@ -55,6 +55,7 @@
 | [Kalart](/coliving/kalart/index.md) | Montseny Valley, Catalonia | Spain | from €1,020/mo | 30 nights | Permanent |
 | [Taoro Coliving](/coliving/taoro-coliving/index.md) | Santa Úrsula, Tenerife | Spain | from €1,299/mo | 7 nights | Permanent |
 | [Zaselje Home](/coliving/zaselje-home/index.md) | Presjeka, Nikšić | Montenegro | from $1,610/mo | 30 nights | Permanent |
+| [Niseko Nomads](/coliving/niseko-nomads/index.md) | Kutchan (Niseko), Hokkaido | Japan | from ¥245,000/mo | 28 nights | Permanent |
 | [franz&mathilde Coliving](/coliving/franz-and-mathilde-coliving/index.md) | Tisens, South Tyrol | Italy | from €1,620/mo | 14 nights | Permanent |
 | [Arctic Coliving — Voss Mountain Lodge](/coliving/arctic-coliving-voss-mountain-lodge/index.md) | Mjølfjell (Voss) | Norway | from NOK 19,500/mo | 7 nights | Permanent |
 | [Gođevačka Collective](/coliving/goevacka-collective/index.md) | Divcibare | Serbia | from $2,257/mo | 30 nights | Permanent |
@@ -77,5 +78,6 @@
 | [Outsite Boulder - North Boulder](/coliving/outsite-boulder-north-boulder/index.md) | Boulder | United States | from $67/night | 2 nights | Permanent |
 | [Aulus Coliving](/coliving/aulus-coliving/index.md) | Aulus-les-Bains | France | from €30/night | — | Permanent |
 | [Co-living Sojuela Joven](/coliving/co-living-sojuela-joven/index.md) | Sojuela | Spain | from €22/event | 1 night | Permanent |
+| [Mate Coliving — Bansko (Jun 2027)](/coliving/mate-coliving-bansko-jun-2027/index.md) | Bansko | Bulgaria | from €625/event | 15 nights | Pop-up |
 
 Source: https://colivingdb.com/coliving/mountain/

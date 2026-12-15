@@ -1,6 +1,6 @@
 # Coliving in Argentina with private rooms
 
-> 9 of the 12 colivings in Argentina offer a private room, cheapest first. Last updated November 26, 2026.
+> 10 of the 13 colivings in Argentina offer a private room, cheapest first. Last updated December 15, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|
@@ -10,6 +10,7 @@
 | [Casa Basilico — Buenos Aires](/coliving/casa-basilico-buenos-aires/index.md) | Buenos Aires | from €1,047/mo | private, shared | 31 nights | Pop-up |
 | [WiFi Tribe — Bariloche](/coliving/wifi-tribe-bariloche/index.md) | Bariloche | from $1,690/mo | private, shared | 28 nights | Pop-up |
 | [WiFi Tribe — Buenos Aires](/coliving/wifi-tribe-buenos-aires/index.md) | Buenos Aires | from $1,690/mo | private, shared | 28 nights | Pop-up |
+| [WiFi Tribe — Bariloche (Mar 2027)](/coliving/wifi-tribe-bariloche-mar-2027/index.md) | Bariloche | from $1,790/mo | private, shared | 28 nights | Pop-up |
 | [Coliving Vibrant Buenos Aires](/coliving/coliving-vibrant-buenos-aires/index.md) | Buenos Aires | On request | private | 7 nights | Permanent |
 | [Draper Startup House Buenos Aires](/coliving/draper-startup-house-buenos-aires/index.md) | Buenos Aires | On request | private, shared, dorm | — | Permanent |
 | [Noma Tribe — Buenos Aires](/coliving/noma-tribe-buenos-aires/index.md) | Buenos Aires | from $1,750/event | private, shared | — | Pop-up |

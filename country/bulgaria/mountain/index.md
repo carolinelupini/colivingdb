@@ -1,6 +1,6 @@
 # Mountain coliving in Bulgaria
 
-> 7 of the 9 colivings in Bulgaria are in the mountains, cheapest first. Last updated November 26, 2026.
+> 8 of the 10 colivings in Bulgaria are in the mountains, cheapest first. Last updated December 15, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|
@@ -11,5 +11,6 @@
 | [The Pirin](/coliving/the-pirin/index.md) | Bansko | from $832/mo | private | 30 nights | Permanent |
 | [Coliving Valentina Bansko](/coliving/coliving-valentina-bansko/index.md) | Bansko | from €850/mo | private | — | Permanent |
 | [Coliving Bansko by "Coworking Bansko" and Networking Premium](/coliving/coliving-bansko-by-coworking-bansko-and-networking-premium/index.md) | Bansko | On request | private | — | Permanent |
+| [Mate Coliving — Bansko (Jun 2027)](/coliving/mate-coliving-bansko-jun-2027/index.md) | Bansko | from €625/event | private | 15 nights | Pop-up |
 
 Source: https://colivingdb.com/country/bulgaria/mountain/

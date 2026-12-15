@@ -1,6 +1,6 @@
 # Coliving in Marrakesh, Morocco
 
-> 1 coliving in Marrakesh, Morocco – last updated November 26, 2026.
+> 1 coliving in Marrakesh, Morocco – last updated December 15, 2026.
 
 ## All colivings
 

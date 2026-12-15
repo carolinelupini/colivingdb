@@ -1,12 +1,12 @@
 # WiFi Tribe — Taipei
 
-> Coliving in Taipei, Taiwan. Last updated November 26, 2026.
+> Coliving in Taipei, Taiwan. Last updated December 15, 2026.
 
 - **Location:** Taipei, Taiwan
 - **Type:** Pop-up / dated edition
 - **Dates:** Apr 23 - May 21, 2027
 - **Price:** from $1,890/mo
-- **Price note:** from $1,890 per chapter (about four weeks) for a shared room (couples only) at the entry Member tier; private rooms $3,390; returning members pay less.
+- **Price note:** FULLY BOOKED (per WiFi Tribe, December 15, 2026) — from $1,890 per chapter (about four weeks) for a shared room (couples only) at the entry Member tier; private rooms $3,390; returning members pay less.
 - **Room types:** private, shared
 - **Dorm available:** No
 - **Minimum stay:** 28 nights

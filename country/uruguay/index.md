@@ -1,14 +1,14 @@
 # Coliving in Uruguay
 
-> 3 colivings in Uruguay, prices from €569 to €2,104 per month – last updated November 26, 2026.
+> 3 colivings in Uruguay, prices from €569 to €2,104 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| ZAG Coliving | Punta del Este | from $650/mo | 4.2 (138) | private | — | Permanent |
+| ZAG Coliving | Punta del Este | from $650/mo | 4.2 (140) | private | — | Permanent |
 | Boundless Life — La Barra | La Barra | from €1,700/mo | — | — | 28 nights | Pop-up |
-| Opta Coliving | Montevideo | from $2,400/mo | 4.3 (2299) | private | — | Permanent |
+| Opta Coliving | Montevideo | from $2,400/mo | 4.3 (2315) | private | — | Permanent |
 
 ## Price distribution
 

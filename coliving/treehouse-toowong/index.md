@@ -1,6 +1,6 @@
 # Treehouse Toowong
 
-> Coliving in Brisbane, Australia. Last updated November 26, 2026.
+> Coliving in Brisbane, Australia. Last updated December 15, 2026.
 
 - **Location:** Brisbane, Australia
 - **Type:** Permanent coliving

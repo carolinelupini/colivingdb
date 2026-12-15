@@ -1,6 +1,6 @@
 # Nomad Coliving
 
-> Coliving in Montreal, Canada. Last updated November 26, 2026.
+> Coliving in Montreal, Canada. Last updated December 15, 2026.
 
 - **Location:** Montreal, Canada
 - **Type:** Permanent coliving

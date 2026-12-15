@@ -1,6 +1,6 @@
 # Casa15 Azores
 
-> Coliving in Sao Miguel, Azores, Portugal. Last updated November 26, 2026.
+> Coliving in Sao Miguel, Azores, Portugal. Last updated December 15, 2026.
 
 - **Location:** Sao Miguel, Azores, Portugal
 - **Type:** Permanent coliving

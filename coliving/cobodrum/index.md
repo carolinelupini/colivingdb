@@ -1,6 +1,6 @@
 # CoBodrum
 
-> Coliving in Bodrum, Turkey. Last updated November 26, 2026.
+> Coliving in Bodrum, Turkey. Last updated December 15, 2026.
 
 - **Location:** Bodrum, Turkey
 - **Type:** Permanent coliving

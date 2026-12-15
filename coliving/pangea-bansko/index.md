@@ -1,6 +1,6 @@
 # Pangea — Bansko
 
-> Coworking chapter in Bansko, Bulgaria. Last updated November 26, 2026.
+> Coworking chapter in Bansko, Bulgaria. Last updated December 15, 2026.
 
 - **Location:** Bansko, Bulgaria
 - **Type:** Pop-up coworking chapter — accommodation not included

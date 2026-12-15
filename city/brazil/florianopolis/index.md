@@ -1,16 +1,16 @@
 # Coliving in Florianópolis, Brazil
 
-> 7 colivings and 1 community chapter in Florianópolis, Brazil, prices from €238 to €1,466 per month – last updated November 26, 2026.
+> 7 colivings and 1 community chapter in Florianópolis, Brazil, prices from €238 to €1,466 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
 | João Pachêco Da Costa Home | Florianópolis | from $273/mo | 5.0 (1) | private, dorm | 30 nights | Permanent |
-| Nomadico Coliving Florianópolis | Florianópolis | from $380/mo | 5.0 (15) | private, shared | 7 nights | Permanent |
+| Nomadico Coliving Florianópolis | Florianópolis | from $380/mo | 5.0 (16) | private, shared | 7 nights | Permanent |
 | Manoel Pedro da Silveira Home | Florianópolis | from $465/mo | — | private, dorm | 30 nights | Permanent |
 | WiFi Tribe — Florianópolis | Florianópolis | from $1,690/mo | — | private, shared | 28 nights | Pop-up |
-| Neighbor.HUB Hostel & Coliving - Floripa | Florianópolis | On request | 4.4 (50) | private, shared, dorm | — | Permanent |
+| Neighbor.HUB Hostel & Coliving - Floripa | Florianópolis | On request | 4.4 (53) | private, shared, dorm | — | Permanent |
 | Pangea — Florianópolis | Florianópolis | from $249/ticket | — | — | — | Pop-up |
 | Noma Tribe — Florianópolis | Florianópolis | from $1,850/event | — | private, shared, dorm | — | Pop-up |
 | RemotePunks — Florianópolis | Florianópolis | from €975/event | — | shared, private | — | Pop-up |

@@ -1,6 +1,6 @@
 # Cactus Coliving Adeje
 
-> Coliving in Adeje, Spain. Last updated November 26, 2026.
+> Coliving in Adeje, Spain. Last updated December 15, 2026.
 
 - **Location:** Adeje, Spain
 - **Type:** Permanent coliving

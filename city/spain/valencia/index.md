@@ -1,6 +1,6 @@
 # Coliving in Valencia, Spain
 
-> 7 colivings in Valencia, Spain, prices from €750 to €1,690 per month – last updated November 26, 2026.
+> 7 colivings in Valencia, Spain, prices from €750 to €1,690 per month – last updated December 15, 2026.
 
 ## All colivings
 
@@ -9,9 +9,9 @@
 | La Alfarería | 4wanders | Coliving & Experiences | Valencia | from €750/mo | 3.6 (12) | private | 20 nights | Permanent |
 | La Jabonería | 4wanders | Coliving & Experiences | Valencia | from €750/mo | 4.3 (19) | private | 20 nights | Permanent |
 | Cohausing Cabanyal | Valencia | from €930/mo | 4.8 (108) | private | 30 nights | Permanent |
-| Vivarium Coliving & Coworking | Valencia | from €985/mo | 4.9 (70) | private | 31 nights | Permanent |
+| Vivarium Coliving & Coworking | Valencia | from €985/mo | 4.9 (71) | private | 31 nights | Permanent |
 | Casa Gori — Coliving, Art Studio & Gardens | Valencia | from €1,200/mo | — | private | 3 months | Permanent |
-| Folks Coliving | Valencia | from €1,500/mo | 4.9 (52) | private | 11 nights | Permanent |
+| Folks Coliving | Valencia | from €1,500/mo | 4.9 (55) | private | 11 nights | Permanent |
 | WiFi Tribe — Valencia | Valencia | from $1,890/mo | — | private, shared | 28 nights | Pop-up |
 
 ## Price distribution

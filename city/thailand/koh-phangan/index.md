@@ -1,12 +1,12 @@
 # Coliving in Koh Phangan, Thailand
 
-> 2 colivings in Koh Phangan, Thailand, prices from €782 to €1,427 per month – last updated November 26, 2026.
+> 2 colivings in Koh Phangan, Thailand, prices from €782 to €1,427 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| beacHub | Koh Phangan | from THB 30,000/mo | 4.2 (143) | shared | — | Permanent |
+| beacHub | Koh Phangan | from THB 30,000/mo | 4.2 (144) | shared | — | Permanent |
 | Digital Nomad Adventures | Koh Phangan | from $1,645/mo | 4.8 (40) | private | 7 nights | Permanent |
 
 ## Price distribution

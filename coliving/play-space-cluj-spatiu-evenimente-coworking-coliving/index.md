@@ -1,6 +1,6 @@
 # play:space cluj Spatiu Evenimente Coworking Coliving
 
-> Coliving in Cluj-Napoca, Romania. Last updated November 26, 2026.
+> Coliving in Cluj-Napoca, Romania. Last updated December 15, 2026.
 
 - **Location:** Cluj-Napoca, Romania
 - **Type:** Permanent coliving

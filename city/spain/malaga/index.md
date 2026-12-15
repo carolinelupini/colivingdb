@@ -1,6 +1,6 @@
 # Coliving in Málaga, Spain
 
-> 1 coliving in Málaga, Spain, prices from €740 to €740 per month – last updated November 26, 2026.
+> 1 coliving in Málaga, Spain, prices from €740 to €740 per month – last updated December 15, 2026.
 
 ## All colivings
 

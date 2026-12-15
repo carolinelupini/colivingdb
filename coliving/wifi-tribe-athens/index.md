@@ -1,6 +1,6 @@
 # WiFi Tribe — Athens
 
-> Coliving in Athens, Greece. Last updated November 26, 2026.
+> Coliving in Athens, Greece. Last updated December 15, 2026.
 
 - **Location:** Athens, Greece
 - **Type:** Pop-up / dated edition

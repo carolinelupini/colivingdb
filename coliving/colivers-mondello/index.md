@@ -1,6 +1,6 @@
 # CoLivers — Mondello
 
-> Coliving in Mondello, Italy. Last updated November 26, 2026.
+> Coliving in Mondello, Italy. Last updated December 15, 2026.
 
 - **Location:** Mondello, Italy
 - **Type:** Pop-up / dated edition
@@ -20,6 +20,6 @@
 
 ## About
 
-Private villa with pool and sea view in Mondello, Palermo's beach district, timed with the Italia Nomad Fest in Palermo. Arrivals are on Mondays and departures on Sundays.
+Private villa with pool and sea view in Mondello, Palermo's beach district, timed with the Italia Nomad Fest in Palermo. Arrivals are on Mondays and departures on Sundays. CoLivers currently sells this experience only to Italian speakers (the operator confirmed this on November 23, 2026), so expect an Italian-language group and booking.
 
 Source: https://colivingdb.com/coliving/colivers-mondello/

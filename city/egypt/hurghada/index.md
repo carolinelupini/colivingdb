@@ -1,12 +1,12 @@
 # Coliving in Hurghada, Egypt
 
-> 1 coliving in Hurghada, Egypt, prices from €631 to €631 per month – last updated November 26, 2026.
+> 1 coliving in Hurghada, Egypt, prices from €631 to €631 per month – last updated December 15, 2026.
 
 ## All colivings
 
 | Coliving | City | Price from | Rating | Rooms | Min stay | Type |
 |---|---|---|---|---|---|---|
-| Coliving Hurghada (Villa Residence) | Hurghada | from $720/mo | 4.8 (58) | private, shared | 30 nights | Permanent |
+| Coliving Hurghada (Villa Residence) | Hurghada | from $720/mo | 4.8 (60) | private, shared | 30 nights | Permanent |
 
 ## Price distribution
 

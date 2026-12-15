@@ -1,6 +1,6 @@
 # Coliving in Weligama, Sri Lanka
 
-> 8 colivings in Weligama, Sri Lanka, prices from €87 to €1,971 per month – last updated November 26, 2026.
+> 9 colivings in Weligama, Sri Lanka, prices from €87 to €1,971 per month – last updated December 15, 2026.
 
 ## All colivings
 
@@ -8,12 +8,13 @@
 |---|---|---|---|---|---|---|
 | Sugar Hostel Weligama - Coliving & Coworking | Weligama | from $99/mo | — | private, dorm | 7 nights | Permanent |
 | La Isla Bonita | Weligama | from $500/mo | 4.3 (13) | private | — | Permanent |
-| Outpost Weligama | Weligama | from $849/mo | 4.7 (152) | private, shared | — | Permanent |
+| Outpost Weligama | Weligama | from $849/mo | 4.7 (169) | private, shared | — | Permanent |
 | WiFi Tribe — Weligama | Weligama | from $1,690/mo | — | private, shared | 28 nights | Pop-up |
-| Weligama Bay Residence | Weligama | from $2,250/mo | 4.7 (58) | private | 30 nights | Permanent |
-| Beachbums Coliving Madiha | Weligama | On request | 5.0 (11) | private, dorm | — | Permanent |
-| Ocean Bliss by Sugar Coliving - Beachfront Hotel in Weligama | Weligama | On request | 4.7 (300) | private | — | Permanent |
-| Somewhere Sisterhood, Co-living for Women & Community, Villa Cardamom | Weligama | On request | 5.0 (8) | private | 7 nights | Permanent |
+| Weligama Bay Residence | Weligama | from $2,250/mo | 4.7 (60) | private | 30 nights | Permanent |
+| Beachbums Coliving Madiha | Weligama | On request | 5.0 (13) | private, dorm | — | Permanent |
+| Ocean Bliss by Sugar Coliving - Beachfront Hotel in Weligama | Weligama | On request | 4.6 (311) | private | — | Permanent |
+| Somewhere Sisterhood, Co-living for Women & Community, Villa Cardamom | Weligama | On request | 5.0 (9) | private | 7 nights | Permanent |
+| Mate Coliving — Weligama (Feb 2027) | Weligama | from €865/event | — | private | 13 nights | Pop-up |
 
 ## Price distribution
 
@@ -26,5 +27,6 @@
 ## Upcoming pop-ups
 
 - WiFi Tribe — Weligama — Oct 16 - Nov 13, 2026
+- Mate Coliving — Weligama (Feb 2027) — Feb 1 - 14, 2027
 
 Source: https://colivingdb.com/city/sri-lanka/weligama/

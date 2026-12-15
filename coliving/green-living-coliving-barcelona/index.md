@@ -1,12 +1,12 @@
 # Green Living Coliving Barcelona
 
-> Coliving in Castelldefels, Spain. Last updated November 26, 2026.
+> Coliving in Castelldefels, Spain. Last updated December 15, 2026.
 
 - **Location:** Castelldefels, Spain
 - **Type:** Permanent coliving
 - **Price:** On request
 - **Price note:** single room cheapest, price on request
-- **Rating:** <a href="https://maps.google.com/?cid=3491383813502121698&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (6 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=3491383813502121698&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (7 reviews)</a> <small>· Google</small>
 - **Room types:** private, shared
 - **Dorm available:** No
 - **Vibe:** 'Sustainability, comfort, and community come together in a stunning natural setting' — Castelldefels balances Barcelona's urban energy with coastal serenity.
@@ -16,7 +16,7 @@
 - **Tags:** coworking, community, eco, city, beach, wellness
 - **Nearest airports:** Josep Tarradellas Barcelona-El Prat Airport (BCN) ~9 km; Reus Airport (REU) ~69 km; Girona-Costa Brava Airport (GRO) ~96 km
 - **Website:** https://greenlivingprojects.es/colivings/spain/coliving-barcelona
-- **Rating:** 5.0 from 6 Google reviews
+- **Rating:** 5.0 from 7 Google reviews
 
 ## About
 

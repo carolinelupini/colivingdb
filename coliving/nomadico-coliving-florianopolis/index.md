@@ -1,12 +1,12 @@
 # Nomadico Coliving Florianópolis
 
-> Coliving in Florianópolis, Brazil. Last updated November 26, 2026.
+> Coliving in Florianópolis, Brazil. Last updated December 15, 2026.
 
 - **Location:** Florianópolis, Brazil
 - **Type:** Permanent coliving
 - **Price:** from $380/mo
 - **Price note:** from $380 per 4 weeks for a shared room (6 people); private ensuite from $770; studios and suites $840–1,290
-- **Rating:** <a href="https://maps.google.com/?cid=4018864307812153624&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (15 reviews)</a> <small>· Google</small>
+- **Rating:** <a href="https://maps.google.com/?cid=4018864307812153624&amp;g_mp=CiVnb29nbGUubWFwcy5wbGFjZXMudjEuUGxhY2VzLkdldFBsYWNlEAIYBCAA" target="_blank" rel="noopener">★ 5.0 (16 reviews)</a> <small>· Google</small>
 - **Room types:** private, shared
 - **Dorm available:** No
 - **Vibe:** A beach-town coliving space themed 'Surfing, Outdoors, Joyful,' with lush nature and easygoing energy, Brazilian warmth, and one solar-powered eco-haven home — peaceful, creative, and full of island charm.
@@ -17,7 +17,7 @@
 - **Tags:** beach, island, coworking, community, surf, wellness
 - **Nearest airports:** Hercílio Luz International Airport (FLN) ~8 km; Ministro Victor Konder International Airport (NVT) ~81 km
 - **Website:** https://www.nomadico.io/florianopolis-coliving
-- **Rating:** 5.0 from 15 Google reviews
+- **Rating:** 5.0 from 16 Google reviews
 
 ## Rates
 

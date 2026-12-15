@@ -1,6 +1,6 @@
 # The Kotohira (Kotohira Residence)
 
-> Coliving in Kotohira, Japan. Last updated November 26, 2026.
+> Coliving in Kotohira, Japan. Last updated December 15, 2026.
 
 - **Location:** Kotohira, Japan
 - **Type:** Permanent coliving

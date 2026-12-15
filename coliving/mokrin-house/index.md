@@ -1,6 +1,6 @@
 # Mokrin House
 
-> Coliving in Mokrin, Serbia. Last updated November 26, 2026.
+> Coliving in Mokrin, Serbia. Last updated December 15, 2026.
 
 - **Location:** Mokrin, Serbia
 - **Type:** Permanent coliving
