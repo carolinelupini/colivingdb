@@ -1,6 +1,6 @@
 # Coliving in Argentina
 
-> 13 colivings in Argentina, prices from €506 to €1,665 per month – last updated December 15, 2026.
+> 13 colivings in Argentina, prices from €506 to €1,665 per month – last updated December 16, 2026.
 
 ## All colivings
 

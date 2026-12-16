@@ -1,6 +1,6 @@
 # Coliving in San Miguel de Abona, Tenerife, Spain
 
-> 1 coliving in San Miguel de Abona, Tenerife, Spain – last updated December 15, 2026.
+> 1 coliving in San Miguel de Abona, Tenerife, Spain – last updated December 16, 2026.
 
 ## All colivings
 

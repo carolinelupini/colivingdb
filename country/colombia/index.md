@@ -1,6 +1,6 @@
 # Coliving in Colombia
 
-> 22 colivings in Colombia, prices from €333 to €1,567 per month – last updated December 15, 2026.
+> 22 colivings in Colombia, prices from €333 to €1,567 per month – last updated December 16, 2026.
 
 ## All colivings
 

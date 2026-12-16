@@ -1,6 +1,6 @@
 # Nomad's Ville (Mirante de Pipa)
 
-> Coliving in Praia da Pipa, Brazil. Last updated December 15, 2026.
+> Coliving in Praia da Pipa, Brazil. Last updated December 16, 2026.
 
 - **Location:** Praia da Pipa, Brazil
 - **Type:** Permanent coliving

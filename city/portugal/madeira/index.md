@@ -1,6 +1,6 @@
 # Coliving in Madeira, Portugal
 
-> 1 nomad festival in Madeira, Portugal – last updated December 15, 2026.
+> 1 nomad festival in Madeira, Portugal – last updated December 16, 2026.
 
 ## All colivings
 

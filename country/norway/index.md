@@ -1,6 +1,6 @@
 # Coliving in Norway
 
-> 7 colivings in Norway, prices from €522 to €2,331 per month – last updated December 15, 2026.
+> 7 colivings in Norway, prices from €522 to €2,331 per month – last updated December 16, 2026.
 
 ## All colivings
 

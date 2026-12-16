@@ -1,6 +1,6 @@
 # Coliving in Tavira, Portugal
 
-> 1 coliving in Tavira, Portugal, prices from €780 to €780 per month – last updated December 15, 2026.
+> 1 coliving in Tavira, Portugal, prices from €780 to €780 per month – last updated December 16, 2026.
 
 ## All colivings
 

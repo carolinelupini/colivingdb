@@ -1,6 +1,6 @@
 # Coliving in Alentejo, Portugal
 
-> 1 coliving in Alentejo, Portugal – last updated December 15, 2026.
+> 1 coliving in Alentejo, Portugal – last updated December 16, 2026.
 
 ## All colivings
 

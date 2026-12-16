@@ -1,6 +1,6 @@
 # Hello Mira — Medellín
 
-> Coliving in Medellín, Colombia. Last updated December 15, 2026.
+> Coliving in Medellín, Colombia. Last updated December 16, 2026.
 
 - **Location:** Medellín, Colombia
 - **Type:** Permanent coliving

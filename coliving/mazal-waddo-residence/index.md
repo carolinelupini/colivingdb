@@ -1,6 +1,6 @@
 # Mazal Waddo Residence
 
-> Coliving in Anjuna, Goa, India. Last updated December 15, 2026.
+> Coliving in Anjuna, Goa, India. Last updated December 16, 2026.
 
 - **Location:** Anjuna, Goa, India
 - **Type:** Permanent coliving

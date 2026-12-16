@@ -1,6 +1,6 @@
 # Coliving in Dusheti, Georgia
 
-> 1 coliving in Dusheti, Georgia, prices from €560 to €560 per month – last updated December 15, 2026.
+> 1 coliving in Dusheti, Georgia, prices from €560 to €560 per month – last updated December 16, 2026.
 
 ## All colivings
 

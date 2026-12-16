@@ -1,6 +1,6 @@
 # Coliving in Pune, India
 
-> 1 coliving in Pune, India – last updated December 15, 2026.
+> 1 coliving in Pune, India – last updated December 16, 2026.
 
 ## All colivings
 

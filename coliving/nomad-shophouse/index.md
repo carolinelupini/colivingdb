@@ -1,6 +1,6 @@
 # Nomad Shophouse
 
-> Coliving in Kuala Lumpur, Malaysia. Last updated December 15, 2026.
+> Coliving in Kuala Lumpur, Malaysia. Last updated December 16, 2026.
 
 - **Location:** Kuala Lumpur, Malaysia
 - **Type:** Permanent coliving

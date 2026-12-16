@@ -1,6 +1,6 @@
 # Coliving in Florianópolis, Brazil
 
-> 7 colivings and 1 community chapter in Florianópolis, Brazil, prices from €238 to €1,466 per month – last updated December 15, 2026.
+> 7 colivings and 1 community chapter in Florianópolis, Brazil, prices from €238 to €1,466 per month – last updated December 16, 2026.
 
 ## All colivings
 

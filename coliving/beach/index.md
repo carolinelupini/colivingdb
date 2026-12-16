@@ -1,6 +1,6 @@
 # Beach colivings
 
-> 187 colivings by the beach in 37 countries. Updated December 15, 2026.
+> 187 colivings by the beach in 37 countries. Updated December 16, 2026.
 
 | Coliving | City | Country | Price from | Min stay | Type |
 |---|---|---|---|---|---|

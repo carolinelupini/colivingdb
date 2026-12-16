@@ -1,6 +1,6 @@
 # The Unbound Collective — Garden Route (Mar 2027)
 
-> Coliving in Knysna (Garden Route), South Africa. Last updated December 15, 2026.
+> Coliving in Knysna (Garden Route), South Africa. Last updated December 16, 2026.
 
 - **Location:** Knysna (Garden Route), South Africa
 - **Type:** Pop-up / dated edition

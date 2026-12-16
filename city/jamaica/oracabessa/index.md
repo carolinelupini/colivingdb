@@ -1,6 +1,6 @@
 # Coliving in Oracabessa, Jamaica
 
-> 1 coliving in Oracabessa, Jamaica, prices from €1,093 to €1,093 per month – last updated December 15, 2026.
+> 1 coliving in Oracabessa, Jamaica, prices from €1,093 to €1,093 per month – last updated December 16, 2026.
 
 ## All colivings
 

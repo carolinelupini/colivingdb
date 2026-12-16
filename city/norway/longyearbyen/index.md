@@ -1,6 +1,6 @@
 # Coliving in Longyearbyen, Norway
 
-> 1 coliving in Longyearbyen, Norway – last updated December 15, 2026.
+> 1 coliving in Longyearbyen, Norway – last updated December 16, 2026.
 
 ## All colivings
 

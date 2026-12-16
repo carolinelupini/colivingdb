@@ -1,6 +1,6 @@
 # Coliving in Hyderabad, India
 
-> 1 coliving in Hyderabad, India, prices from €360 to €360 per month – last updated December 15, 2026.
+> 1 coliving in Hyderabad, India, prices from €360 to €360 per month – last updated December 16, 2026.
 
 ## All colivings
 

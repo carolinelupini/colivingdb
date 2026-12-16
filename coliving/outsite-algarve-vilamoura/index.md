@@ -1,6 +1,6 @@
 # Outsite Algarve - Vilamoura
 
-> Coliving in Vilamoura, Portugal. Last updated December 15, 2026.
+> Coliving in Vilamoura, Portugal. Last updated December 16, 2026.
 
 - **Location:** Vilamoura, Portugal
 - **Type:** Permanent coliving

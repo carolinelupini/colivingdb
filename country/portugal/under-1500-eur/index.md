@@ -1,6 +1,6 @@
 # Coliving in Portugal under €1,500 a month
 
-> 39 of the 63 colivings in Portugal list a monthly rate under €1,500 for their cheapest room (converted to euros where the operator prices in another currency), cheapest first. Last updated December 15, 2026.
+> 38 of the 62 colivings in Portugal list a monthly rate under €1,500 for their cheapest room (converted to euros where the operator prices in another currency), cheapest first. Last updated December 16, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|
@@ -11,7 +11,6 @@
 | [Freedom Ville](/coliving/freedom-ville/index.md) | Malhadil (Sertã, Castelo Branco) | from €550/mo | private | 7 nights | Permanent |
 | [LIV Colife - Coliving](/coliving/liv-colife-coliving/index.md) | Porto | from €660/mo | private | — | Permanent |
 | [Wild Oasis Algarve](/coliving/wild-oasis-algarve/index.md) | Monchique | from €650/mo | private | — | Permanent |
-| [Caminho Coliving](/coliving/caminho-coliving/index.md) | Moreira, Maia (Porto area) | from €700/mo | private | 30 nights | Permanent |
 | [Lava Coliving & Coworking](/coliving/lava-coliving-and-coworking/index.md) | Ribeira Grande, São Miguel | from €25/night | private, shared | 7 nights | Permanent |
 | [Calcada Coliving (Calçada Guesthouse)](/coliving/calcada-coliving-calcada-guesthouse/index.md) | Tavira | from €780/mo | private | 29 nights | Permanent |
 | [Barefoot Guesthouse & Coliving Ericeira](/coliving/barefoot-guesthouse-and-coliving-ericeira/index.md) | Ericeira | from €800/mo | private | 30 nights | Permanent |

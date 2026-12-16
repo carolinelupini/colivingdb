@@ -1,6 +1,6 @@
 # Coliving in Praia das Maçãs (Sintra), Portugal
 
-> 1 coliving in Praia das Maçãs (Sintra), Portugal – last updated December 15, 2026.
+> 1 coliving in Praia das Maçãs (Sintra), Portugal – last updated December 16, 2026.
 
 ## All colivings
 

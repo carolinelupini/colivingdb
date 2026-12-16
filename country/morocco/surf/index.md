@@ -1,6 +1,6 @@
 # Surf coliving in Morocco
 
-> 6 of the 9 colivings in Morocco are near a surf break, cheapest first. Last updated December 15, 2026.
+> 6 of the 9 colivings in Morocco are near a surf break, cheapest first. Last updated December 16, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

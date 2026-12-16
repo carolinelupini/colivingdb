@@ -1,6 +1,6 @@
 # Coliving in Vina del Mar, Chile
 
-> 1 coliving in Vina del Mar, Chile – last updated December 15, 2026.
+> 1 coliving in Vina del Mar, Chile – last updated December 16, 2026.
 
 ## All colivings
 

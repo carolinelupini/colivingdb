@@ -1,6 +1,6 @@
 # Surfescape Zanzibar
 
-> Coliving in Kiwengwa, Tanzania. Last updated December 15, 2026.
+> Coliving in Kiwengwa, Tanzania. Last updated December 16, 2026.
 
 - **Location:** Kiwengwa, Tanzania
 - **Type:** Permanent coliving

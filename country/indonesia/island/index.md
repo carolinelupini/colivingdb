@@ -1,6 +1,6 @@
 # Island coliving in Indonesia
 
-> 5 of the 24 colivings in Indonesia are on islands, cheapest first. Last updated December 15, 2026.
+> 5 of the 24 colivings in Indonesia are on islands, cheapest first. Last updated December 16, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

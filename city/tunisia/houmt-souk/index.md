@@ -1,6 +1,6 @@
 # Coliving in Houmt Souk, Tunisia
 
-> 1 coliving in Houmt Souk, Tunisia – last updated December 15, 2026.
+> 1 coliving in Houmt Souk, Tunisia – last updated December 16, 2026.
 
 ## All colivings
 

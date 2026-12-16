@@ -1,6 +1,6 @@
 # Outsite Medellin - El Tesoro
 
-> Coliving in Medellin, Colombia. Last updated December 15, 2026.
+> Coliving in Medellin, Colombia. Last updated December 16, 2026.
 
 - **Location:** Medellin, Colombia
 - **Type:** Permanent coliving

@@ -1,6 +1,6 @@
 # Nomads in Wonderlands — India Jungle (Jan 2027)
 
-> Coliving in Dandeli, Karnataka, India. Last updated December 15, 2026.
+> Coliving in Dandeli, Karnataka, India. Last updated December 16, 2026.
 
 - **Location:** Dandeli, Karnataka, India
 - **Type:** Pop-up / dated edition

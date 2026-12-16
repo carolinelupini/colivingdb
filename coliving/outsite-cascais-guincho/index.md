@@ -1,6 +1,6 @@
 # Outsite Cascais - Guincho
 
-> Coliving in Cascais, Portugal. Last updated December 15, 2026.
+> Coliving in Cascais, Portugal. Last updated December 16, 2026.
 
 - **Location:** Cascais, Portugal
 - **Type:** Permanent coliving

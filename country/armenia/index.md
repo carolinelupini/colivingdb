@@ -1,6 +1,6 @@
 # Coliving in Armenia
 
-> 1 coliving in Armenia – last updated December 15, 2026.
+> 1 coliving in Armenia – last updated December 16, 2026.
 
 ## All colivings
 

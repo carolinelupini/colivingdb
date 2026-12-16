@@ -1,6 +1,6 @@
 # Coliving in Santa Cruz de Tenerife, Spain
 
-> 3 colivings in Santa Cruz de Tenerife, Spain, prices from €810 to €900 per month – last updated December 15, 2026.
+> 3 colivings in Santa Cruz de Tenerife, Spain, prices from €810 to €900 per month – last updated December 16, 2026.
 
 ## All colivings
 

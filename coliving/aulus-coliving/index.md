@@ -1,6 +1,6 @@
 # Aulus Coliving
 
-> Coliving in Aulus-les-Bains, France. Last updated December 15, 2026.
+> Coliving in Aulus-les-Bains, France. Last updated December 16, 2026.
 
 - **Location:** Aulus-les-Bains, France
 - **Type:** Permanent coliving

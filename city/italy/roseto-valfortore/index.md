@@ -1,6 +1,6 @@
 # Coliving in Roseto Valfortore, Italy
 
-> 1 coliving in Roseto Valfortore, Italy, prices from €700 to €700 per month – last updated December 15, 2026.
+> 1 coliving in Roseto Valfortore, Italy, prices from €700 to €700 per month – last updated December 16, 2026.
 
 ## All colivings
 

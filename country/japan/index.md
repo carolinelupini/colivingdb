@@ -1,6 +1,6 @@
 # Coliving in Japan
 
-> 14 colivings and 1 community chapter in Japan, prices from €378 to €2,600 per month – last updated December 15, 2026.
+> 14 colivings and 1 community chapter in Japan, prices from €378 to €2,600 per month – last updated December 16, 2026.
 
 ## All colivings
 

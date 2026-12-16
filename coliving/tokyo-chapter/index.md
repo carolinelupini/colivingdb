@@ -1,6 +1,6 @@
 # Tokyo Chapter
 
-> Coliving in Tokyo, Japan. Last updated December 15, 2026.
+> Coliving in Tokyo, Japan. Last updated December 16, 2026.
 
 - **Location:** Tokyo, Japan
 - **Type:** Permanent coliving

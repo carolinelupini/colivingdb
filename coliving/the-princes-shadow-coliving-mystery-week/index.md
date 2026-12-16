@@ -1,12 +1,13 @@
 # The Prince’s Shadow: Coliving Mystery Week
 
-> Nomad festival in Yorkshire, United Kingdom. Last updated December 15, 2026.
+> Nomad festival in Yorkshire, United Kingdom. Last updated December 16, 2026.
 
 - **Location:** Yorkshire, United Kingdom
 - **Type:** Nomad festival / dated event
 - **Dates:** Mar 14 - 21, 2027
 - **Price:** from £799/event
 - **Price note:** £799 per person for the week, in a private double room with its own bathroom. Only ten places; the self-catered Colive Week is a separate product from the fully catered weekend (March 11 to 14) the same designer runs in the same house.
+- **Reviews:** <a href="https://share.google/WXRwdHbkXtCcoTHrX" target="_blank" rel="noopener">Google reviews for Dave Neale Events</a>
 - **Room types:** private
 - **Dorm available:** No
 - **Vibe:** More puzzle-room than party: a small group, an old house, a case to crack in the mornings and quiet afternoons to work.

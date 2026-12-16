@@ -1,6 +1,6 @@
 # Ante Starčevića Home
 
-> Coliving in Pakoštane, Croatia. Last updated December 15, 2026.
+> Coliving in Pakoštane, Croatia. Last updated December 16, 2026.
 
 - **Location:** Pakoštane, Croatia
 - **Type:** Permanent coliving

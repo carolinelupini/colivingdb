@@ -1,6 +1,6 @@
 # Burgas Coliving
 
-> Coliving in Burgas, Bulgaria. Last updated December 15, 2026.
+> Coliving in Burgas, Bulgaria. Last updated December 16, 2026.
 
 - **Location:** Burgas, Bulgaria
 - **Type:** Permanent coliving

@@ -1,6 +1,6 @@
 # Nomad's House
 
-> Coliving in Brussels, Belgium. Last updated December 15, 2026.
+> Coliving in Brussels, Belgium. Last updated December 16, 2026.
 
 - **Location:** Brussels, Belgium
 - **Type:** Permanent coliving

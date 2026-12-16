@@ -1,6 +1,6 @@
 # Coliving in Busan, South Korea
 
-> 1 coliving in Busan, South Korea – last updated December 15, 2026.
+> 1 coliving in Busan, South Korea – last updated December 16, 2026.
 
 ## All colivings
 

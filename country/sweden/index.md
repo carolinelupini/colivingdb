@@ -1,6 +1,6 @@
 # Coliving in Sweden
 
-> 2 colivings in Sweden, prices from €870 to €2,036 per month – last updated December 15, 2026.
+> 2 colivings in Sweden, prices from €870 to €2,036 per month – last updated December 16, 2026.
 
 ## All colivings
 

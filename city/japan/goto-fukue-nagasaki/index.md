@@ -1,6 +1,6 @@
 # Coliving in Goto (Fukue), Nagasaki, Japan
 
-> 1 coliving in Goto (Fukue), Nagasaki, Japan, prices from €448 to €448 per month – last updated December 15, 2026.
+> 1 coliving in Goto (Fukue), Nagasaki, Japan, prices from €448 to €448 per month – last updated December 16, 2026.
 
 ## All colivings
 

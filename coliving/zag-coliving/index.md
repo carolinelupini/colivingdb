@@ -1,6 +1,6 @@
 # ZAG Coliving
 
-> Coliving in Punta del Este, Uruguay. Last updated December 15, 2026.
+> Coliving in Punta del Este, Uruguay. Last updated December 16, 2026.
 
 - **Location:** Punta del Este, Uruguay
 - **Type:** Permanent coliving

@@ -1,6 +1,6 @@
 # Coliving in Barra Grande (Maraú), Bahia, Brazil
 
-> 1 coliving in Barra Grande (Maraú), Bahia, Brazil, prices from €403 to €403 per month – last updated December 15, 2026.
+> 1 coliving in Barra Grande (Maraú), Bahia, Brazil, prices from €403 to €403 per month – last updated December 16, 2026.
 
 ## All colivings
 

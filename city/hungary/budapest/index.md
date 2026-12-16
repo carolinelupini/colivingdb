@@ -1,6 +1,6 @@
 # Coliving in Budapest, Hungary
 
-> 1 coliving in Budapest, Hungary – last updated December 15, 2026.
+> 1 coliving in Budapest, Hungary – last updated December 16, 2026.
 
 ## All colivings
 

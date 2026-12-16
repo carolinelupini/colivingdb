@@ -1,6 +1,6 @@
 # Swallow Base — Izu (Atagawa Prince Hotel)
 
-> Coliving in Atagawa Onsen (Higashiizu), Shizuoka, Japan. Last updated December 15, 2026.
+> Coliving in Atagawa Onsen (Higashiizu), Shizuoka, Japan. Last updated December 16, 2026.
 
 - **Location:** Atagawa Onsen (Higashiizu), Shizuoka, Japan
 - **Type:** Permanent coliving

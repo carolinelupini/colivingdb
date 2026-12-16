@@ -1,6 +1,6 @@
 # Main Home
 
-> Coliving in Oracabessa, Jamaica. Last updated December 15, 2026.
+> Coliving in Oracabessa, Jamaica. Last updated December 16, 2026.
 
 - **Location:** Oracabessa, Jamaica
 - **Type:** Permanent coliving

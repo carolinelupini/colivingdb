@@ -1,6 +1,6 @@
 # WiFi Tribe — Palma de Mallorca (May 2027)
 
-> Coliving in Palma de Mallorca, Spain. Last updated December 15, 2026.
+> Coliving in Palma de Mallorca, Spain. Last updated December 16, 2026.
 
 - **Location:** Palma de Mallorca, Spain
 - **Type:** Pop-up / dated edition

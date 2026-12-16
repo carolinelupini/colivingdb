@@ -1,6 +1,6 @@
 # Coliving in Atsipopoulo, Greece
 
-> 1 coliving in Atsipopoulo, Greece – last updated December 15, 2026.
+> 1 coliving in Atsipopoulo, Greece – last updated December 16, 2026.
 
 ## All colivings
 

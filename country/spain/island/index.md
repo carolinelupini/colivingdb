@@ -1,6 +1,6 @@
 # Island coliving in Spain
 
-> 35 of the 104 colivings in Spain are on islands, cheapest first. Last updated December 15, 2026.
+> 35 of the 104 colivings in Spain are on islands, cheapest first. Last updated December 16, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

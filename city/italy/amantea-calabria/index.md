@@ -1,6 +1,6 @@
 # Coliving in Amantea, Calabria, Italy
 
-> 1 coliving in Amantea, Calabria, Italy – last updated December 15, 2026.
+> 1 coliving in Amantea, Calabria, Italy – last updated December 16, 2026.
 
 ## All colivings
 

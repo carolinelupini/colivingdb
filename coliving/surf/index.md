@@ -1,6 +1,6 @@
 # Surf colivings
 
-> 107 colivings near a surf break in 19 countries. Updated December 15, 2026.
+> 107 colivings near a surf break in 19 countries. Updated December 16, 2026.
 
 | Coliving | City | Country | Price from | Min stay | Type |
 |---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Navitas Coliving
 
-> Coliving in Civitanova Marche, Italy. Last updated December 15, 2026.
+> Coliving in Civitanova Marche, Italy. Last updated December 16, 2026.
 
 - **Location:** Civitanova Marche, Italy
 - **Type:** Permanent coliving

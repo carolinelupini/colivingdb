@@ -1,6 +1,6 @@
 # Coliving in Ericeira, Portugal
 
-> 10 colivings in Ericeira, Portugal, prices from €542 to €1,800 per month – last updated December 15, 2026.
+> 10 colivings in Ericeira, Portugal, prices from €542 to €1,800 per month – last updated December 16, 2026.
 
 ## All colivings
 

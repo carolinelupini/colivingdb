@@ -1,6 +1,6 @@
 # Coliving in Ahangama, Sri Lanka
 
-> 1 coliving in Ahangama, Sri Lanka, prices from €750 to €750 per month – last updated December 15, 2026.
+> 1 coliving in Ahangama, Sri Lanka, prices from €750 to €750 per month – last updated December 16, 2026.
 
 ## All colivings
 

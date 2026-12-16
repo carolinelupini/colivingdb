@@ -1,6 +1,6 @@
 # Colivings with a reader discount
 
-> 116 colivings from 21 operators give colivingDB readers a discount. The codes go out by email only: subscribe and they arrive in your welcome email. Last updated December 15, 2026.
+> 115 colivings from 20 operators give colivingDB readers a discount. The codes go out by email only: subscribe and they arrive in your welcome email. Last updated December 16, 2026.
 
 | Coliving | City | Country | Price from |
 |---|---|---|---|
@@ -30,7 +30,6 @@
 | [Nomadico](/coliving/nomadico/index.md) | Multiple | Multiple | from $955/mo |
 | [Arctic Coliving — Voss Mountain Lodge](/coliving/arctic-coliving-voss-mountain-lodge/index.md) | Mjølfjell (Voss) | Norway | from NOK 19,500/mo |
 | [Banana House (Ponta do Sol Coliving)](/coliving/banana-house-ponta-do-sol-coliving/index.md) | Ponta do Sol, Madeira | Portugal | from €997/mo |
-| [Caminho Coliving](/coliving/caminho-coliving/index.md) | Moreira, Maia (Porto area) | Portugal | from €700/mo |
 | [Casa do Pico](/coliving/casa-do-pico/index.md) | Funchal, Madeira | Portugal | from €1,050/mo |
 | [Coliving The VALLEY with Coworking Space](/coliving/coliving-the-valley-with-coworking-space/index.md) | Rogé, Vale de Cambra | Portugal | from €510/mo |
 | [Lava Coliving & Coworking](/coliving/lava-coliving-and-coworking/index.md) | Ribeira Grande, São Miguel | Portugal | from €25/night |

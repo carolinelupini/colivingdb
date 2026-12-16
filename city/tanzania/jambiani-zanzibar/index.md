@@ -1,6 +1,6 @@
 # Coliving in Jambiani, Zanzibar, Tanzania
 
-> 1 coliving in Jambiani, Zanzibar, Tanzania – last updated December 15, 2026.
+> 1 coliving in Jambiani, Zanzibar, Tanzania – last updated December 16, 2026.
 
 ## All colivings
 

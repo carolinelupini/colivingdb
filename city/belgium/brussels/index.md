@@ -1,6 +1,6 @@
 # Coliving in Brussels, Belgium
 
-> 1 coliving in Brussels, Belgium, prices from €690 to €690 per month – last updated December 15, 2026.
+> 1 coliving in Brussels, Belgium, prices from €690 to €690 per month – last updated December 16, 2026.
 
 ## All colivings
 

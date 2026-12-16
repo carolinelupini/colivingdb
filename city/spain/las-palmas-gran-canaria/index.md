@@ -1,6 +1,6 @@
 # Coliving in Las Palmas, Gran Canaria, Spain
 
-> 1 coliving in Las Palmas, Gran Canaria, Spain, prices from €870 to €870 per month – last updated December 15, 2026.
+> 1 coliving in Las Palmas, Gran Canaria, Spain, prices from €870 to €870 per month – last updated December 16, 2026.
 
 ## All colivings
 

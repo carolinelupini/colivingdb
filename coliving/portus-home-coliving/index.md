@@ -1,6 +1,6 @@
 # Portus Home Coliving
 
-> Coliving in Vászoly, Hungary. Last updated December 15, 2026.
+> Coliving in Vászoly, Hungary. Last updated December 16, 2026.
 
 - **Location:** Vászoly, Hungary
 - **Type:** Permanent coliving

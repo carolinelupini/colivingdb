@@ -1,6 +1,6 @@
 # Colive & Cowork Gumbrini
 
-> Coliving in Tskaltubo, Georgia. Last updated December 15, 2026.
+> Coliving in Tskaltubo, Georgia. Last updated December 16, 2026.
 
 - **Location:** Tskaltubo, Georgia
 - **Type:** Permanent coliving

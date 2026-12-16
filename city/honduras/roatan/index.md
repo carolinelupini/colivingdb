@@ -1,6 +1,6 @@
 # Coliving in Roatan, Honduras
 
-> 3 colivings in Roatan, Honduras – last updated December 15, 2026.
+> 3 colivings in Roatan, Honduras – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # SpotBase
 
-> Coliving in Iława, Masuria, Poland. Last updated December 15, 2026.
+> Coliving in Iława, Masuria, Poland. Last updated December 16, 2026.
 
 - **Location:** Iława, Masuria, Poland
 - **Type:** Permanent coliving

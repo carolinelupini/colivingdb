@@ -1,6 +1,6 @@
 # Coliving in Watamu, Kenya
 
-> 2 colivings in Watamu, Kenya – last updated December 15, 2026.
+> 2 colivings in Watamu, Kenya – last updated December 16, 2026.
 
 ## All colivings
 

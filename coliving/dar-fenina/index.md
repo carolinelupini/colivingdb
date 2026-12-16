@@ -1,6 +1,6 @@
 # Dar Fenina
 
-> Coliving in Hammamet, Tunisia. Last updated December 15, 2026.
+> Coliving in Hammamet, Tunisia. Last updated December 16, 2026.
 
 - **Location:** Hammamet, Tunisia
 - **Type:** Permanent coliving

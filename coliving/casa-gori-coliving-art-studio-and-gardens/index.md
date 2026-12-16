@@ -1,6 +1,6 @@
 # Casa Gori — Coliving, Art Studio & Gardens
 
-> Coliving in Valencia, Spain. Last updated December 15, 2026.
+> Coliving in Valencia, Spain. Last updated December 16, 2026.
 
 - **Status:** <b>Not open yet</b> — opening April 2027
 - **Location:** Valencia, Spain

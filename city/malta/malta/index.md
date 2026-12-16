@@ -1,6 +1,6 @@
 # Coliving in Malta, Malta
 
-> 1 coliving in Malta, Malta, prices from €845 to €845 per month – last updated December 15, 2026.
+> 1 coliving in Malta, Malta, prices from €845 to €845 per month – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coliving in Lion-sur-Mer, France
 
-> 1 coliving in Lion-sur-Mer, France, prices from €893 to €893 per month – last updated December 15, 2026.
+> 1 coliving in Lion-sur-Mer, France, prices from €893 to €893 per month – last updated December 16, 2026.
 
 ## All colivings
 

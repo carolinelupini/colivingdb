@@ -1,6 +1,6 @@
 # UKO Melbourne Central
 
-> Coliving in Melbourne, Australia. Last updated December 15, 2026.
+> Coliving in Melbourne, Australia. Last updated December 16, 2026.
 
 - **Location:** Melbourne, Australia
 - **Type:** Permanent coliving

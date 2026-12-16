@@ -1,6 +1,6 @@
 # Coliving in Bourg-Saint-Pierre, Switzerland
 
-> 1 coliving in Bourg-Saint-Pierre, Switzerland, prices from €500 to €500 per month – last updated December 15, 2026.
+> 1 coliving in Bourg-Saint-Pierre, Switzerland, prices from €500 to €500 per month – last updated December 16, 2026.
 
 ## All colivings
 

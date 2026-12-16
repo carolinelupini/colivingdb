@@ -1,6 +1,6 @@
 # Coliving in Purchena, Spain
 
-> 1 coliving in Purchena, Spain, prices from €450 to €450 per month – last updated December 15, 2026.
+> 1 coliving in Purchena, Spain, prices from €450 to €450 per month – last updated December 16, 2026.
 
 ## All colivings
 

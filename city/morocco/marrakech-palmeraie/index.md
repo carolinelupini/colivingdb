@@ -1,6 +1,6 @@
 # Coliving in Marrakech (Palmeraie), Morocco
 
-> 1 coliving in Marrakech (Palmeraie), Morocco – last updated December 15, 2026.
+> 1 coliving in Marrakech (Palmeraie), Morocco – last updated December 16, 2026.
 
 ## All colivings
 

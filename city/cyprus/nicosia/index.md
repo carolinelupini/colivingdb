@@ -1,6 +1,6 @@
 # Coliving in Nicosia, Cyprus
 
-> 1 coliving in Nicosia, Cyprus – last updated December 15, 2026.
+> 1 coliving in Nicosia, Cyprus – last updated December 16, 2026.
 
 ## All colivings
 

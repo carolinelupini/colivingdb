@@ -1,6 +1,6 @@
 # Coliving in Copenhagen, Denmark
 
-> 1 coliving in Copenhagen, Denmark – last updated December 15, 2026.
+> 1 coliving in Copenhagen, Denmark – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coliving in Knysna (Garden Route), South Africa
 
-> 1 coliving in Knysna (Garden Route), South Africa – last updated December 15, 2026.
+> 1 coliving in Knysna (Garden Route), South Africa – last updated December 16, 2026.
 
 ## All colivings
 

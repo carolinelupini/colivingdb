@@ -1,6 +1,6 @@
 # Coliving in Monchique, Portugal
 
-> 1 coliving in Monchique, Portugal, prices from €650 to €650 per month – last updated December 15, 2026.
+> 1 coliving in Monchique, Portugal, prices from €650 to €650 per month – last updated December 16, 2026.
 
 ## All colivings
 

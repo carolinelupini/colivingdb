@@ -1,6 +1,6 @@
 # Coliving in Nkhata Bay (Lake Malawi), Malawi
 
-> 2 colivings in Nkhata Bay (Lake Malawi), Malawi – last updated December 15, 2026.
+> 2 colivings in Nkhata Bay (Lake Malawi), Malawi – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coliving in Burgas, Bulgaria
 
-> 1 coliving in Burgas, Bulgaria, prices from €1,400 to €1,400 per month – last updated December 15, 2026.
+> 1 coliving in Burgas, Bulgaria, prices from €1,400 to €1,400 per month – last updated December 16, 2026.
 
 ## All colivings
 

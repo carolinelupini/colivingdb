@@ -1,6 +1,6 @@
 # Picassa • Pueblo Coliving & Coworking
 
-> Coliving in Purchena, Spain. Last updated December 15, 2026.
+> Coliving in Purchena, Spain. Last updated December 16, 2026.
 
 - **Location:** Purchena, Spain
 - **Type:** Permanent coliving

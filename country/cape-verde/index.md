@@ -1,6 +1,6 @@
 # Coliving in Cape Verde
 
-> 1 coliving in Cape Verde – last updated December 15, 2026.
+> 1 coliving in Cape Verde – last updated December 16, 2026.
 
 ## All colivings
 

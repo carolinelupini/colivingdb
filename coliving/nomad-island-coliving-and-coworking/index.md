@@ -1,6 +1,6 @@
 # Nomad Island Coliving & Coworking
 
-> Coliving in Tirana, Albania. Last updated December 15, 2026.
+> Coliving in Tirana, Albania. Last updated December 16, 2026.
 
 - **Location:** Tirana, Albania
 - **Type:** Permanent coliving

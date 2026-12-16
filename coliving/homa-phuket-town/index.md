@@ -1,6 +1,6 @@
 # HOMA Phuket Town
 
-> Coliving in Phuket, Thailand. Last updated December 15, 2026.
+> Coliving in Phuket, Thailand. Last updated December 16, 2026.
 
 - **Location:** Phuket, Thailand
 - **Type:** Permanent coliving

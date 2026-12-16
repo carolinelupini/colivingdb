@@ -1,6 +1,6 @@
 # Swallow Base — Ureshino (Wataya Besso)
 
-> Coliving in Ureshino, Saga, Japan. Last updated December 15, 2026.
+> Coliving in Ureshino, Saga, Japan. Last updated December 16, 2026.
 
 - **Location:** Ureshino, Saga, Japan
 - **Type:** Permanent coliving

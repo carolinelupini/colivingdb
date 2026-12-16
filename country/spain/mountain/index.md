@@ -1,6 +1,6 @@
 # Mountain coliving in Spain
 
-> 19 of the 104 colivings in Spain are in the mountains, cheapest first. Last updated December 15, 2026.
+> 19 of the 104 colivings in Spain are in the mountains, cheapest first. Last updated December 16, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

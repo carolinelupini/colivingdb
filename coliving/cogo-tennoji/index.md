@@ -1,6 +1,6 @@
 # COGO TENNOJI
 
-> Coliving in Osaka, Japan. Last updated December 15, 2026.
+> Coliving in Osaka, Japan. Last updated December 16, 2026.
 
 - **Location:** Osaka, Japan
 - **Type:** Permanent coliving

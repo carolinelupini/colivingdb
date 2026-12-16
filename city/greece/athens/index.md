@@ -1,6 +1,6 @@
 # Coliving in Athens, Greece
 
-> 2 colivings in Athens, Greece, prices from €1,727 to €1,727 per month – last updated December 15, 2026.
+> 2 colivings in Athens, Greece, prices from €1,727 to €1,727 per month – last updated December 16, 2026.
 
 ## All colivings
 

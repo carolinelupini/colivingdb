@@ -1,6 +1,6 @@
 # Coliving in Istanbul, Turkey
 
-> 5 colivings in Istanbul, Turkey, prices from €435 to €1,727 per month – last updated December 15, 2026.
+> 5 colivings in Istanbul, Turkey, prices from €435 to €1,727 per month – last updated December 16, 2026.
 
 ## All colivings
 

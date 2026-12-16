@@ -1,6 +1,6 @@
 # Coliving in Santa Marta (near Tayrona Park), Colombia
 
-> 1 coliving in Santa Marta (near Tayrona Park), Colombia – last updated December 15, 2026.
+> 1 coliving in Santa Marta (near Tayrona Park), Colombia – last updated December 16, 2026.
 
 ## All colivings
 

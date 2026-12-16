@@ -1,6 +1,6 @@
 # WiFi Tribe — Porto
 
-> Coliving in Porto, Portugal. Last updated December 15, 2026.
+> Coliving in Porto, Portugal. Last updated December 16, 2026.
 
 - **Location:** Porto, Portugal
 - **Type:** Pop-up / dated edition

@@ -1,6 +1,6 @@
 # EVOLVE Coliving
 
-> Coliving in San Gwann, Malta. Last updated December 15, 2026.
+> Coliving in San Gwann, Malta. Last updated December 16, 2026.
 
 - **Location:** San Gwann, Malta
 - **Type:** Permanent coliving

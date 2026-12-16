@@ -1,6 +1,6 @@
 # Coliving in Vila Franca de Xira, Portugal
 
-> 1 coliving in Vila Franca de Xira, Portugal – last updated December 15, 2026.
+> 1 coliving in Vila Franca de Xira, Portugal – last updated December 16, 2026.
 
 ## All colivings
 

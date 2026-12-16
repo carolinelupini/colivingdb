@@ -1,6 +1,6 @@
 # Coliving in Prague, Czechia
 
-> 1 coliving in Prague, Czechia – last updated December 15, 2026.
+> 1 coliving in Prague, Czechia – last updated December 16, 2026.
 
 ## All colivings
 

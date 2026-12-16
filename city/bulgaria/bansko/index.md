@@ -1,6 +1,6 @@
 # Coliving in Bansko, Bulgaria
 
-> 8 colivings, 1 nomad festival and 1 community chapter in Bansko, Bulgaria, prices from €280 to €850 per month – last updated December 15, 2026.
+> 8 colivings, 1 nomad festival and 1 community chapter in Bansko, Bulgaria, prices from €280 to €850 per month – last updated December 16, 2026.
 
 ## All colivings
 

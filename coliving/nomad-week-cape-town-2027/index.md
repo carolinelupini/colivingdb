@@ -1,6 +1,6 @@
 # Nomad Week Cape Town 2027
 
-> Nomad festival in Cape Town, South Africa. Last updated December 15, 2026.
+> Nomad festival in Cape Town, South Africa. Last updated December 16, 2026.
 
 - **Location:** Cape Town, South Africa
 - **Type:** Nomad festival / dated event — accommodation not included

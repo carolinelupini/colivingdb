@@ -1,6 +1,6 @@
 # Birds of Paradise
 
-> Coliving in Aljezur, Portugal. Last updated December 15, 2026.
+> Coliving in Aljezur, Portugal. Last updated December 16, 2026.
 
 - **Location:** Aljezur, Portugal
 - **Type:** Permanent coliving

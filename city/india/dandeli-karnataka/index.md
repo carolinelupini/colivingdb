@@ -1,6 +1,6 @@
 # Coliving in Dandeli, Karnataka, India
 
-> 1 coliving in Dandeli, Karnataka, India – last updated December 15, 2026.
+> 1 coliving in Dandeli, Karnataka, India – last updated December 16, 2026.
 
 ## All colivings
 

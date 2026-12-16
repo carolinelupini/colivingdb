@@ -1,6 +1,6 @@
 # Coliving in Malhadil (Sertã, Castelo Branco), Portugal
 
-> 1 coliving in Malhadil (Sertã, Castelo Branco), Portugal, prices from €550 to €550 per month – last updated December 15, 2026.
+> 1 coliving in Malhadil (Sertã, Castelo Branco), Portugal, prices from €550 to €550 per month – last updated December 16, 2026.
 
 ## All colivings
 

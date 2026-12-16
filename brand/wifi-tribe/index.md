@@ -1,6 +1,6 @@
 # WiFi Tribe chapters 2026–2027
 
-> 33 upcoming WiFi Tribe chapters in 24 countries, sorted by date. Updated December 15, 2026.
+> 33 upcoming WiFi Tribe chapters in 24 countries, sorted by date. Updated December 16, 2026.
 
 | Chapter | Where | Dates | Price from |
 |---|---|---|---|

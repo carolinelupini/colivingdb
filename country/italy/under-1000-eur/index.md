@@ -1,6 +1,6 @@
 # Coliving in Italy under €1,000 a month
 
-> 12 of the 28 colivings in Italy list a monthly rate under €1,000 for their cheapest room (converted to euros where the operator prices in another currency), cheapest first. Last updated December 15, 2026.
+> 12 of the 28 colivings in Italy list a monthly rate under €1,000 for their cheapest room (converted to euros where the operator prices in another currency), cheapest first. Last updated December 16, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

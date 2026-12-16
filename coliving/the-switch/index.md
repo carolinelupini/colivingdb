@@ -1,6 +1,6 @@
 # The Switch
 
-> Coliving in Sydney, Australia. Last updated December 15, 2026.
+> Coliving in Sydney, Australia. Last updated December 16, 2026.
 
 - **Location:** Sydney, Australia
 - **Type:** Permanent coliving

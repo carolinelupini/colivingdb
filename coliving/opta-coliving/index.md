@@ -1,6 +1,6 @@
 # Opta Coliving
 
-> Coliving in Montevideo, Uruguay. Last updated December 15, 2026.
+> Coliving in Montevideo, Uruguay. Last updated December 16, 2026.
 
 - **Location:** Montevideo, Uruguay
 - **Type:** Permanent coliving

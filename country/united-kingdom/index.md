@@ -1,6 +1,6 @@
 # Coliving in United Kingdom
 
-> 7 colivings and 1 nomad festival in United Kingdom, prices from €470 to €1,885 per month – last updated December 15, 2026.
+> 7 colivings and 1 nomad festival in United Kingdom, prices from €470 to €1,885 per month – last updated December 16, 2026.
 
 ## All colivings
 

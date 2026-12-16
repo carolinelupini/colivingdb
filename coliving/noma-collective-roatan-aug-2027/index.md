@@ -1,6 +1,6 @@
 # Noma Collective — Roatan (Aug 2027)
 
-> Coliving in Roatan, Honduras. Last updated December 15, 2026.
+> Coliving in Roatan, Honduras. Last updated December 16, 2026.
 
 - **Location:** Roatan, Honduras
 - **Type:** Pop-up / dated edition

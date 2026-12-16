@@ -1,6 +1,6 @@
 # Coliving in La Paz, Bolivia
 
-> 1 coliving in La Paz, Bolivia, prices from €1,380 to €1,380 per month – last updated December 15, 2026.
+> 1 coliving in La Paz, Bolivia, prices from €1,380 to €1,380 per month – last updated December 16, 2026.
 
 ## All colivings
 

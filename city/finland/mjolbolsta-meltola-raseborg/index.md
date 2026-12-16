@@ -1,6 +1,6 @@
 # Coliving in Mjolbolsta (Meltola), Raseborg, Finland
 
-> 1 coliving in Mjolbolsta (Meltola), Raseborg, Finland, prices from €690 to €690 per month – last updated December 15, 2026.
+> 1 coliving in Mjolbolsta (Meltola), Raseborg, Finland, prices from €690 to €690 per month – last updated December 16, 2026.
 
 ## All colivings
 

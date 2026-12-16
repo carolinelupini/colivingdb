@@ -1,6 +1,6 @@
 # Coliving in Rotorua, New Zealand
 
-> 1 coliving in Rotorua, New Zealand, prices from €815 to €815 per month – last updated December 15, 2026.
+> 1 coliving in Rotorua, New Zealand, prices from €815 to €815 per month – last updated December 16, 2026.
 
 ## All colivings
 

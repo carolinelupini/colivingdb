@@ -1,6 +1,6 @@
 # NomadUnion Coliving Nice
 
-> Coliving in Nice, France. Last updated December 15, 2026.
+> Coliving in Nice, France. Last updated December 16, 2026.
 
 - **Location:** Nice, France
 - **Type:** Permanent coliving

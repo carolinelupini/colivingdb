@@ -1,6 +1,6 @@
 # Coliving in Bangkok, Thailand
 
-> 1 coliving in Bangkok, Thailand, prices from €262 to €262 per month – last updated December 15, 2026.
+> 1 coliving in Bangkok, Thailand, prices from €262 to €262 per month – last updated December 16, 2026.
 
 ## All colivings
 

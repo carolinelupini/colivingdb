@@ -1,6 +1,6 @@
 # SeaSpace
 
-> Coliving in Newquay, United Kingdom. Last updated December 15, 2026.
+> Coliving in Newquay, United Kingdom. Last updated December 16, 2026.
 
 - **Location:** Newquay, United Kingdom
 - **Type:** Permanent coliving

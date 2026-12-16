@@ -1,6 +1,6 @@
 # La Vita Sukha
 
-> Coliving in Roseto Valfortore, Italy. Last updated December 15, 2026.
+> Coliving in Roseto Valfortore, Italy. Last updated December 16, 2026.
 
 - **Location:** Roseto Valfortore, Italy
 - **Type:** Permanent coliving

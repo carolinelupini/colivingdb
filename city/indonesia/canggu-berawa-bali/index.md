@@ -1,6 +1,6 @@
 # Coliving in Canggu (Berawa), Bali, Indonesia
 
-> 1 coliving in Canggu (Berawa), Bali, Indonesia – last updated December 15, 2026.
+> 1 coliving in Canggu (Berawa), Bali, Indonesia – last updated December 16, 2026.
 
 ## All colivings
 

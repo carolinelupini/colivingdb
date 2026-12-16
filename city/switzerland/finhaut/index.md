@@ -1,6 +1,6 @@
 # Coliving in Finhaut, Switzerland
 
-> 1 coliving in Finhaut, Switzerland – last updated December 15, 2026.
+> 1 coliving in Finhaut, Switzerland – last updated December 16, 2026.
 
 ## All colivings
 

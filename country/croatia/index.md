@@ -1,6 +1,6 @@
 # Coliving in Croatia
 
-> 3 colivings in Croatia, prices from €553 to €650 per month – last updated December 15, 2026.
+> 3 colivings in Croatia, prices from €553 to €650 per month – last updated December 16, 2026.
 
 ## All colivings
 

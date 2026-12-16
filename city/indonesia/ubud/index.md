@@ -1,6 +1,6 @@
 # Coliving in Ubud, Indonesia
 
-> 2 colivings in Ubud, Indonesia, prices from €830 to €830 per month – last updated December 15, 2026.
+> 2 colivings in Ubud, Indonesia, prices from €830 to €830 per month – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Colive Me (ColiveMe)
 
-> Coliving in Ahangama, Sri Lanka. Last updated December 15, 2026.
+> Coliving in Ahangama, Sri Lanka. Last updated December 16, 2026.
 
 - **Location:** Ahangama, Sri Lanka
 - **Type:** Permanent coliving

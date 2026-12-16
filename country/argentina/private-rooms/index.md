@@ -1,6 +1,6 @@
 # Coliving in Argentina with private rooms
 
-> 10 of the 13 colivings in Argentina offer a private room, cheapest first. Last updated December 15, 2026.
+> 10 of the 13 colivings in Argentina offer a private room, cheapest first. Last updated December 16, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

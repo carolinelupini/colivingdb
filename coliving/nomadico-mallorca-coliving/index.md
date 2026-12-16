@@ -1,6 +1,6 @@
 # Nomadico Mallorca Coliving
 
-> Coliving in Búger, Mallorca, Spain. Last updated December 15, 2026.
+> Coliving in Búger, Mallorca, Spain. Last updated December 16, 2026.
 
 - **Location:** Búger, Mallorca, Spain
 - **Type:** Permanent coliving

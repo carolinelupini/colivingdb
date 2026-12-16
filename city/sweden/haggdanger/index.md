@@ -1,6 +1,6 @@
 # Coliving in Häggdånger, Sweden
 
-> 1 coliving in Häggdånger, Sweden, prices from €870 to €870 per month – last updated December 15, 2026.
+> 1 coliving in Häggdånger, Sweden, prices from €870 to €870 per month – last updated December 16, 2026.
 
 ## All colivings
 

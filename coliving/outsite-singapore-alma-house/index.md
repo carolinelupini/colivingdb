@@ -1,6 +1,6 @@
 # Outsite Singapore (Alma House)
 
-> Coliving in Singapore, Singapore. Last updated December 15, 2026.
+> Coliving in Singapore, Singapore. Last updated December 16, 2026.
 
 - **Location:** Singapore, Singapore
 - **Type:** Permanent coliving

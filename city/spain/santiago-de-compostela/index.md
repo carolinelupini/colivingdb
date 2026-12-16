@@ -1,6 +1,6 @@
 # Coliving in Santiago de Compostela, Spain
 
-> 1 coliving in Santiago de Compostela, Spain, prices from €720 to €720 per month – last updated December 15, 2026.
+> 1 coliving in Santiago de Compostela, Spain, prices from €720 to €720 per month – last updated December 16, 2026.
 
 ## All colivings
 

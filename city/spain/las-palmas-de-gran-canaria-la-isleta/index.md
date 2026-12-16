@@ -1,6 +1,6 @@
 # Coliving in Las Palmas de Gran Canaria (La Isleta), Spain
 
-> 2 colivings in Las Palmas de Gran Canaria (La Isleta), Spain, prices from €525 to €633 per month – last updated December 15, 2026.
+> 2 colivings in Las Palmas de Gran Canaria (La Isleta), Spain, prices from €525 to €633 per month – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coliving in Los Realejos, Spain
 
-> 1 coliving in Los Realejos, Spain – last updated December 15, 2026.
+> 1 coliving in Los Realejos, Spain – last updated December 16, 2026.
 
 ## All colivings
 

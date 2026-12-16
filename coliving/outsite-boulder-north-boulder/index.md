@@ -1,6 +1,6 @@
 # Outsite Boulder - North Boulder
 
-> Coliving in Boulder, United States. Last updated December 15, 2026.
+> Coliving in Boulder, United States. Last updated December 16, 2026.
 
 - **Location:** Boulder, United States
 - **Type:** Permanent coliving

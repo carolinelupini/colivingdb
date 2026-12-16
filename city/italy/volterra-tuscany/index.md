@@ -1,6 +1,6 @@
 # Coliving in Volterra (Tuscany), Italy
 
-> 1 nomad festival in Volterra (Tuscany), Italy – last updated December 15, 2026.
+> 1 nomad festival in Volterra (Tuscany), Italy – last updated December 16, 2026.
 
 ## All colivings
 

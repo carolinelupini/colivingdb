@@ -1,6 +1,6 @@
 # Saakadze Home
 
-> Coliving in Dusheti, Georgia. Last updated December 15, 2026.
+> Coliving in Dusheti, Georgia. Last updated December 16, 2026.
 
 - **Location:** Dusheti, Georgia
 - **Type:** Permanent coliving

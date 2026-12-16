@@ -1,6 +1,6 @@
 # The Miyanosawa (Miyanosawa Home)
 
-> Coliving in Sapporo, Japan. Last updated December 15, 2026.
+> Coliving in Sapporo, Japan. Last updated December 16, 2026.
 
 - **Location:** Sapporo, Japan
 - **Type:** Permanent coliving

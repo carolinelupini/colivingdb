@@ -1,6 +1,6 @@
 # Nomadico Coliving Tarifa
 
-> Coliving in Tarifa, Spain. Last updated December 15, 2026.
+> Coliving in Tarifa, Spain. Last updated December 16, 2026.
 
 - **Location:** Tarifa, Spain
 - **Type:** Permanent coliving

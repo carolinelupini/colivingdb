@@ -1,6 +1,6 @@
 # Beach coliving in Spain
 
-> 37 of the 104 colivings in Spain are by the beach, cheapest first. Last updated December 15, 2026.
+> 37 of the 104 colivings in Spain are by the beach, cheapest first. Last updated December 16, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

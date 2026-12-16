@@ -1,6 +1,6 @@
 # Coliving in Puerto Escondido (La Punta), Mexico
 
-> 1 coliving in Puerto Escondido (La Punta), Mexico, prices from €1,120 to €1,120 per month – last updated December 15, 2026.
+> 1 coliving in Puerto Escondido (La Punta), Mexico, prices from €1,120 to €1,120 per month – last updated December 16, 2026.
 
 ## All colivings
 

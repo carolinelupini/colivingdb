@@ -1,6 +1,6 @@
 # The Seckchuan Collective
 
-> Coliving in George Town, Malaysia. Last updated December 15, 2026.
+> Coliving in George Town, Malaysia. Last updated December 16, 2026.
 
 - **Location:** George Town, Malaysia
 - **Type:** Permanent coliving

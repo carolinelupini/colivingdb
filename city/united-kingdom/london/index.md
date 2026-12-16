@@ -1,6 +1,6 @@
 # Coliving in London, United Kingdom
 
-> 1 coliving in London, United Kingdom – last updated December 15, 2026.
+> 1 coliving in London, United Kingdom – last updated December 16, 2026.
 
 ## All colivings
 

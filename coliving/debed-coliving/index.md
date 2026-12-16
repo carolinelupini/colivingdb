@@ -1,6 +1,6 @@
 # Debed Coliving
 
-> Coliving in Debet, Armenia. Last updated December 15, 2026.
+> Coliving in Debet, Armenia. Last updated December 16, 2026.
 
 - **Location:** Debet, Armenia
 - **Type:** Permanent coliving

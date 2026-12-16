@@ -1,6 +1,6 @@
 # Coliving in Cagliari (Sardinia), Italy
 
-> 1 coliving in Cagliari (Sardinia), Italy – last updated December 15, 2026.
+> 1 coliving in Cagliari (Sardinia), Italy – last updated December 16, 2026.
 
 ## All colivings
 

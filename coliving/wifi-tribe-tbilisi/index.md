@@ -1,6 +1,6 @@
 # WiFi Tribe — Tbilisi
 
-> Coliving in Tbilisi, Georgia. Last updated December 15, 2026.
+> Coliving in Tbilisi, Georgia. Last updated December 16, 2026.
 
 - **Location:** Tbilisi, Georgia
 - **Type:** Pop-up / dated edition

@@ -1,6 +1,6 @@
 # Noma Tribe — Oaxaca City
 
-> Coliving in Oaxaca City, Mexico. Last updated December 15, 2026.
+> Coliving in Oaxaca City, Mexico. Last updated December 16, 2026.
 
 - **Location:** Oaxaca City, Mexico
 - **Type:** Pop-up / dated edition

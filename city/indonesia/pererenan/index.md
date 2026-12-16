@@ -1,6 +1,6 @@
 # Coliving in Pererenan, Indonesia
 
-> 1 coliving in Pererenan, Indonesia – last updated December 15, 2026.
+> 1 coliving in Pererenan, Indonesia – last updated December 16, 2026.
 
 ## All colivings
 

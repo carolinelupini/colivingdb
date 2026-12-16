@@ -1,6 +1,6 @@
 # Coliving in Hiriketiya (Nilwella), Sri Lanka
 
-> 1 coliving in Hiriketiya (Nilwella), Sri Lanka, prices from €490 to €490 per month – last updated December 15, 2026.
+> 1 coliving in Hiriketiya (Nilwella), Sri Lanka, prices from €490 to €490 per month – last updated December 16, 2026.
 
 ## All colivings
 

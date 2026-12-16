@@ -1,6 +1,6 @@
 # Beach coliving in Brazil
 
-> 9 of the 18 colivings in Brazil are by the beach, cheapest first. Last updated December 15, 2026.
+> 9 of the 18 colivings in Brazil are by the beach, cheapest first. Last updated December 16, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

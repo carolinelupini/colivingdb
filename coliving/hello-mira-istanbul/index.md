@@ -1,6 +1,6 @@
 # Hello Mira — Istanbul
 
-> Coliving in Istanbul, Turkey. Last updated December 15, 2026.
+> Coliving in Istanbul, Turkey. Last updated December 16, 2026.
 
 - **Location:** Istanbul, Turkey
 - **Type:** Permanent coliving

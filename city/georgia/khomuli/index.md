@@ -1,6 +1,6 @@
 # Coliving in Khomuli, Georgia
 
-> 1 coliving in Khomuli, Georgia, prices from €192 to €192 per month – last updated December 15, 2026.
+> 1 coliving in Khomuli, Georgia, prices from €192 to €192 per month – last updated December 16, 2026.
 
 ## All colivings
 

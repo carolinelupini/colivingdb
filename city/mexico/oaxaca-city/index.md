@@ -1,6 +1,6 @@
 # Coliving in Oaxaca City, Mexico
 
-> 2 colivings in Oaxaca City, Mexico – last updated December 15, 2026.
+> 2 colivings in Oaxaca City, Mexico – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coliving in Djerba (Mezraia), Tunisia
 
-> 1 coliving in Djerba (Mezraia), Tunisia – last updated December 15, 2026.
+> 1 coliving in Djerba (Mezraia), Tunisia – last updated December 16, 2026.
 
 ## All colivings
 

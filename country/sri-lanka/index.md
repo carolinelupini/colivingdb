@@ -1,6 +1,6 @@
 # Coliving in Sri Lanka
 
-> 18 colivings in Sri Lanka, prices from €87 to €1,971 per month – last updated December 15, 2026.
+> 18 colivings in Sri Lanka, prices from €87 to €1,971 per month – last updated December 16, 2026.
 
 ## All colivings
 

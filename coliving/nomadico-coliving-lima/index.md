@@ -1,6 +1,6 @@
 # Nomadico Coliving Lima
 
-> Coliving in Lima (Barranco), Peru. Last updated December 15, 2026.
+> Coliving in Lima (Barranco), Peru. Last updated December 16, 2026.
 
 - **Status:** <b>Not open yet</b> — opening January 1
 - **Location:** Lima (Barranco), Peru

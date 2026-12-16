@@ -1,6 +1,6 @@
 # Bali Bustle Coliving
 
-> Coliving in Legian, Bali, Indonesia. Last updated December 15, 2026.
+> Coliving in Legian, Bali, Indonesia. Last updated December 16, 2026.
 
 - **Location:** Legian, Bali, Indonesia
 - **Type:** Permanent coliving

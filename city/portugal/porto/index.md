@@ -1,6 +1,6 @@
 # Coliving in Porto, Portugal
 
-> 2 colivings in Porto, Portugal, prices from €620 to €1,386 per month – last updated December 15, 2026.
+> 2 colivings in Porto, Portugal, prices from €620 to €1,386 per month – last updated December 16, 2026.
 
 ## All colivings
 

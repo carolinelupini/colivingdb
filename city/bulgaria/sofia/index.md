@@ -1,6 +1,6 @@
 # Coliving in Sofia, Bulgaria
 
-> 1 coliving in Sofia, Bulgaria, prices from €1,095 to €1,095 per month – last updated December 15, 2026.
+> 1 coliving in Sofia, Bulgaria, prices from €1,095 to €1,095 per month – last updated December 16, 2026.
 
 ## All colivings
 

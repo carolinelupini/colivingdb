@@ -1,6 +1,6 @@
 # Coliving in Bulgaria
 
-> 10 colivings, 1 nomad festival and 1 community chapter in Bulgaria, prices from €280 to €1,400 per month – last updated December 15, 2026.
+> 10 colivings, 1 nomad festival and 1 community chapter in Bulgaria, prices from €280 to €1,400 per month – last updated December 16, 2026.
 
 ## All colivings
 

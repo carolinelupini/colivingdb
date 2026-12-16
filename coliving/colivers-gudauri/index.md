@@ -1,6 +1,6 @@
 # CoLivers — Gudauri
 
-> Coliving in Gudauri, Georgia. Last updated December 15, 2026.
+> Coliving in Gudauri, Georgia. Last updated December 16, 2026.
 
 - **Location:** Gudauri, Georgia
 - **Type:** Pop-up / dated edition

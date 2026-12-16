@@ -1,6 +1,6 @@
 # Coliving in Manizales, Colombia
 
-> 1 coliving in Manizales, Colombia, prices from €580 to €580 per month – last updated December 15, 2026.
+> 1 coliving in Manizales, Colombia, prices from €580 to €580 per month – last updated December 16, 2026.
 
 ## All colivings
 

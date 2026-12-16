@@ -1,6 +1,6 @@
 # Digital nomad festivals 2026–2027
 
-> 17 nomad festivals, sorted by date. 13 of them sell a ticket only, so you book your own place to stay; the last column counts the colivings on colivingDB within 40 km. Updated December 15, 2026.
+> 17 nomad festivals, sorted by date. 13 of them sell a ticket only, so you book your own place to stay; the last column counts the colivings on colivingDB within 40 km. Updated December 16, 2026.
 
 | Festival | Where | Dates | Price from | Accommodation | Colivings within 40 km |
 |---|---|---|---|---|---|

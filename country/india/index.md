@@ -1,6 +1,6 @@
 # Coliving in India
 
-> 10 colivings in India, prices from €73 to €540 per month – last updated December 15, 2026.
+> 10 colivings in India, prices from €73 to €540 per month – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coliving in Tromso, Norway
 
-> 1 coliving in Tromso, Norway, prices from €1,574 to €1,574 per month – last updated December 15, 2026.
+> 1 coliving in Tromso, Norway, prices from €1,574 to €1,574 per month – last updated December 16, 2026.
 
 ## All colivings
 

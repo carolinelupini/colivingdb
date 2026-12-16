@@ -1,6 +1,6 @@
 # Coliving in Atagawa Onsen (Higashiizu), Shizuoka, Japan
 
-> 1 coliving in Atagawa Onsen (Higashiizu), Shizuoka, Japan – last updated December 15, 2026.
+> 1 coliving in Atagawa Onsen (Higashiizu), Shizuoka, Japan – last updated December 16, 2026.
 
 ## All colivings
 

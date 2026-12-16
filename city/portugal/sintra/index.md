@@ -1,6 +1,6 @@
 # Coliving in Sintra, Portugal
 
-> 1 coliving in Sintra, Portugal, prices from €1,700 to €1,700 per month – last updated December 15, 2026.
+> 1 coliving in Sintra, Portugal, prices from €1,700 to €1,700 per month – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coliving in Seychelles
 
-> 1 coliving in Seychelles – last updated December 15, 2026.
+> 1 coliving in Seychelles – last updated December 16, 2026.
 
 ## All colivings
 

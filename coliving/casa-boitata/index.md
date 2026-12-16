@@ -1,6 +1,6 @@
 # Casa Boitatá
 
-> Coliving in Barra Grande (Maraú), Bahia, Brazil. Last updated December 15, 2026.
+> Coliving in Barra Grande (Maraú), Bahia, Brazil. Last updated December 16, 2026.
 
 - **Location:** Barra Grande (Maraú), Bahia, Brazil
 - **Type:** Permanent coliving

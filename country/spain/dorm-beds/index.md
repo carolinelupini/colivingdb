@@ -1,6 +1,6 @@
 # Coliving in Spain with dorm beds
 
-> 7 of the 104 colivings in Spain offer a dorm bed, usually the cheapest way in, cheapest first. Last updated December 15, 2026.
+> 7 of the 104 colivings in Spain offer a dorm bed, usually the cheapest way in, cheapest first. Last updated December 16, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

@@ -1,6 +1,6 @@
 # Coliving in Cebu, Philippines
 
-> 1 coliving in Cebu, Philippines – last updated December 15, 2026.
+> 1 coliving in Cebu, Philippines – last updated December 16, 2026.
 
 ## All colivings
 

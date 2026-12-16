@@ -1,6 +1,6 @@
 # Suiters
 
-> Coliving in Alicante, Spain. Last updated December 15, 2026.
+> Coliving in Alicante, Spain. Last updated December 16, 2026.
 
 - **Location:** Alicante, Spain
 - **Type:** Permanent coliving

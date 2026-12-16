@@ -1,6 +1,6 @@
 # Coliving in Bocas del Toro, Panama
 
-> 1 coliving in Bocas del Toro, Panama, prices from €1,447 to €1,447 per month – last updated December 15, 2026.
+> 1 coliving in Bocas del Toro, Panama, prices from €1,447 to €1,447 per month – last updated December 16, 2026.
 
 ## All colivings
 

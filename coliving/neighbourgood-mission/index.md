@@ -1,6 +1,6 @@
 # Neighbourgood Mission
 
-> Coliving in San Francisco, United States. Last updated December 15, 2026.
+> Coliving in San Francisco, United States. Last updated December 16, 2026.
 
 - **Location:** San Francisco, United States
 - **Type:** Permanent coliving

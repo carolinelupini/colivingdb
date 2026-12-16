@@ -1,6 +1,6 @@
 # Casa Kandamy
 
-> Coliving in Tobia, Colombia. Last updated December 15, 2026.
+> Coliving in Tobia, Colombia. Last updated December 16, 2026.
 
 - **Location:** Tobia, Colombia
 - **Type:** Permanent coliving

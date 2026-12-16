@@ -1,6 +1,6 @@
 # Coliving in Hualien City, Taiwan
 
-> 1 nomad festival in Hualien City, Taiwan – last updated December 15, 2026.
+> 1 nomad festival in Hualien City, Taiwan – last updated December 16, 2026.
 
 ## All colivings
 

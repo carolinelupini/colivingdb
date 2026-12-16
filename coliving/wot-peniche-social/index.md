@@ -1,6 +1,6 @@
 # WOT Peniche Social
 
-> Coliving in Peniche, Portugal. Last updated December 15, 2026.
+> Coliving in Peniche, Portugal. Last updated December 16, 2026.
 
 - **Location:** Peniche, Portugal
 - **Type:** Permanent coliving

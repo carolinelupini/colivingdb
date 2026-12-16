@@ -1,6 +1,6 @@
 # Coliving in Portugal
 
-> 63 colivings and 1 nomad festival in Portugal, prices from €300 to €2,160 per month – last updated December 15, 2026.
+> 62 colivings and 1 nomad festival in Portugal, prices from €300 to €2,160 per month – last updated December 16, 2026.
 
 ## All colivings
 
@@ -13,7 +13,6 @@
 | Freedom Ville | Malhadil (Sertã, Castelo Branco) | from €550/mo | 4.9 (99) | private | 7 nights | Permanent |
 | LIV Colife - Coliving | Porto | from €660/mo | 3.9 (55) | private | — | Permanent |
 | Wild Oasis Algarve | Monchique | from €650/mo | 4.6 (74) | private | — | Permanent |
-| Caminho Coliving | Moreira, Maia (Porto area) | from €700/mo | 4.9 (10) | private | 30 nights | Permanent |
 | Lava Coliving & Coworking | Ribeira Grande, São Miguel | from €25/night | 4.9 (68) | private, shared | 7 nights | Permanent |
 | Calcada Coliving (Calçada Guesthouse) | Tavira | from €780/mo | 4.9 (101) | private | 29 nights | Permanent |
 | Barefoot Guesthouse & Coliving Ericeira | Ericeira | from €800/mo | 4.9 (134) | private | 30 nights | Permanent |
@@ -76,7 +75,7 @@
 | Band (EUR/mo) | Colivings |
 |---|---|
 | 0–500 | 1 |
-| 500–800 | 9 |
+| 500–800 | 8 |
 | 800–1200 | 19 |
 | 1200–2000 | 15 |
 | 2000–∞ | 1 |

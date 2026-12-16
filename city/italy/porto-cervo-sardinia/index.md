@@ -1,6 +1,6 @@
 # Coliving in Porto Cervo, Sardinia, Italy
 
-> 1 coliving in Porto Cervo, Sardinia, Italy, prices from €950 to €950 per month – last updated December 15, 2026.
+> 1 coliving in Porto Cervo, Sardinia, Italy, prices from €950 to €950 per month – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coliving in Portugal with dorm beds
 
-> 7 of the 63 colivings in Portugal offer a dorm bed, usually the cheapest way in, cheapest first. Last updated December 15, 2026.
+> 7 of the 62 colivings in Portugal offer a dorm bed, usually the cheapest way in, cheapest first. Last updated December 16, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

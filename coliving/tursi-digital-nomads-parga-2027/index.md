@@ -1,6 +1,6 @@
 # Tursi Digital Nomads — Parga (2027)
 
-> Coliving in Parga, Greece. Last updated December 15, 2026.
+> Coliving in Parga, Greece. Last updated December 16, 2026.
 
 - **Location:** Parga, Greece
 - **Type:** Pop-up / dated edition

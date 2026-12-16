@@ -1,6 +1,6 @@
 # Nomadico Anglet
 
-> Coliving in Anglet, France. Last updated December 15, 2026.
+> Coliving in Anglet, France. Last updated December 16, 2026.
 
 - **Location:** Anglet, France
 - **Type:** Permanent coliving

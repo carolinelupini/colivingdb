@@ -1,6 +1,6 @@
 # Innate Movement Residency — Nosara (Feb 2027)
 
-> Coliving in Nosara, Costa Rica. Last updated December 15, 2026.
+> Coliving in Nosara, Costa Rica. Last updated December 16, 2026.
 
 - **Location:** Nosara, Costa Rica
 - **Type:** Pop-up / dated edition

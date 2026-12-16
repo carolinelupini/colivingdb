@@ -1,6 +1,6 @@
 # Surf coliving in Indonesia
 
-> 12 of the 24 colivings in Indonesia are near a surf break, cheapest first. Last updated December 15, 2026.
+> 12 of the 24 colivings in Indonesia are near a surf break, cheapest first. Last updated December 16, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

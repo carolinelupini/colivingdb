@@ -1,6 +1,6 @@
 # Beach coliving in Morocco
 
-> 6 of the 9 colivings in Morocco are by the beach, cheapest first. Last updated December 15, 2026.
+> 6 of the 9 colivings in Morocco are by the beach, cheapest first. Last updated December 16, 2026.
 
 | Coliving | City | Price from | Rooms | Min stay | Type |
 |---|---|---|---|---|---|

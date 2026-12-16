@@ -1,6 +1,6 @@
 # Coliving in Italy
 
-> 28 colivings and 2 nomad festivals in Italy, prices from €540 to €2,036 per month – last updated December 15, 2026.
+> 28 colivings and 2 nomad festivals in Italy, prices from €540 to €2,036 per month – last updated December 16, 2026.
 
 ## All colivings
 

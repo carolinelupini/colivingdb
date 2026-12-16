@@ -1,6 +1,6 @@
 # Coliving in Livingstone, Zambia
 
-> 1 coliving in Livingstone, Zambia – last updated December 15, 2026.
+> 1 coliving in Livingstone, Zambia – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Mate Coliving — Bansko (Jun 2027)
 
-> Coliving in Bansko, Bulgaria. Last updated December 15, 2026.
+> Coliving in Bansko, Bulgaria. Last updated December 16, 2026.
 
 - **Location:** Bansko, Bulgaria
 - **Type:** Pop-up / dated edition

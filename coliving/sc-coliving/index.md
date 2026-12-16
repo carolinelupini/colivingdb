@@ -1,6 +1,6 @@
 # SC Coliving
 
-> Coliving in St Julian's, Malta. Last updated December 15, 2026.
+> Coliving in St Julian's, Malta. Last updated December 16, 2026.
 
 - **Location:** St Julian's, Malta
 - **Type:** Permanent coliving

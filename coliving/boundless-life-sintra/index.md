@@ -1,6 +1,6 @@
 # Boundless Life — Sintra
 
-> Coliving in Sintra, Portugal. Last updated December 15, 2026.
+> Coliving in Sintra, Portugal. Last updated December 16, 2026.
 
 - **Location:** Sintra, Portugal
 - **Type:** Pop-up / dated edition

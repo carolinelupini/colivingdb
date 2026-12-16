@@ -1,6 +1,6 @@
 # Coliving in Zărnești, Romania
 
-> 1 coliving in Zărnești, Romania, prices from €775 to €775 per month – last updated December 15, 2026.
+> 1 coliving in Zărnești, Romania, prices from €775 to €775 per month – last updated December 16, 2026.
 
 ## All colivings
 

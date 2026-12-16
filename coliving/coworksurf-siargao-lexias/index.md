@@ -1,6 +1,6 @@
 # Coworksurf Siargao (Lexias)
 
-> Coliving in Siargao, Philippines. Last updated December 15, 2026.
+> Coliving in Siargao, Philippines. Last updated December 16, 2026.
 
 - **Location:** Siargao, Philippines
 - **Type:** Permanent coliving

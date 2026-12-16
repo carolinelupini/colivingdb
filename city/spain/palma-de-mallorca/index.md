@@ -1,6 +1,6 @@
 # Coliving in Palma de Mallorca, Spain
 
-> 5 colivings in Palma de Mallorca, Spain, prices from €1,200 to €1,850 per month – last updated December 15, 2026.
+> 5 colivings in Palma de Mallorca, Spain, prices from €1,200 to €1,850 per month – last updated December 16, 2026.
 
 ## All colivings
 

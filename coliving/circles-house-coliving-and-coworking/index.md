@@ -1,6 +1,6 @@
 # Circles House | Coliving & Coworking
 
-> Coliving in Barcelona, Spain. Last updated December 15, 2026.
+> Coliving in Barcelona, Spain. Last updated December 16, 2026.
 
 - **Location:** Barcelona, Spain
 - **Type:** Permanent coliving

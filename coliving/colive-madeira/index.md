@@ -1,6 +1,6 @@
 # Colive Madeira
 
-> Coliving in Ponta do Sol, Madeira, Portugal. Last updated December 15, 2026.
+> Coliving in Ponta do Sol, Madeira, Portugal. Last updated December 16, 2026.
 
 - **Location:** Ponta do Sol, Madeira, Portugal
 - **Type:** Permanent coliving

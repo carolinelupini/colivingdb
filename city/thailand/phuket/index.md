@@ -1,6 +1,6 @@
 # Coliving in Phuket, Thailand
 
-> 1 coliving in Phuket, Thailand, prices from €471 to €471 per month – last updated December 15, 2026.
+> 1 coliving in Phuket, Thailand, prices from €471 to €471 per month – last updated December 16, 2026.
 
 ## All colivings
 

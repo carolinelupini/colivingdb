@@ -1,6 +1,6 @@
 # Coliving in Sierro, Almeria (Andalucia), Spain
 
-> 1 coliving in Sierro, Almeria (Andalucia), Spain – last updated December 15, 2026.
+> 1 coliving in Sierro, Almeria (Andalucia), Spain – last updated December 16, 2026.
 
 ## All colivings
 

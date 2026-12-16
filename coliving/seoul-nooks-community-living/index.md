@@ -1,6 +1,6 @@
 # Seoul Nooks Community Living
 
-> Coliving in Seoul, South Korea. Last updated December 15, 2026.
+> Coliving in Seoul, South Korea. Last updated December 16, 2026.
 
 - **Location:** Seoul, South Korea
 - **Type:** Permanent coliving

@@ -1,6 +1,6 @@
 # Nomadico Coliving Koh Samui
 
-> Coliving in Lamai, Koh Samui, Thailand. Last updated December 15, 2026.
+> Coliving in Lamai, Koh Samui, Thailand. Last updated December 16, 2026.
 
 - **Status:** <b>Not open yet</b> — opening January 2
 - **Location:** Lamai, Koh Samui, Thailand

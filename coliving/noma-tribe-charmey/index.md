@@ -1,6 +1,6 @@
 # Noma Tribe — Charmey
 
-> Coliving in Charmey, Switzerland. Last updated December 15, 2026.
+> Coliving in Charmey, Switzerland. Last updated December 16, 2026.
 
 - **Location:** Charmey, Switzerland
 - **Type:** Pop-up / dated edition

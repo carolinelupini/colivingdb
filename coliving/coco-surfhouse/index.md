@@ -1,6 +1,6 @@
 # Coco Surfhouse
 
-> Coliving in Corralejo, Fuerteventura, Spain. Last updated December 15, 2026.
+> Coliving in Corralejo, Fuerteventura, Spain. Last updated December 16, 2026.
 
 - **Location:** Corralejo, Fuerteventura, Spain
 - **Type:** Permanent coliving

@@ -1,6 +1,6 @@
 # Niseko Nomads
 
-> Coliving in Kutchan (Niseko), Hokkaido, Japan. Last updated December 15, 2026.
+> Coliving in Kutchan (Niseko), Hokkaido, Japan. Last updated December 16, 2026.
 
 - **Location:** Kutchan (Niseko), Hokkaido, Japan
 - **Type:** Permanent coliving

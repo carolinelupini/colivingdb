@@ -1,6 +1,6 @@
 # Coliving in Tuscany, Italy
 
-> 1 coliving in Tuscany, Italy, prices from €627 to €627 per month – last updated December 15, 2026.
+> 1 coliving in Tuscany, Italy, prices from €627 to €627 per month – last updated December 16, 2026.
 
 ## All colivings
 

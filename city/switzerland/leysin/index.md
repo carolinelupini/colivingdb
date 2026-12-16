@@ -1,6 +1,6 @@
 # Coliving in Leysin, Switzerland
 
-> 1 coliving in Leysin, Switzerland – last updated December 15, 2026.
+> 1 coliving in Leysin, Switzerland – last updated December 16, 2026.
 
 ## All colivings
 

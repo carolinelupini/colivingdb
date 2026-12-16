@@ -1,6 +1,6 @@
 # Coliving Compostela
 
-> Coliving in Santiago de Compostela, Spain. Last updated December 15, 2026.
+> Coliving in Santiago de Compostela, Spain. Last updated December 16, 2026.
 
 - **Location:** Santiago de Compostela, Spain
 - **Type:** Permanent coliving

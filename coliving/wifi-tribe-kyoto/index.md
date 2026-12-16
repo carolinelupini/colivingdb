@@ -1,6 +1,6 @@
 # WiFi Tribe — Kyoto
 
-> Coliving in Kyoto, Japan. Last updated December 15, 2026.
+> Coliving in Kyoto, Japan. Last updated December 16, 2026.
 
 - **Location:** Kyoto, Japan
 - **Type:** Pop-up / dated edition

@@ -1,6 +1,6 @@
 # Coliving in Anglet, France
 
-> 1 coliving in Anglet, France, prices from €370 to €370 per month – last updated December 15, 2026.
+> 1 coliving in Anglet, France, prices from €370 to €370 per month – last updated December 16, 2026.
 
 ## All colivings
 

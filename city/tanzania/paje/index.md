@@ -1,6 +1,6 @@
 # Coliving in Paje, Tanzania
 
-> 1 coliving in Paje, Tanzania, prices from €650 to €650 per month – last updated December 15, 2026.
+> 1 coliving in Paje, Tanzania, prices from €650 to €650 per month – last updated December 16, 2026.
 
 ## All colivings
 

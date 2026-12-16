@@ -1,6 +1,6 @@
 # Coliving in Tivat, Montenegro
 
-> 1 coliving in Tivat, Montenegro, prices from €500 to €500 per month – last updated December 15, 2026.
+> 1 coliving in Tivat, Montenegro, prices from €500 to €500 per month – last updated December 16, 2026.
 
 ## All colivings
 

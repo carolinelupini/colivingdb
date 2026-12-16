@@ -1,6 +1,6 @@
 # CO-CO Coliving & Coworking
 
-> Coliving in Dénia, Spain. Last updated December 15, 2026.
+> Coliving in Dénia, Spain. Last updated December 16, 2026.
 
 - **Location:** Dénia, Spain
 - **Type:** Permanent coliving

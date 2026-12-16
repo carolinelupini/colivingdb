@@ -1,6 +1,6 @@
 # Coliving in Bandung, Indonesia
 
-> 1 coliving in Bandung, Indonesia – last updated December 15, 2026.
+> 1 coliving in Bandung, Indonesia – last updated December 16, 2026.
 
 ## All colivings
 

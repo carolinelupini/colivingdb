@@ -1,11 +1,11 @@
 # colivingDB
 
-> A free, curated directory of 684 colivings worldwide, plus 17 nomad festivals and 12 community chapters — one map, native-currency pricing, no login and no email wall. Covers permanent colivings, dated pop-up editions and nomad festivals across 88 countries. Last updated December 15, 2026.
+> A free, curated directory of 683 colivings worldwide, plus 17 nomad festivals and 12 community chapters — one map, native-currency pricing, no login and no email wall. Covers permanent colivings, dated pop-up editions and nomad festivals across 88 countries. Last updated December 16, 2026.
 
 colivingDB is built and maintained by Caroline Lupini, a full-time digital nomad since 2014 who has lived and worked across more than a hundred countries. Listings are nomad-style colivings (shared living plus community, usually with coworking), plus a small number of nomad festivals and community chapters, each tagged as such; those without accommodation say so. Student housing and urban rent-by-the-room operators are left out. Every listing links to the operator's own site. Dead links are audited and removed.
 
 Key facts:
-- 684 colivings, 17 nomad festivals and 12 community chapters (no accommodation), 88 countries
+- 683 colivings, 17 nomad festivals and 12 community chapters (no accommodation), 88 countries
 - 158 dated editions (traveling programs, cruises, camps, and nomad festivals)
 - Prices from €46 to €6,892 per month
 - Filters: country, city, room type, minimum stay, price, pop-up month, currency
@@ -13,7 +13,7 @@ Key facts:
 ## Indexes
 - [All countries](/llms-countries.md): every country with counts and lowest price
 - [All colivings](/llms-colivings.md): the full listing index
-- [Reader discounts (116)](/coliving/reader-discounts/index.md)
+- [Reader discounts (115)](/coliving/reader-discounts/index.md)
 - [Nomad festivals (17)](/festivals/index.md)
 - [Pop-ups by month (129)](/pop-ups/index.md)
 - [WiFi Tribe chapters (33)](/brand/wifi-tribe/index.md)
@@ -28,7 +28,7 @@ Key facts:
 
 ## Top destinations
 - [Coliving in Spain](/country/spain/index.md): 104 colivings and 2 nomad festivals
-- [Coliving in Portugal](/country/portugal/index.md): 63 colivings and 1 nomad festival
+- [Coliving in Portugal](/country/portugal/index.md): 62 colivings and 1 nomad festival
 - [Coliving in Mexico](/country/mexico/index.md): 30 colivings and 1 nomad festival
 - [Coliving in Italy](/country/italy/index.md): 28 colivings and 2 nomad festivals
 - [Coliving in South Africa](/country/south-africa/index.md): 26 colivings, 1 nomad festival and 2 community chapters

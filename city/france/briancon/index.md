@@ -1,6 +1,6 @@
 # Coliving in Briançon, France
 
-> 1 coliving in Briançon, France, prices from €966 to €966 per month – last updated December 15, 2026.
+> 1 coliving in Briançon, France, prices from €966 to €966 per month – last updated December 16, 2026.
 
 ## All colivings
 

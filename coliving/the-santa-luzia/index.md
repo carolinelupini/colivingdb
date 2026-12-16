@@ -1,6 +1,6 @@
 # The Santa Luzia
 
-> Coliving in Funchal, Portugal. Last updated December 15, 2026.
+> Coliving in Funchal, Portugal. Last updated December 16, 2026.
 
 - **Location:** Funchal, Portugal
 - **Type:** Permanent coliving

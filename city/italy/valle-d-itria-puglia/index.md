@@ -1,6 +1,6 @@
 # Coliving in Valle d'Itria (Puglia), Italy
 
-> 1 coliving in Valle d'Itria (Puglia), Italy, prices from €650 to €650 per month – last updated December 15, 2026.
+> 1 coliving in Valle d'Itria (Puglia), Italy, prices from €650 to €650 per month – last updated December 16, 2026.
 
 ## All colivings
 

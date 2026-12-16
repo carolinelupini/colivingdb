@@ -1,6 +1,6 @@
 # Edom Coliving
 
-> Coliving in La Cañada (Paterna), Valencia, Spain. Last updated December 15, 2026.
+> Coliving in La Cañada (Paterna), Valencia, Spain. Last updated December 16, 2026.
 
 - **Location:** La Cañada (Paterna), Valencia, Spain
 - **Type:** Permanent coliving

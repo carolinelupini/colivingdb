@@ -1,6 +1,6 @@
 # Coliving in Sevilla, Spain
 
-> 1 coliving in Sevilla, Spain, prices from €600 to €600 per month – last updated December 15, 2026.
+> 1 coliving in Sevilla, Spain, prices from €600 to €600 per month – last updated December 16, 2026.
 
 ## All colivings
 

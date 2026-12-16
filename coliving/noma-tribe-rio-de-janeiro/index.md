@@ -1,6 +1,6 @@
 # Noma Tribe — Rio de Janeiro
 
-> Coliving in Rio de Janeiro, Brazil. Last updated December 15, 2026.
+> Coliving in Rio de Janeiro, Brazil. Last updated December 16, 2026.
 
 - **Location:** Rio de Janeiro, Brazil
 - **Type:** Pop-up / dated edition

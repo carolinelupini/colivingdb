@@ -1,6 +1,6 @@
 # Avnea Nomad Village
 
-> Coliving in Zaros, Crete, Greece. Last updated December 15, 2026.
+> Coliving in Zaros, Crete, Greece. Last updated December 16, 2026.
 
 - **Location:** Zaros, Crete, Greece
 - **Type:** Permanent coliving

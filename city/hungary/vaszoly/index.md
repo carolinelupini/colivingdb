@@ -1,6 +1,6 @@
 # Coliving in Vászoly, Hungary
 
-> 1 coliving in Vászoly, Hungary – last updated December 15, 2026.
+> 1 coliving in Vászoly, Hungary – last updated December 16, 2026.
 
 ## All colivings
 

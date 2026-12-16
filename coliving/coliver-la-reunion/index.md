@@ -1,6 +1,6 @@
 # Coliver - La Réunion
 
-> Coliving in Saint Pierre, La Réunion. Last updated December 15, 2026.
+> Coliving in Saint Pierre, La Réunion. Last updated December 16, 2026.
 
 - **Location:** Saint Pierre, La Réunion
 - **Type:** Permanent coliving

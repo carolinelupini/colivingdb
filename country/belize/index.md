@@ -1,6 +1,6 @@
 # Coliving in Belize
 
-> 4 colivings in Belize – last updated December 15, 2026.
+> 4 colivings in Belize – last updated December 16, 2026.
 
 ## All colivings
 

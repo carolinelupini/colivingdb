@@ -1,6 +1,6 @@
 # Coliving in Lima (Barranco), Peru
 
-> 1 coliving in Lima (Barranco), Peru, prices from €733 to €733 per month – last updated December 15, 2026.
+> 1 coliving in Lima (Barranco), Peru, prices from €733 to €733 per month – last updated December 16, 2026.
 
 ## All colivings
 

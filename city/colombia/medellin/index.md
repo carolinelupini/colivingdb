@@ -1,6 +1,6 @@
 # Coliving in Medellín, Colombia
 
-> 4 colivings in Medellín, Colombia, prices from €859 to €1,100 per month – last updated December 15, 2026.
+> 4 colivings in Medellín, Colombia, prices from €859 to €1,100 per month – last updated December 16, 2026.
 
 ## All colivings
 

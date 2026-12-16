@@ -1,6 +1,6 @@
 # Coliving in Florence, Italy
 
-> 1 coliving in Florence, Italy, prices from €2,036 to €2,036 per month – last updated December 15, 2026.
+> 1 coliving in Florence, Italy, prices from €2,036 to €2,036 per month – last updated December 16, 2026.
 
 ## All colivings
 

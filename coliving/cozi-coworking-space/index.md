@@ -1,6 +1,6 @@
 # CoZi - Coworking Space
 
-> Coliving in Houmt Souk, Tunisia. Last updated December 15, 2026.
+> Coliving in Houmt Souk, Tunisia. Last updated December 16, 2026.
 
 - **Location:** Houmt Souk, Tunisia
 - **Type:** Permanent coliving

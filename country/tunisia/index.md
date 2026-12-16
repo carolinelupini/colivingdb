@@ -1,6 +1,6 @@
 # Coliving in Tunisia
 
-> 3 colivings and 1 community chapter in Tunisia, prices from €600 to €600 per month – last updated December 15, 2026.
+> 3 colivings and 1 community chapter in Tunisia, prices from €600 to €600 per month – last updated December 16, 2026.
 
 ## All colivings
 

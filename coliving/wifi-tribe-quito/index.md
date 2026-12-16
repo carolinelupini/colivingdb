@@ -1,6 +1,6 @@
 # WiFi Tribe — Quito
 
-> Coliving in Quito, Ecuador. Last updated December 15, 2026.
+> Coliving in Quito, Ecuador. Last updated December 16, 2026.
 
 - **Location:** Quito, Ecuador
 - **Type:** Pop-up / dated edition

@@ -1,6 +1,6 @@
 # Outsite Vienna (Zoku)
 
-> Coliving in Vienna, Austria. Last updated December 15, 2026.
+> Coliving in Vienna, Austria. Last updated December 16, 2026.
 
 - **Location:** Vienna, Austria
 - **Type:** Permanent coliving

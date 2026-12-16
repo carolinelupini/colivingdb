@@ -1,6 +1,6 @@
 # Mountain colivings
 
-> 75 colivings in the mountains in 20 countries. Updated December 15, 2026.
+> 75 colivings in the mountains in 20 countries. Updated December 16, 2026.
 
 | Coliving | City | Country | Price from | Min stay | Type |
 |---|---|---|---|---|---|

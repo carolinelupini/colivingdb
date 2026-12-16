@@ -1,6 +1,6 @@
 # WiFi Tribe — Edinburgh
 
-> Coliving in Edinburgh, United Kingdom. Last updated December 15, 2026.
+> Coliving in Edinburgh, United Kingdom. Last updated December 16, 2026.
 
 - **Location:** Edinburgh, United Kingdom
 - **Type:** Pop-up / dated edition

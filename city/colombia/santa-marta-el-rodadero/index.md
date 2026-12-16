@@ -1,6 +1,6 @@
 # Coliving in Santa Marta (El Rodadero), Colombia
 
-> 1 coliving in Santa Marta (El Rodadero), Colombia, prices from €491 to €491 per month – last updated December 15, 2026.
+> 1 coliving in Santa Marta (El Rodadero), Colombia, prices from €491 to €491 per month – last updated December 16, 2026.
 
 ## All colivings
 

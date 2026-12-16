@@ -1,6 +1,6 @@
 # AfricaNomads chapters 2026–2027
 
-> 17 upcoming AfricaNomads chapters in 7 countries, sorted by date. Updated December 15, 2026.
+> 17 upcoming AfricaNomads chapters in 7 countries, sorted by date. Updated December 16, 2026.
 
 | Chapter | Where | Dates | Price from |
 |---|---|---|---|

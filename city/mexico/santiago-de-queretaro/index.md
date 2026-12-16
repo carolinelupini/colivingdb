@@ -1,6 +1,6 @@
 # Coliving in Santiago de Querétaro, Mexico
 
-> 1 coliving in Santiago de Querétaro, Mexico – last updated December 15, 2026.
+> 1 coliving in Santiago de Querétaro, Mexico – last updated December 16, 2026.
 
 ## All colivings
 

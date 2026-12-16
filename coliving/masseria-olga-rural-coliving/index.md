@@ -1,6 +1,6 @@
 # Masseria Olga Rural Coliving
 
-> Coliving in Puglia, Italy. Last updated December 15, 2026.
+> Coliving in Puglia, Italy. Last updated December 16, 2026.
 
 - **Location:** Puglia, Italy
 - **Type:** Permanent coliving

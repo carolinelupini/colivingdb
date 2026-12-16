@@ -1,6 +1,6 @@
 # Coliving in Kotor, Montenegro
 
-> 3 colivings in Kotor, Montenegro, prices from €500 to €1,300 per month – last updated December 15, 2026.
+> 3 colivings in Kotor, Montenegro, prices from €500 to €1,300 per month – last updated December 16, 2026.
 
 ## All colivings
 

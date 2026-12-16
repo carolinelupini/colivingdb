@@ -1,6 +1,6 @@
 # Coliving in Quito, Ecuador
 
-> 4 colivings and 1 community chapter in Quito, Ecuador, prices from €310 to €1,572 per month – last updated December 15, 2026.
+> 4 colivings and 1 community chapter in Quito, Ecuador, prices from €310 to €1,572 per month – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Kasbari House
 
-> Coliving in Tamraght (near Taghazout/Agadir), Morocco. Last updated December 15, 2026.
+> Coliving in Tamraght (near Taghazout/Agadir), Morocco. Last updated December 16, 2026.
 
 - **Location:** Tamraght (near Taghazout/Agadir), Morocco
 - **Type:** Permanent coliving

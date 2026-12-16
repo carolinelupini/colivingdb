@@ -1,6 +1,6 @@
 # Coliving in Ponta do Sol, Madeira, Portugal
 
-> 3 colivings in Ponta do Sol, Madeira, Portugal, prices from €900 to €1,700 per month – last updated December 15, 2026.
+> 3 colivings in Ponta do Sol, Madeira, Portugal, prices from €900 to €1,700 per month – last updated December 16, 2026.
 
 ## All colivings
 

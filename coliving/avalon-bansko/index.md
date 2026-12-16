@@ -1,6 +1,6 @@
 # Avalon Bansko
 
-> Coliving in Bansko, Bulgaria. Last updated December 15, 2026.
+> Coliving in Bansko, Bulgaria. Last updated December 16, 2026.
 
 - **Location:** Bansko, Bulgaria
 - **Type:** Permanent coliving

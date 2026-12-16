@@ -1,6 +1,6 @@
 # Coliving in Tanzania
 
-> 5 colivings in Tanzania, prices from €650 to €900 per month – last updated December 15, 2026.
+> 5 colivings in Tanzania, prices from €650 to €900 per month – last updated December 16, 2026.
 
 ## All colivings
 

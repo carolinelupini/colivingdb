@@ -1,6 +1,6 @@
 # Coliving in General Luna (Siargao), Philippines
 
-> 1 coliving in General Luna (Siargao), Philippines – last updated December 15, 2026.
+> 1 coliving in General Luna (Siargao), Philippines – last updated December 16, 2026.
 
 ## All colivings
 

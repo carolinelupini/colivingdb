@@ -1,6 +1,6 @@
 # Coliving in Indonesia
 
-> 24 colivings in Indonesia, prices from €363 to €1,600 per month – last updated December 15, 2026.
+> 24 colivings in Indonesia, prices from €363 to €1,600 per month – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coconat
 
-> Coliving in Bad Belzig, Germany. Last updated December 15, 2026.
+> Coliving in Bad Belzig, Germany. Last updated December 16, 2026.
 
 - **Location:** Bad Belzig, Germany
 - **Type:** Permanent coliving

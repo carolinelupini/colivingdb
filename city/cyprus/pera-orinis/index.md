@@ -1,6 +1,6 @@
 # Coliving in Pera Orinis, Cyprus
 
-> 1 coliving in Pera Orinis, Cyprus – last updated December 15, 2026.
+> 1 coliving in Pera Orinis, Cyprus – last updated December 16, 2026.
 
 ## All colivings
 

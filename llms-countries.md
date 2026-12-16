@@ -1,11 +1,11 @@
 # colivingDB — all countries
 
-> 684 colivings, 17 nomad festivals and 12 community chapters across 88 countries. Last updated December 15, 2026.
+> 683 colivings, 17 nomad festivals and 12 community chapters across 88 countries. Last updated December 16, 2026.
 
 | Country | Colivings | From (EUR/mo) |
 |---|---|---|
 | [Spain](/country/spain/index.md) | 104 (+ 2 nomad festivals) | €450 |
-| [Portugal](/country/portugal/index.md) | 63 (+ 1 nomad festival) | €300 |
+| [Portugal](/country/portugal/index.md) | 62 (+ 1 nomad festival) | €300 |
 | [Mexico](/country/mexico/index.md) | 30 (+ 1 nomad festival) | €46 |
 | [Italy](/country/italy/index.md) | 28 (+ 2 nomad festivals) | €540 |
 | [South Africa](/country/south-africa/index.md) | 26 (+ 1 nomad festival and 2 community chapters) | €345 |

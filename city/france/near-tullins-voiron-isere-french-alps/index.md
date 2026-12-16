@@ -1,6 +1,6 @@
 # Coliving in near Tullins/Voiron, Isère (French Alps), France
 
-> 1 coliving in near Tullins/Voiron, Isère (French Alps), France – last updated December 15, 2026.
+> 1 coliving in near Tullins/Voiron, Isère (French Alps), France – last updated December 16, 2026.
 
 ## All colivings
 

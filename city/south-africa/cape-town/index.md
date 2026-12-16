@@ -1,6 +1,6 @@
 # Coliving in Cape Town, South Africa
 
-> 22 colivings, 1 nomad festival and 2 community chapters in Cape Town, South Africa, prices from €345 to €2,069 per month – last updated December 15, 2026.
+> 22 colivings, 1 nomad festival and 2 community chapters in Cape Town, South Africa, prices from €345 to €2,069 per month – last updated December 16, 2026.
 
 ## All colivings
 

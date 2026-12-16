@@ -1,6 +1,6 @@
 # Satvana Conscious Co-living & Retreats
 
-> Coliving in Alentejo, Portugal. Last updated December 15, 2026.
+> Coliving in Alentejo, Portugal. Last updated December 16, 2026.
 
 - **Location:** Alentejo, Portugal
 - **Type:** Permanent coliving

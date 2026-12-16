@@ -1,6 +1,6 @@
 # SunDesk Coliving
 
-> Coliving in Taghazout, Morocco. Last updated December 15, 2026.
+> Coliving in Taghazout, Morocco. Last updated December 16, 2026.
 
 - **Location:** Taghazout, Morocco
 - **Type:** Permanent coliving

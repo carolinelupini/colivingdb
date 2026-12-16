@@ -1,6 +1,6 @@
 # AfricaNomads — Botswana (Jun 2027)
 
-> Coliving in Maun, Botswana. Last updated December 15, 2026.
+> Coliving in Maun, Botswana. Last updated December 16, 2026.
 
 - **Location:** Maun, Botswana
 - **Type:** Pop-up / dated edition

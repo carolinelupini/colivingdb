@@ -1,6 +1,6 @@
 # Coliving in Lloret de Mar, Spain
 
-> 1 coliving in Lloret de Mar, Spain, prices from €865 to €865 per month – last updated December 15, 2026.
+> 1 coliving in Lloret de Mar, Spain, prices from €865 to €865 per month – last updated December 16, 2026.
 
 ## All colivings
 

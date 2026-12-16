@@ -1,6 +1,6 @@
 # Sun and Co.
 
-> Coliving in Jávea, Spain. Last updated December 15, 2026.
+> Coliving in Jávea, Spain. Last updated December 16, 2026.
 
 - **Location:** Jávea, Spain
 - **Type:** Permanent coliving

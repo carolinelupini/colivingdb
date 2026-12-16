@@ -1,6 +1,6 @@
 # Cowork & Live
 
-> Coliving in Casablanca, Morocco. Last updated December 15, 2026.
+> Coliving in Casablanca, Morocco. Last updated December 16, 2026.
 
 - **Location:** Casablanca, Morocco
 - **Type:** Permanent coliving

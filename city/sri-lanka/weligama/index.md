@@ -1,6 +1,6 @@
 # Coliving in Weligama, Sri Lanka
 
-> 9 colivings in Weligama, Sri Lanka, prices from €87 to €1,971 per month – last updated December 15, 2026.
+> 9 colivings in Weligama, Sri Lanka, prices from €87 to €1,971 per month – last updated December 16, 2026.
 
 ## All colivings
 

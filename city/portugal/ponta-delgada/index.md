@@ -1,6 +1,6 @@
 # Coliving in Ponta Delgada, Portugal
 
-> 1 coliving in Ponta Delgada, Portugal, prices from €900 to €900 per month – last updated December 15, 2026.
+> 1 coliving in Ponta Delgada, Portugal, prices from €900 to €900 per month – last updated December 16, 2026.
 
 ## All colivings
 

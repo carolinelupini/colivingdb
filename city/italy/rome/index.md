@@ -1,6 +1,6 @@
 # Coliving in Rome, Italy
 
-> 1 coliving in Rome, Italy – last updated December 15, 2026.
+> 1 coliving in Rome, Italy – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Ohana Hiriketiya Surf Coliving
 
-> Coliving in Hiriketiya (Dikwella), Sri Lanka. Last updated December 15, 2026.
+> Coliving in Hiriketiya (Dikwella), Sri Lanka. Last updated December 16, 2026.
 
 - **Location:** Hiriketiya (Dikwella), Sri Lanka
 - **Type:** Permanent coliving

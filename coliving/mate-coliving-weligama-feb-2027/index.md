@@ -1,6 +1,6 @@
 # Mate Coliving — Weligama (Feb 2027)
 
-> Coliving in Weligama, Sri Lanka. Last updated December 15, 2026.
+> Coliving in Weligama, Sri Lanka. Last updated December 16, 2026.
 
 - **Location:** Weligama, Sri Lanka
 - **Type:** Pop-up / dated edition

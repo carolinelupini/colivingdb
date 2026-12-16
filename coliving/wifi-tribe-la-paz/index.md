@@ -1,6 +1,6 @@
 # WiFi Tribe — La Paz
 
-> Coliving in La Paz, Bolivia. Last updated December 15, 2026.
+> Coliving in La Paz, Bolivia. Last updated December 16, 2026.
 
 - **Location:** La Paz, Bolivia
 - **Type:** Pop-up / dated edition

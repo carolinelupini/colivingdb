@@ -1,6 +1,6 @@
 # Coliving in Llabià, Fontanilles (Girona), Spain
 
-> 1 coliving in Llabià, Fontanilles (Girona), Spain, prices from €1,000 to €1,000 per month – last updated December 15, 2026.
+> 1 coliving in Llabià, Fontanilles (Girona), Spain, prices from €1,000 to €1,000 per month – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coliving in Vietnam
 
-> 11 colivings and 1 nomad festival in Vietnam, prices from €283 to €834 per month – last updated December 15, 2026.
+> 11 colivings and 1 nomad festival in Vietnam, prices from €283 to €834 per month – last updated December 16, 2026.
 
 ## All colivings
 

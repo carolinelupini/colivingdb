@@ -1,6 +1,6 @@
 # Outsite Algarve - Sagres
 
-> Coliving in Sagres, Portugal. Last updated December 15, 2026.
+> Coliving in Sagres, Portugal. Last updated December 16, 2026.
 
 - **Location:** Sagres, Portugal
 - **Type:** Permanent coliving

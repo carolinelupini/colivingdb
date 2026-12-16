@@ -1,6 +1,6 @@
 # RemotePunks — Palermo
 
-> Coliving in Palermo, Italy. Last updated December 15, 2026.
+> Coliving in Palermo, Italy. Last updated December 16, 2026.
 
 - **Location:** Palermo, Italy
 - **Type:** Pop-up / dated edition

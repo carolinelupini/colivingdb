@@ -1,6 +1,6 @@
 # Coliving in Pipa (Tibau do Sul), Brazil
 
-> 1 coliving in Pipa (Tibau do Sul), Brazil, prices from €2,447 to €2,447 per month – last updated December 15, 2026.
+> 1 coliving in Pipa (Tibau do Sul), Brazil, prices from €2,447 to €2,447 per month – last updated December 16, 2026.
 
 ## All colivings
 

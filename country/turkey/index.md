@@ -1,6 +1,6 @@
 # Coliving in Turkey
 
-> 6 colivings in Turkey, prices from €435 to €1,727 per month – last updated December 15, 2026.
+> 6 colivings in Turkey, prices from €435 to €1,727 per month – last updated December 16, 2026.
 
 ## All colivings
 

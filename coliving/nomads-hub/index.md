@@ -1,6 +1,6 @@
 # Nomads Hub
 
-> Coliving in Cebu, Philippines. Last updated December 15, 2026.
+> Coliving in Cebu, Philippines. Last updated December 16, 2026.
 
 - **Location:** Cebu, Philippines
 - **Type:** Permanent coliving

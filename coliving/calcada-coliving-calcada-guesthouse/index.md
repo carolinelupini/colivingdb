@@ -1,6 +1,6 @@
 # Calcada Coliving (Calçada Guesthouse)
 
-> Coliving in Tavira, Portugal. Last updated December 15, 2026.
+> Coliving in Tavira, Portugal. Last updated December 16, 2026.
 
 - **Location:** Tavira, Portugal
 - **Type:** Permanent coliving

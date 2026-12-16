@@ -1,6 +1,6 @@
 # WiFi Tribe — Agaete
 
-> Coliving in Agaete, Spain. Last updated December 15, 2026.
+> Coliving in Agaete, Spain. Last updated December 16, 2026.
 
 - **Location:** Agaete, Spain
 - **Type:** Pop-up / dated edition

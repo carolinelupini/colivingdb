@@ -1,6 +1,6 @@
 # Coliving in Latvia
 
-> 1 coliving in Latvia, prices from €697 to €697 per month – last updated December 15, 2026.
+> 1 coliving in Latvia, prices from €697 to €697 per month – last updated December 16, 2026.
 
 ## All colivings
 

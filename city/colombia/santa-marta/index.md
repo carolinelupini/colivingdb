@@ -1,6 +1,6 @@
 # Coliving in Santa Marta, Colombia
 
-> 1 coliving in Santa Marta, Colombia – last updated December 15, 2026.
+> 1 coliving in Santa Marta, Colombia – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coliving in Ukropci (above Kotor Bay), Montenegro
 
-> 1 coliving in Ukropci (above Kotor Bay), Montenegro, prices from €695 to €695 per month – last updated December 15, 2026.
+> 1 coliving in Ukropci (above Kotor Bay), Montenegro, prices from €695 to €695 per month – last updated December 16, 2026.
 
 ## All colivings
 

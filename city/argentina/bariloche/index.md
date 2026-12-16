@@ -1,6 +1,6 @@
 # Coliving in Bariloche, Argentina
 
-> 2 colivings in Bariloche, Argentina, prices from €1,466 to €1,665 per month – last updated December 15, 2026.
+> 2 colivings in Bariloche, Argentina, prices from €1,466 to €1,665 per month – last updated December 16, 2026.
 
 ## All colivings
 

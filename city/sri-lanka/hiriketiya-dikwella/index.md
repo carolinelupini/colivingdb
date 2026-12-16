@@ -1,6 +1,6 @@
 # Coliving in Hiriketiya (Dikwella), Sri Lanka
 
-> 1 coliving in Hiriketiya (Dikwella), Sri Lanka – last updated December 15, 2026.
+> 1 coliving in Hiriketiya (Dikwella), Sri Lanka – last updated December 16, 2026.
 
 ## All colivings
 

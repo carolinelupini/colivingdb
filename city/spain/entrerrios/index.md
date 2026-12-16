@@ -1,6 +1,6 @@
 # Coliving in Entrerríos, Spain
 
-> 1 coliving in Entrerríos, Spain, prices from €630 to €630 per month – last updated December 15, 2026.
+> 1 coliving in Entrerríos, Spain, prices from €630 to €630 per month – last updated December 16, 2026.
 
 ## All colivings
 

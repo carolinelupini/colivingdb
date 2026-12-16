@@ -1,6 +1,6 @@
 # WiFi Tribe — Valencia
 
-> Coliving in Valencia, Spain. Last updated December 15, 2026.
+> Coliving in Valencia, Spain. Last updated December 16, 2026.
 
 - **Location:** Valencia, Spain
 - **Type:** Pop-up / dated edition

@@ -1,6 +1,6 @@
 # Coliving in Guchen (Saubissan), Pyrenees, France
 
-> 1 coliving in Guchen (Saubissan), Pyrenees, France – last updated December 15, 2026.
+> 1 coliving in Guchen (Saubissan), Pyrenees, France – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Freedom Ville
 
-> Coliving in Malhadil (Sertã, Castelo Branco), Portugal. Last updated December 15, 2026.
+> Coliving in Malhadil (Sertã, Castelo Branco), Portugal. Last updated December 16, 2026.
 
 - **Location:** Malhadil (Sertã, Castelo Branco), Portugal
 - **Type:** Permanent coliving

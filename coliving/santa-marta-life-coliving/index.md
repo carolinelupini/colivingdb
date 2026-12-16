@@ -1,6 +1,6 @@
 # Santa Marta Life Coliving
 
-> Coliving in Santa Marta (El Rodadero), Colombia. Last updated December 15, 2026.
+> Coliving in Santa Marta (El Rodadero), Colombia. Last updated December 16, 2026.
 
 - **Status:** <b>Not open yet</b> — opening January 2027
 - **Location:** Santa Marta (El Rodadero), Colombia

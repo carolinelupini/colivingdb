@@ -1,6 +1,6 @@
 # Hubs Swiss Alps Lenk
 
-> Coliving in Lenk, Switzerland. Last updated December 15, 2026.
+> Coliving in Lenk, Switzerland. Last updated December 16, 2026.
 
 - **Location:** Lenk, Switzerland
 - **Type:** Permanent coliving

@@ -1,6 +1,6 @@
 # Draper Startup House Vina del Mar
 
-> Coliving in Vina del Mar, Chile. Last updated December 15, 2026.
+> Coliving in Vina del Mar, Chile. Last updated December 16, 2026.
 
 - **Location:** Vina del Mar, Chile
 - **Type:** Permanent coliving

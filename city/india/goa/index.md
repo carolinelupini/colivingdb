@@ -1,6 +1,6 @@
 # Coliving in Goa, India
 
-> 1 coliving in Goa, India, prices from €390 to €390 per month – last updated December 15, 2026.
+> 1 coliving in Goa, India, prices from €390 to €390 per month – last updated December 16, 2026.
 
 ## All colivings
 

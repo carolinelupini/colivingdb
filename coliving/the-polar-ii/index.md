@@ -1,6 +1,6 @@
 # The Polar II
 
-> Coliving in Tulum, Mexico. Last updated December 15, 2026.
+> Coliving in Tulum, Mexico. Last updated December 16, 2026.
 
 - **Location:** Tulum, Mexico
 - **Type:** Permanent coliving

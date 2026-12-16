@@ -1,6 +1,6 @@
 # Coliving in Los Angeles, United States
 
-> 2 colivings in Los Angeles, United States – last updated December 15, 2026.
+> 2 colivings in Los Angeles, United States – last updated December 16, 2026.
 
 ## All colivings
 

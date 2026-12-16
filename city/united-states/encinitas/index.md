@@ -1,6 +1,6 @@
 # Coliving in Encinitas, United States
 
-> 3 colivings in Encinitas, United States, prices from €2,000 to €2,000 per month – last updated December 15, 2026.
+> 3 colivings in Encinitas, United States, prices from €2,000 to €2,000 per month – last updated December 16, 2026.
 
 ## All colivings
 

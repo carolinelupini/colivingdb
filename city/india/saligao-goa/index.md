@@ -1,6 +1,6 @@
 # Coliving in Saligao, Goa, India
 
-> 1 coliving in Saligao, Goa, India, prices from €369 to €369 per month – last updated December 15, 2026.
+> 1 coliving in Saligao, Goa, India, prices from €369 to €369 per month – last updated December 16, 2026.
 
 ## All colivings
 

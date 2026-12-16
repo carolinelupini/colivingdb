@@ -1,6 +1,6 @@
 # Feel.Travel — Marrakech (Jan 2027)
 
-> Coliving in Marrakech (Palmeraie), Morocco. Last updated December 15, 2026.
+> Coliving in Marrakech (Palmeraie), Morocco. Last updated December 16, 2026.
 
 - **Location:** Marrakech (Palmeraie), Morocco
 - **Type:** Pop-up / dated edition

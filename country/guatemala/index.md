@@ -1,6 +1,6 @@
 # Coliving in Guatemala
 
-> 5 colivings in Guatemala, prices from €819 to €1,293 per month – last updated December 15, 2026.
+> 5 colivings in Guatemala, prices from €819 to €1,293 per month – last updated December 16, 2026.
 
 ## All colivings
 

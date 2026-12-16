@@ -1,6 +1,6 @@
 # Coliving in San Blas, El Salvador
 
-> 1 coliving in San Blas, El Salvador – last updated December 15, 2026.
+> 1 coliving in San Blas, El Salvador – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coliving in Yorkshire, United Kingdom
 
-> 1 nomad festival in Yorkshire, United Kingdom – last updated December 15, 2026.
+> 1 nomad festival in Yorkshire, United Kingdom – last updated December 16, 2026.
 
 ## All colivings
 

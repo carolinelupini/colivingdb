@@ -1,6 +1,6 @@
 # WiFi Tribe — Florence
 
-> Coliving in Florence, Italy. Last updated December 15, 2026.
+> Coliving in Florence, Italy. Last updated December 16, 2026.
 
 - **Location:** Florence, Italy
 - **Type:** Pop-up / dated edition

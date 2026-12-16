@@ -1,6 +1,6 @@
 # Coliving in Seoul, South Korea
 
-> 2 colivings in Seoul, South Korea, prices from €990 to €990 per month – last updated December 15, 2026.
+> 2 colivings in Seoul, South Korea, prices from €990 to €990 per month – last updated December 16, 2026.
 
 ## All colivings
 

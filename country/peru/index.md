@@ -1,6 +1,6 @@
 # Coliving in Peru
 
-> 3 colivings in Peru, prices from €733 to €733 per month – last updated December 15, 2026.
+> 3 colivings in Peru, prices from €733 to €733 per month – last updated December 16, 2026.
 
 ## All colivings
 

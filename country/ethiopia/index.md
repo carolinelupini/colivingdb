@@ -1,6 +1,6 @@
 # Coliving in Ethiopia
 
-> 2 colivings in Ethiopia – last updated December 15, 2026.
+> 2 colivings in Ethiopia – last updated December 16, 2026.
 
 ## All colivings
 

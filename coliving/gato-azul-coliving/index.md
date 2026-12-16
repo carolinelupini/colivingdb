@@ -1,6 +1,6 @@
 # Gato Azul Coliving
 
-> Coliving in La Orotava, Tenerife, Spain. Last updated December 15, 2026.
+> Coliving in La Orotava, Tenerife, Spain. Last updated December 16, 2026.
 
 - **Location:** La Orotava, Tenerife, Spain
 - **Type:** Permanent coliving

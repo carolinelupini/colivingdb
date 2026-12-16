@@ -1,6 +1,6 @@
 # Noma Tribe — San Blas
 
-> Coliving in San Blas, El Salvador. Last updated December 15, 2026.
+> Coliving in San Blas, El Salvador. Last updated December 16, 2026.
 
 - **Location:** San Blas, El Salvador
 - **Type:** Pop-up / dated edition

@@ -1,6 +1,6 @@
 # Coliving in Mérida, Mexico
 
-> 2 colivings in Mérida, Mexico – last updated December 15, 2026.
+> 2 colivings in Mérida, Mexico – last updated December 16, 2026.
 
 ## All colivings
 

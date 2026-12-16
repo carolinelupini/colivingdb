@@ -1,6 +1,6 @@
 # Coliving in Volda, Norway
 
-> 1 coliving in Volda, Norway, prices from €628 to €628 per month – last updated December 15, 2026.
+> 1 coliving in Volda, Norway, prices from €628 to €628 per month – last updated December 16, 2026.
 
 ## All colivings
 

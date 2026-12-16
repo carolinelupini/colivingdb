@@ -1,6 +1,6 @@
 # J Startup House, Jaipur - C Scheme
 
-> Coliving in Jaipur, India. Last updated December 15, 2026.
+> Coliving in Jaipur, India. Last updated December 16, 2026.
 
 - **Location:** Jaipur, India
 - **Type:** Permanent coliving

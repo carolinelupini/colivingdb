@@ -1,6 +1,6 @@
 # Coliving in Henningsvær, Norway
 
-> 1 coliving in Henningsvær, Norway, prices from €2,331 to €2,331 per month – last updated December 15, 2026.
+> 1 coliving in Henningsvær, Norway, prices from €2,331 to €2,331 per month – last updated December 16, 2026.
 
 ## All colivings
 

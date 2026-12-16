@@ -1,6 +1,6 @@
 # Boundless Life Kamakura
 
-> Coliving in Kamakura, Japan. Last updated December 15, 2026.
+> Coliving in Kamakura, Japan. Last updated December 16, 2026.
 
 - **Location:** Kamakura, Japan
 - **Type:** Permanent coliving

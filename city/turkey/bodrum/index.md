@@ -1,6 +1,6 @@
 # Coliving in Bodrum, Turkey
 
-> 1 coliving in Bodrum, Turkey – last updated December 15, 2026.
+> 1 coliving in Bodrum, Turkey – last updated December 16, 2026.
 
 ## All colivings
 

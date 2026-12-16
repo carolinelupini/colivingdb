@@ -1,6 +1,6 @@
 # Coliving in Olhão (Algarve), Portugal
 
-> 1 coliving in Olhão (Algarve), Portugal – last updated December 15, 2026.
+> 1 coliving in Olhão (Algarve), Portugal – last updated December 16, 2026.
 
 ## All colivings
 

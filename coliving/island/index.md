@@ -1,6 +1,6 @@
 # Island colivings
 
-> 82 colivings on islands in 14 countries. Updated December 15, 2026.
+> 82 colivings on islands in 14 countries. Updated December 16, 2026.
 
 | Coliving | City | Country | Price from | Min stay | Type |
 |---|---|---|---|---|---|

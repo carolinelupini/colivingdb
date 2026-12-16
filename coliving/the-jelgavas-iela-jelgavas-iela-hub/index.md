@@ -1,6 +1,6 @@
 # The Jelgavas Iela (Jelgavas Iela Hub)
 
-> Coliving in Riga, Latvia. Last updated December 15, 2026.
+> Coliving in Riga, Latvia. Last updated December 16, 2026.
 
 - **Location:** Riga, Latvia
 - **Type:** Permanent coliving

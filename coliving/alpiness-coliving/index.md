@@ -1,6 +1,6 @@
 # Alpiness Coliving
 
-> Coliving in Evolène, Switzerland. Last updated December 15, 2026.
+> Coliving in Evolène, Switzerland. Last updated December 16, 2026.
 
 - **Location:** Evolène, Switzerland
 - **Type:** Permanent coliving

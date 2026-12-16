@@ -1,6 +1,6 @@
 # Coliving in Jávea, Spain
 
-> 1 coliving in Jávea, Spain, prices from €690 to €690 per month – last updated December 15, 2026.
+> 1 coliving in Jávea, Spain, prices from €690 to €690 per month – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Tulia Guesthouse
 
-> Coliving in Los Realejos, Spain. Last updated December 15, 2026.
+> Coliving in Los Realejos, Spain. Last updated December 16, 2026.
 
 - **Location:** Los Realejos, Spain
 - **Type:** Permanent coliving

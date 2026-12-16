@@ -1,6 +1,6 @@
 # Noma Collective — Hoi An
 
-> Coliving in Hoi An, Vietnam. Last updated December 15, 2026.
+> Coliving in Hoi An, Vietnam. Last updated December 16, 2026.
 
 - **Location:** Hoi An, Vietnam
 - **Type:** Pop-up / dated edition

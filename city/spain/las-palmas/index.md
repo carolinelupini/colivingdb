@@ -1,6 +1,6 @@
 # Coliving in Las Palmas, Spain
 
-> 3 colivings in Las Palmas, Spain – last updated December 15, 2026.
+> 3 colivings in Las Palmas, Spain – last updated December 16, 2026.
 
 ## All colivings
 

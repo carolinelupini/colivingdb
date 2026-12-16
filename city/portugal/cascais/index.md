@@ -1,6 +1,6 @@
 # Coliving in Cascais, Portugal
 
-> 1 coliving in Cascais, Portugal, prices from €1,000 to €1,000 per month – last updated December 15, 2026.
+> 1 coliving in Cascais, Portugal, prices from €1,000 to €1,000 per month – last updated December 16, 2026.
 
 ## All colivings
 

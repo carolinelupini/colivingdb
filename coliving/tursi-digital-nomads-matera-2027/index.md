@@ -1,6 +1,6 @@
 # Tursi Digital Nomads — Matera (2027)
 
-> Coliving in Matera, Italy. Last updated December 15, 2026.
+> Coliving in Matera, Italy. Last updated December 16, 2026.
 
 - **Location:** Matera, Italy
 - **Type:** Pop-up / dated edition

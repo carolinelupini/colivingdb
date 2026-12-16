@@ -1,6 +1,6 @@
 # Coliving in Siwa, Egypt
 
-> 1 coliving in Siwa, Egypt, prices from €167 to €167 per month – last updated December 15, 2026.
+> 1 coliving in Siwa, Egypt, prices from €167 to €167 per month – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coliving in Bali, Indonesia
 
-> 2 colivings in Bali, Indonesia – last updated December 15, 2026.
+> 2 colivings in Bali, Indonesia – last updated December 16, 2026.
 
 ## All colivings
 

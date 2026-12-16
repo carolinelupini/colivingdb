@@ -1,6 +1,6 @@
 # Growth Coliving
 
-> Coliving in Pousa, Galicia, Spain. Last updated December 15, 2026.
+> Coliving in Pousa, Galicia, Spain. Last updated December 16, 2026.
 
 - **Location:** Pousa, Galicia, Spain
 - **Type:** Permanent coliving

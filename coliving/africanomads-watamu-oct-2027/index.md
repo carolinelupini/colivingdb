@@ -1,6 +1,6 @@
 # AfricaNomads — Watamu (Oct 2027)
 
-> Coliving in Watamu, Kenya. Last updated December 15, 2026.
+> Coliving in Watamu, Kenya. Last updated December 16, 2026.
 
 - **Location:** Watamu, Kenya
 - **Type:** Pop-up / dated edition

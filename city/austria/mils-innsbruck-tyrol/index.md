@@ -1,6 +1,6 @@
 # Coliving in Mils / Innsbruck (Tyrol), Austria
 
-> 1 coliving in Mils / Innsbruck (Tyrol), Austria – last updated December 15, 2026.
+> 1 coliving in Mils / Innsbruck (Tyrol), Austria – last updated December 16, 2026.
 
 ## All colivings
 

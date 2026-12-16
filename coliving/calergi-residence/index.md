@@ -1,6 +1,6 @@
 # Calergi Residence
 
-> Coliving in Atsipopoulo / Rethymno (Crete), Greece. Last updated December 15, 2026.
+> Coliving in Atsipopoulo / Rethymno (Crete), Greece. Last updated December 16, 2026.
 
 - **Location:** Atsipopoulo / Rethymno (Crete), Greece
 - **Type:** Permanent coliving

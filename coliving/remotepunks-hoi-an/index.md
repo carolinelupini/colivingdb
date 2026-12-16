@@ -1,6 +1,6 @@
 # RemotePunks — Hội An
 
-> Coliving in Hội An, Vietnam. Last updated December 15, 2026.
+> Coliving in Hội An, Vietnam. Last updated December 16, 2026.
 
 - **Location:** Hội An, Vietnam
 - **Type:** Pop-up / dated edition

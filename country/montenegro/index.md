@@ -1,6 +1,6 @@
 # Coliving in Montenegro
 
-> 9 colivings in Montenegro, prices from €360 to €1,397 per month – last updated December 15, 2026.
+> 9 colivings in Montenegro, prices from €360 to €1,397 per month – last updated December 16, 2026.
 
 ## All colivings
 

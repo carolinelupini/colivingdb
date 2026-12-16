@@ -1,6 +1,6 @@
 # Moritsgarden (Digital Nomad Norway)
 
-> Coliving in Folkestad, Norway. Last updated December 15, 2026.
+> Coliving in Folkestad, Norway. Last updated December 16, 2026.
 
 - **Location:** Folkestad, Norway
 - **Type:** Permanent coliving

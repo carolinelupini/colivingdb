@@ -1,6 +1,6 @@
 # Coliving in Cambodia
 
-> 1 coliving in Cambodia, prices from €1,511 to €1,511 per month – last updated December 15, 2026.
+> 1 coliving in Cambodia, prices from €1,511 to €1,511 per month – last updated December 16, 2026.
 
 ## All colivings
 

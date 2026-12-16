@@ -1,6 +1,6 @@
 # Coliving in Cádiz, Spain
 
-> 1 coliving in Cádiz, Spain – last updated December 15, 2026.
+> 1 coliving in Cádiz, Spain – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # Coliving in Cape Town (Table View), South Africa
 
-> 1 coliving in Cape Town (Table View), South Africa – last updated December 15, 2026.
+> 1 coliving in Cape Town (Table View), South Africa – last updated December 16, 2026.
 
 ## All colivings
 

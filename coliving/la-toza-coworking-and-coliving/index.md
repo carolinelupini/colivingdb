@@ -1,6 +1,6 @@
 # La Toza Coworking & Coliving
 
-> Coliving in Cabrero, Spain. Last updated December 15, 2026.
+> Coliving in Cabrero, Spain. Last updated December 16, 2026.
 
 - **Location:** Cabrero, Spain
 - **Type:** Permanent coliving

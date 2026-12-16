@@ -1,6 +1,6 @@
 # Outsite Ibiza - Es Canar
 
-> Coliving in Es Canar, Ibiza, Spain. Last updated December 15, 2026.
+> Coliving in Es Canar, Ibiza, Spain. Last updated December 16, 2026.
 
 - **Location:** Es Canar, Ibiza, Spain
 - **Type:** Permanent coliving

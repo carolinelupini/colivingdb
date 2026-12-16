@@ -1,6 +1,6 @@
 # Pop-up colivings by month
 
-> 129 pop-up colivings (group trips, retreats and seasonal houses that run for a few weeks or months), grouped by the month they start, plus 12 coworking chapters where you book your own bed. Updated December 15, 2026.
+> 129 pop-up colivings (group trips, retreats and seasonal houses that run for a few weeks or months), grouped by the month they start, plus 12 coworking chapters where you book your own bed. Updated December 16, 2026.
 
 ## Running now (22)
 

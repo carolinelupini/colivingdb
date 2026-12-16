@@ -1,6 +1,6 @@
 # Coliving in Agaete, Spain
 
-> 1 coliving in Agaete, Spain, prices from €1,757 to €1,757 per month – last updated December 15, 2026.
+> 1 coliving in Agaete, Spain, prices from €1,757 to €1,757 per month – last updated December 16, 2026.
 
 ## All colivings
 

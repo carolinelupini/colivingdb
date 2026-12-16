@@ -1,6 +1,6 @@
 # WiFi Tribe — Stockholm
 
-> Coliving in Stockholm, Sweden. Last updated December 15, 2026.
+> Coliving in Stockholm, Sweden. Last updated December 16, 2026.
 
 - **Location:** Stockholm, Sweden
 - **Type:** Pop-up / dated edition

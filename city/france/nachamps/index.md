@@ -1,6 +1,6 @@
 # Coliving in Nachamps, France
 
-> 1 coliving in Nachamps, France, prices from €870 to €870 per month – last updated December 15, 2026.
+> 1 coliving in Nachamps, France, prices from €870 to €870 per month – last updated December 16, 2026.
 
 ## All colivings
 

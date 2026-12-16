@@ -1,6 +1,6 @@
 # Nomadico Coliving Florianópolis
 
-> Coliving in Florianópolis, Brazil. Last updated December 15, 2026.
+> Coliving in Florianópolis, Brazil. Last updated December 16, 2026.
 
 - **Location:** Florianópolis, Brazil
 - **Type:** Permanent coliving

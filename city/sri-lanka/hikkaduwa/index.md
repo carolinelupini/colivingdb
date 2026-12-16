@@ -1,6 +1,6 @@
 # Coliving in Hikkaduwa, Sri Lanka
 
-> 2 colivings in Hikkaduwa, Sri Lanka – last updated December 15, 2026.
+> 2 colivings in Hikkaduwa, Sri Lanka – last updated December 16, 2026.
 
 ## All colivings
 

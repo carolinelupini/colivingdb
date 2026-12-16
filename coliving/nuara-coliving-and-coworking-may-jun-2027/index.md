@@ -1,6 +1,6 @@
 # Nuara — Coliving & Coworking (May-Jun 2027)
 
-> Coliving in Caldas da Rainha, Portugal. Last updated December 15, 2026.
+> Coliving in Caldas da Rainha, Portugal. Last updated December 16, 2026.
 
 - **Location:** Caldas da Rainha, Portugal
 - **Type:** Pop-up / dated edition

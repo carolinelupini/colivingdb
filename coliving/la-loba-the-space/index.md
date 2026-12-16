@@ -1,6 +1,6 @@
 # La Loba - The Space
 
-> Coliving in Entrerríos, Spain. Last updated December 15, 2026.
+> Coliving in Entrerríos, Spain. Last updated December 16, 2026.
 
 - **Location:** Entrerríos, Spain
 - **Type:** Permanent coliving

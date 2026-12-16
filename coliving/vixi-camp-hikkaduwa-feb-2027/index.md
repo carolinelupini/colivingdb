@@ -1,6 +1,6 @@
 # Vixi Camp — Hikkaduwa (Feb 2027)
 
-> Coliving in Hikkaduwa, Sri Lanka. Last updated December 15, 2026.
+> Coliving in Hikkaduwa, Sri Lanka. Last updated December 16, 2026.
 
 - **Location:** Hikkaduwa, Sri Lanka
 - **Type:** Pop-up / dated edition

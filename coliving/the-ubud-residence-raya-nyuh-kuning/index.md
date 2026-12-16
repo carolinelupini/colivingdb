@@ -1,6 +1,6 @@
 # The Ubud Residence (Raya Nyuh Kuning)
 
-> Coliving in Ubud, Indonesia. Last updated December 15, 2026.
+> Coliving in Ubud, Indonesia. Last updated December 16, 2026.
 
 - **Location:** Ubud, Indonesia
 - **Type:** Permanent coliving

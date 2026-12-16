@@ -1,6 +1,6 @@
 # Coliving in Edinburgh, United Kingdom
 
-> 1 coliving in Edinburgh, United Kingdom, prices from €1,850 to €1,850 per month – last updated December 15, 2026.
+> 1 coliving in Edinburgh, United Kingdom, prices from €1,850 to €1,850 per month – last updated December 16, 2026.
 
 ## All colivings
 

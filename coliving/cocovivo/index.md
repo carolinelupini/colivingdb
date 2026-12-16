@@ -1,6 +1,6 @@
 # CocoVivo
 
-> Coliving in Bocas del Toro, Panama. Last updated December 15, 2026.
+> Coliving in Bocas del Toro, Panama. Last updated December 16, 2026.
 
 - **Location:** Bocas del Toro, Panama
 - **Type:** Permanent coliving

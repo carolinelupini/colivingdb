@@ -1,6 +1,6 @@
 # Coliving in Namibia
 
-> 2 colivings in Namibia, prices from €1,640 to €1,689 per month – last updated December 15, 2026.
+> 2 colivings in Namibia, prices from €1,640 to €1,689 per month – last updated December 16, 2026.
 
 ## All colivings
 

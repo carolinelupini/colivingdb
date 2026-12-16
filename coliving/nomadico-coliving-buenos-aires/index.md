@@ -1,6 +1,6 @@
 # Nomadico Coliving Buenos Aires
 
-> Coliving in Buenos Aires (Palermo), Argentina. Last updated December 15, 2026.
+> Coliving in Buenos Aires (Palermo), Argentina. Last updated December 16, 2026.
 
 - **Status:** <b>Not open yet</b> — opening November 15
 - **Location:** Buenos Aires (Palermo), Argentina

@@ -1,6 +1,6 @@
 # Hub53 Coworking & Coliving
 
-> Coliving in Chiang Mai, Thailand. Last updated December 15, 2026.
+> Coliving in Chiang Mai, Thailand. Last updated December 16, 2026.
 
 - **Location:** Chiang Mai, Thailand
 - **Type:** Permanent coliving

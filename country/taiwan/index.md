@@ -1,6 +1,6 @@
 # Coliving in Taiwan
 
-> 4 colivings and 3 nomad festivals in Taiwan, prices from €212 to €1,690 per month – last updated December 15, 2026.
+> 4 colivings and 3 nomad festivals in Taiwan, prices from €212 to €1,690 per month – last updated December 16, 2026.
 
 ## All colivings
 

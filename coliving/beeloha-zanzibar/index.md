@@ -1,6 +1,6 @@
 # Beeloha Zanzibar
 
-> Coliving in Paje, Tanzania. Last updated December 15, 2026.
+> Coliving in Paje, Tanzania. Last updated December 16, 2026.
 
 - **Status:** <b>Not open yet</b> — opening January 11, 2027
 - **Location:** Paje, Tanzania

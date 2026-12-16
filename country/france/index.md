@@ -1,6 +1,6 @@
 # Coliving in France
 
-> 18 colivings in France, prices from €370 to €1,200 per month – last updated December 15, 2026.
+> 18 colivings in France, prices from €370 to €1,200 per month – last updated December 16, 2026.
 
 ## All colivings
 

@@ -1,6 +1,6 @@
 # samesame co-living
 
-> Coliving in Lisbon, Portugal. Last updated December 15, 2026.
+> Coliving in Lisbon, Portugal. Last updated December 16, 2026.
 
 - **Location:** Lisbon, Portugal
 - **Type:** Permanent coliving

@@ -1,6 +1,6 @@
 # Coliving in San Jose del Cabo, Mexico
 
-> 1 coliving in San Jose del Cabo, Mexico – last updated December 15, 2026.
+> 1 coliving in San Jose del Cabo, Mexico – last updated December 16, 2026.
 
 ## All colivings
 

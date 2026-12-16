@@ -1,6 +1,6 @@
 # Mate Coliving — Amantea (Mar-May 2027)
 
-> Coliving in Amantea, Calabria, Italy. Last updated December 15, 2026.
+> Coliving in Amantea, Calabria, Italy. Last updated December 16, 2026.
 
 - **Location:** Amantea, Calabria, Italy
 - **Type:** Pop-up / dated edition

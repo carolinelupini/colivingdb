@@ -1,6 +1,6 @@
 # The Unbound Collective — Bali (May 2027)
 
-> Coliving in Bali, Indonesia. Last updated December 15, 2026.
+> Coliving in Bali, Indonesia. Last updated December 16, 2026.
 
 - **Location:** Bali, Indonesia
 - **Type:** Pop-up / dated edition

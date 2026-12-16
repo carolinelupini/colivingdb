@@ -1,6 +1,6 @@
 # Outsite London - Canary Wharf
 
-> Coliving in London, United Kingdom. Last updated December 15, 2026.
+> Coliving in London, United Kingdom. Last updated December 16, 2026.
 
 - **Location:** London, United Kingdom
 - **Type:** Permanent coliving

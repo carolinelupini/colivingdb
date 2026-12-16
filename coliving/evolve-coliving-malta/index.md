@@ -1,6 +1,6 @@
 # Evolve Coliving Malta
 
-> Coliving in Malta, Malta. Last updated December 15, 2026.
+> Coliving in Malta, Malta. Last updated December 16, 2026.
 
 - **Location:** Malta, Malta
 - **Type:** Permanent coliving

@@ -1,6 +1,6 @@
 # Coliving in Zaros, Crete, Greece
 
-> 1 coliving in Zaros, Crete, Greece, prices from €449 to €449 per month – last updated December 15, 2026.
+> 1 coliving in Zaros, Crete, Greece, prices from €449 to €449 per month – last updated December 16, 2026.
 
 ## All colivings
 
